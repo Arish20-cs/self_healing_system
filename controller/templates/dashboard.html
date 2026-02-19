@@ -5,70 +5,96 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Self-Healing System — Command Center</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
     <style>
+        /* ─────────────────────────────────────────────────
+           DESIGN TOKENS
+           ───────────────────────────────────────────────── */
         :root {
-            --bg-primary: #06080f;
-            --bg-secondary: #0d1117;
-            --bg-card: #151b28;
-            --bg-card-hover: #1c2436;
-            --bg-input: #0d1117;
-            --border: #21293a;
-            --border-active: #3b82f6;
-            --text-primary: #e6edf3;
-            --text-secondary: #8b949e;
-            --text-muted: #484f58;
-            --accent-blue: #3b82f6;
-            --accent-cyan: #22d3ee;
-            --accent-green: #10b981;
-            --accent-red: #ef4444;
-            --accent-amber: #f59e0b;
-            --accent-purple: #8b5cf6;
-            --accent-pink: #ec4899;
-            --glow-green: rgba(16, 185, 129, 0.12);
-            --glow-red: rgba(239, 68, 68, 0.12);
-            --glow-blue: rgba(59, 130, 246, 0.12);
-            --glow-amber: rgba(245, 158, 11, 0.12);
-            --glow-purple: rgba(139, 92, 246, 0.12);
+            --bg-0: #030712;
+            --bg-1: #0a0f1e;
+            --bg-2: #111827;
+            --bg-3: #1a2236;
+            --bg-4: #222d44;
+            --border-1: #1e293b;
+            --border-2: #334155;
+            --text-0: #f8fafc;
+            --text-1: #e2e8f0;
+            --text-2: #94a3b8;
+            --text-3: #64748b;
+            --text-4: #475569;
+            --cyan: #06b6d4;
+            --cyan-dim: rgba(6, 182, 212, 0.12);
+            --blue: #3b82f6;
+            --blue-dim: rgba(59, 130, 246, 0.12);
+            --green: #22c55e;
+            --green-dim: rgba(34, 197, 94, 0.10);
+            --red: #ef4444;
+            --red-dim: rgba(239, 68, 68, 0.10);
+            --amber: #f59e0b;
+            --amber-dim: rgba(245, 158, 11, 0.10);
+            --purple: #a855f7;
+            --purple-dim: rgba(168, 85, 247, 0.10);
+            --pink: #ec4899;
+            --pink-dim: rgba(236, 72, 153, 0.08);
+            --radius: 16px;
+            --shadow-card: 0 4px 32px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--border-1);
+            --shadow-glow-green: 0 0 30px rgba(34, 197, 94, 0.15);
+            --shadow-glow-red: 0 0 30px rgba(239, 68, 68, 0.15);
+            --shadow-glow-blue: 0 0 30px rgba(59, 130, 246, 0.15);
+            --mono: 'JetBrains Mono', monospace;
         }
 
-        * {
+        /* ─── RESET ─── */
+        *,
+        *::before,
+        *::after {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
-        body {
-            font-family: 'Inter', -apple-system, sans-serif;
-            background: var(--bg-primary);
-            color: var(--text-primary);
-            min-height: 100vh;
+        html {
+            scroll-behavior: smooth;
         }
 
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-0);
+            color: var(--text-1);
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ─── AMBIENT BG ─── */
         body::before {
             content: '';
             position: fixed;
             inset: 0;
-            background:
-                radial-gradient(ellipse at 15% 50%, rgba(59, 130, 246, 0.04) 0%, transparent 50%),
-                radial-gradient(ellipse at 85% 20%, rgba(139, 92, 246, 0.03) 0%, transparent 50%),
-                radial-gradient(ellipse at 50% 90%, rgba(34, 211, 238, 0.03) 0%, transparent 50%);
+            z-index: 0;
             pointer-events: none;
+            background:
+                radial-gradient(ellipse 80% 60% at 10% 20%, rgba(6, 182, 212, 0.045) 0%, transparent 60%),
+                radial-gradient(ellipse 60% 50% at 90% 70%, rgba(168, 85, 247, 0.035) 0%, transparent 60%),
+                radial-gradient(ellipse 70% 40% at 50% 100%, rgba(59, 130, 246, 0.03) 0%, transparent 50%);
         }
 
-        /* ── Header ── */
+        /* ─────────────────────────────────────────────────
+           HEADER
+           ───────────────────────────────────────────────── */
         .header {
             position: sticky;
             top: 0;
             z-index: 100;
-            padding: 16px 32px;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            border-bottom: 1px solid var(--border);
-            backdrop-filter: blur(24px);
-            background: rgba(6, 8, 15, 0.85);
+            padding: 14px 28px;
+            background: rgba(3, 7, 18, 0.82);
+            backdrop-filter: blur(28px) saturate(1.8);
+            border-bottom: 1px solid var(--border-1);
         }
 
         .header-left {
@@ -78,426 +104,993 @@
         }
 
         .logo {
-            width: 38px;
-            height: 38px;
-            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 18px;
-            box-shadow: 0 0 20px rgba(34, 211, 238, 0.25);
-            animation: pulse-glow 3s ease-in-out infinite;
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #06b6d4, #3b82f6, #a855f7);
+            display: grid;
+            place-items: center;
+            font-size: 19px;
+            box-shadow: 0 0 24px rgba(59, 130, 246, 0.3);
+            animation: logo-breathe 4s ease-in-out infinite;
         }
 
-        @keyframes pulse-glow {
+        @keyframes logo-breathe {
 
             0%,
             100% {
-                box-shadow: 0 0 20px rgba(34, 211, 238, 0.25);
+                box-shadow: 0 0 20px rgba(59, 130, 246, 0.25);
+                transform: scale(1);
             }
 
             50% {
-                box-shadow: 0 0 35px rgba(34, 211, 238, 0.4);
+                box-shadow: 0 0 36px rgba(59, 130, 246, 0.45);
+                transform: scale(1.04);
             }
         }
 
         .header h1 {
-            font-size: 18px;
-            font-weight: 700;
-            background: linear-gradient(135deg, var(--text-primary), var(--accent-cyan));
+            font-size: 17px;
+            font-weight: 800;
+            letter-spacing: -0.3px;
+            background: linear-gradient(135deg, var(--text-0) 30%, var(--cyan));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
         .header-sub {
             font-size: 11px;
-            color: var(--text-muted);
+            color: var(--text-4);
+            font-weight: 500;
+            letter-spacing: 0.3px;
         }
 
         .header-right {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 16px;
         }
 
-        .sys-badge {
-            display: flex;
+        .sys-pill {
+            display: inline-flex;
             align-items: center;
             gap: 8px;
-            padding: 5px 14px;
+            padding: 6px 16px;
             border-radius: 20px;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 0.3px;
-        }
-
-        .sys-badge.ok {
-            background: var(--glow-green);
-            color: var(--accent-green);
-            border: 1px solid rgba(16, 185, 129, 0.25);
-        }
-
-        .sys-badge.bad {
-            background: var(--glow-red);
-            color: var(--accent-red);
-            border: 1px solid rgba(239, 68, 68, 0.25);
-        }
-
-        .dot {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            animation: blink 2s ease infinite;
-        }
-
-        .dot.g {
-            background: var(--accent-green);
-        }
-
-        .dot.r {
-            background: var(--accent-red);
-        }
-
-        @keyframes blink {
-
-            0%,
-            100% {
-                opacity: 1;
-            }
-
-            50% {
-                opacity: 0.3;
-            }
-        }
-
-        .timer {
             font-size: 11px;
-            color: var(--text-muted);
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
         }
 
-        /* ── Layout ── */
+        .sys-pill.ok {
+            background: var(--green-dim);
+            color: var(--green);
+            border: 1px solid rgba(34, 197, 94, 0.22);
+        }
+
+        .sys-pill.bad {
+            background: var(--red-dim);
+            color: var(--red);
+            border: 1px solid rgba(239, 68, 68, 0.22);
+        }
+
+        .pulse {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            position: relative;
+        }
+
+        .pulse::after {
+            content: '';
+            position: absolute;
+            inset: -3px;
+            border-radius: 50%;
+            animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+            opacity: 0.6;
+        }
+
+        .pulse.g {
+            background: var(--green);
+        }
+
+        .pulse.g::after {
+            background: var(--green);
+        }
+
+        .pulse.r {
+            background: var(--red);
+        }
+
+        .pulse.r::after {
+            background: var(--red);
+        }
+
+        @keyframes ping {
+
+            75%,
+            100% {
+                transform: scale(2.2);
+                opacity: 0;
+            }
+        }
+
+        .timer-chip {
+            font-family: var(--mono);
+            font-size: 11px;
+            font-weight: 500;
+            color: var(--text-4);
+            padding: 4px 10px;
+            border-radius: 8px;
+            background: var(--bg-2);
+            border: 1px solid var(--border-1);
+        }
+
+        /* ─────────────────────────────────────────────────
+           LAYOUT
+           ───────────────────────────────────────────────── */
         .main {
             position: relative;
             z-index: 1;
-            padding: 28px 32px;
-            max-width: 1440px;
+            padding: 28px;
+            max-width: 1480px;
             margin: 0 auto;
         }
 
-        .section-hdr {
+        .section-header {
             display: flex;
             align-items: center;
-            gap: 10px;
-            margin: 32px 0 16px;
+            gap: 12px;
+            margin: 36px 0 18px;
         }
 
-        .section-hdr:first-child {
-            margin-top: 0;
+        .section-header:first-child {
+            margin-top: 4px;
         }
 
-        .section-hdr h2 {
-            font-size: 13px;
+        .section-header h2 {
+            font-size: 12px;
             font-weight: 700;
-            color: var(--text-secondary);
+            color: var(--text-3);
             text-transform: uppercase;
-            letter-spacing: 1.2px;
+            letter-spacing: 1.5px;
+            white-space: nowrap;
         }
 
-        .section-hdr .line {
+        .section-header .divider {
             flex: 1;
             height: 1px;
-            background: linear-gradient(to right, var(--border), transparent);
+            background: linear-gradient(90deg, var(--border-1), transparent 80%);
         }
 
-        /* ── Cards Grid ── */
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 14px;
-        }
-
-        .svc-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 20px;
-            position: relative;
-            overflow: hidden;
-            transition: all 0.25s;
-        }
-
-        .svc-card:hover {
-            background: var(--bg-card-hover);
-            transform: translateY(-1px);
-            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
-        }
-
-        .svc-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 3px;
-        }
-
-        .svc-card.healthy::before {
-            background: linear-gradient(90deg, var(--accent-green), var(--accent-cyan));
-        }
-
-        .svc-card.unhealthy::before {
-            background: linear-gradient(90deg, var(--accent-red), var(--accent-amber));
-        }
-
-        .svc-card.unknown::before {
-            background: var(--text-muted);
-        }
-
-        .card-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 14px;
-        }
-
-        .card-name {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-size: 16px;
+        .section-header .count-badge {
+            font-family: var(--mono);
+            font-size: 10px;
             font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 6px;
+            background: var(--bg-3);
+            color: var(--text-3);
+            border: 1px solid var(--border-1);
         }
 
-        .card-ico {
-            width: 34px;
-            height: 34px;
-            border-radius: 9px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 16px;
-        }
-
-        .card-ico.gateway {
-            background: linear-gradient(135deg, #3b82f6, #2563eb);
-        }
-
-        .card-ico.auth {
-            background: linear-gradient(135deg, #8b5cf6, #7c3aed);
-        }
-
-        .card-ico.payment {
-            background: linear-gradient(135deg, #10b981, #059669);
-        }
-
-        .card-ico.database {
-            background: linear-gradient(135deg, #f59e0b, #d97706);
-        }
-
-        .card-ico.default {
-            background: linear-gradient(135deg, #64748b, #475569);
-        }
-
-        .h-badge {
-            padding: 3px 10px;
-            border-radius: 10px;
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.4px;
-        }
-
-        .h-badge.healthy {
-            background: var(--glow-green);
-            color: var(--accent-green);
-        }
-
-        .h-badge.unhealthy {
-            background: var(--glow-red);
-            color: var(--accent-red);
-        }
-
-        .h-badge.unknown {
-            background: rgba(100, 116, 139, 0.12);
-            color: var(--text-muted);
-        }
-
-        .card-metrics {
+        /* ─────────────────────────────────────────────────
+           CONTROL PANEL
+           ───────────────────────────────────────────────── */
+        .ctrl-panel {
+            background: var(--bg-2);
+            border: 1px solid var(--border-1);
+            border-radius: var(--radius);
+            padding: 22px 26px;
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 8px;
-            margin-bottom: 14px;
+            gap: 20px;
         }
 
-        .metric {
-            padding: 10px;
-            background: rgba(255, 255, 255, 0.02);
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.04);
-        }
-
-        .metric-lbl {
-            font-size: 10px;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            margin-bottom: 3px;
-        }
-
-        .metric-val {
-            font-size: 16px;
-            font-weight: 600;
-        }
-
-        .metric-val.good {
-            color: var(--accent-green);
-        }
-
-        .metric-val.warn {
-            color: var(--accent-amber);
-        }
-
-        .metric-val.bad {
-            color: var(--accent-red);
-        }
-
-        .metric-val.mute {
-            color: var(--text-secondary);
-        }
-
-        .card-actions {
+        .ctrl-block {
             display: flex;
-            gap: 6px;
+            align-items: center;
+            gap: 14px;
             flex-wrap: wrap;
-            padding-top: 12px;
-            border-top: 1px solid var(--border);
         }
 
-        /* ── Buttons ── */
-        .btn {
-            padding: 6px 12px;
-            border-radius: 8px;
-            border: 1px solid var(--border);
+        .ctrl-title {
             font-size: 11px;
-            font-weight: 600;
-            font-family: inherit;
-            cursor: pointer;
-            transition: all 0.2s;
+            font-weight: 700;
+            color: var(--text-3);
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            min-width: 110px;
+        }
+
+        .auto-pill {
             display: inline-flex;
             align-items: center;
-            gap: 5px;
-            background: var(--bg-secondary);
-            color: var(--text-secondary);
+            gap: 8px;
+            padding: 5px 14px;
+            border-radius: 14px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        .auto-pill.on {
+            background: var(--green-dim);
+            color: var(--green);
+            border: 1px solid rgba(34, 197, 94, 0.25);
+        }
+
+        .auto-pill.off {
+            background: var(--bg-3);
+            color: var(--text-4);
+            border: 1px solid var(--border-1);
+        }
+
+        /* ─────────────────────────────────────────────────
+           BUTTONS
+           ───────────────────────────────────────────────── */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 14px;
+            border-radius: 10px;
+            border: 1px solid var(--border-1);
+            background: var(--bg-2);
+            color: var(--text-2);
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+            user-select: none;
         }
 
         .btn:hover {
-            background: var(--bg-card-hover);
-            color: var(--text-primary);
-            border-color: var(--border-active);
+            background: var(--bg-3);
+            color: var(--text-0);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
         }
 
         .btn:active {
-            transform: scale(0.97);
+            transform: translateY(0) scale(0.97);
         }
 
         .btn:disabled {
-            opacity: 0.4;
+            opacity: 0.35;
             cursor: not-allowed;
-        }
-
-        .btn.danger {
-            border-color: rgba(239, 68, 68, 0.3);
-            color: var(--accent-red);
-        }
-
-        .btn.danger:hover {
-            background: var(--glow-red);
-            border-color: var(--accent-red);
-        }
-
-        .btn.warning {
-            border-color: rgba(245, 158, 11, 0.3);
-            color: var(--accent-amber);
-        }
-
-        .btn.warning:hover {
-            background: var(--glow-amber);
-            border-color: var(--accent-amber);
-        }
-
-        .btn.success {
-            border-color: rgba(16, 185, 129, 0.3);
-            color: var(--accent-green);
-        }
-
-        .btn.success:hover {
-            background: var(--glow-green);
-            border-color: var(--accent-green);
+            transform: none !important;
         }
 
         .btn.primary {
             border-color: rgba(59, 130, 246, 0.3);
-            color: var(--accent-blue);
+            color: var(--blue);
         }
 
         .btn.primary:hover {
-            background: var(--glow-blue);
-            border-color: var(--accent-blue);
+            background: var(--blue-dim);
+            border-color: var(--blue);
+            box-shadow: 0 4px 20px rgba(59, 130, 246, 0.15);
+        }
+
+        .btn.success {
+            border-color: rgba(34, 197, 94, 0.3);
+            color: var(--green);
+        }
+
+        .btn.success:hover {
+            background: var(--green-dim);
+            border-color: var(--green);
+            box-shadow: 0 4px 20px rgba(34, 197, 94, 0.12);
+        }
+
+        .btn.danger {
+            border-color: rgba(239, 68, 68, 0.3);
+            color: var(--red);
+        }
+
+        .btn.danger:hover {
+            background: var(--red-dim);
+            border-color: var(--red);
+            box-shadow: 0 4px 20px rgba(239, 68, 68, 0.12);
+        }
+
+        .btn.warning {
+            border-color: rgba(245, 158, 11, 0.3);
+            color: var(--amber);
+        }
+
+        .btn.warning:hover {
+            background: var(--amber-dim);
+            border-color: var(--amber);
         }
 
         .btn.lg {
-            padding: 10px 20px;
+            padding: 10px 22px;
             font-size: 13px;
+            border-radius: 12px;
+        }
+
+        .btn .ico {
+            font-size: 14px;
+        }
+
+        select.select {
+            appearance: none;
+            padding: 7px 30px 7px 12px;
             border-radius: 10px;
+            border: 1px solid var(--border-1);
+            background: var(--bg-2);
+            color: var(--text-1);
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%2364748b' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 10px center;
         }
 
-        /* ── Control Panel ── */
-        .ctrl-panel {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 24px;
+        select.select:focus {
+            outline: none;
+            border-color: var(--blue);
         }
 
-        .ctrl-row {
+        /* ─────────────────────────────────────────────────
+           SERVICE CARDS
+           ───────────────────────────────────────────────── */
+        .svc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 16px;
+        }
+
+        .svc-card {
+            background: var(--bg-2);
+            border: 1px solid var(--border-1);
+            border-radius: var(--radius);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .svc-card:hover {
+            border-color: var(--border-2);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-card);
+        }
+
+        /* Top accent bar */
+        .svc-accent {
+            height: 3px;
+            width: 100%;
+            transition: background 0.4s;
+        }
+
+        .svc-card.healthy .svc-accent {
+            background: linear-gradient(90deg, var(--green), var(--cyan));
+        }
+
+        .svc-card.unhealthy .svc-accent {
+            background: linear-gradient(90deg, var(--red), var(--amber));
+            animation: accent-pulse 1.8s ease-in-out infinite;
+        }
+
+        .svc-card.unknown .svc-accent {
+            background: var(--text-4);
+        }
+
+        @keyframes accent-pulse {
+
+            0%,
+            100% {
+                opacity: 1
+            }
+
+            50% {
+                opacity: 0.5
+            }
+        }
+
+        .svc-body {
+            padding: 20px 22px 18px;
+        }
+
+        .svc-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+
+        .svc-name {
             display: flex;
             align-items: center;
-            gap: 16px;
+            gap: 12px;
+        }
+
+        .svc-ico {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            display: grid;
+            place-items: center;
+            font-size: 17px;
+            position: relative;
+        }
+
+        .svc-ico::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 10px;
+            background: inherit;
+            filter: blur(12px);
+            opacity: 0.35;
+            z-index: -1;
+        }
+
+        .svc-ico.gateway {
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+        }
+
+        .svc-ico.auth {
+            background: linear-gradient(135deg, #a855f7, #7c3aed);
+        }
+
+        .svc-ico.payment {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+        }
+
+        .svc-ico.database {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+        }
+
+        .svc-ico.default {
+            background: linear-gradient(135deg, #64748b, #475569);
+        }
+
+        .svc-label {
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: -0.2px;
+        }
+
+        .status-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 12px;
+            border-radius: 10px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .status-chip.healthy {
+            background: var(--green-dim);
+            color: var(--green);
+        }
+
+        .status-chip.unhealthy {
+            background: var(--red-dim);
+            color: var(--red);
+        }
+
+        .status-chip.unknown {
+            background: var(--bg-3);
+            color: var(--text-4);
+        }
+
+        .svc-metrics {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .met {
+            padding: 10px 12px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.015);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        .met-label {
+            font-size: 9px;
+            font-weight: 600;
+            color: var(--text-4);
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 4px;
+        }
+
+        .met-value {
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .met-value.good {
+            color: var(--green);
+        }
+
+        .met-value.warn {
+            color: var(--amber);
+        }
+
+        .met-value.bad {
+            color: var(--red);
+        }
+
+        .met-value.mute {
+            color: var(--text-3);
+        }
+
+        .svc-actions {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-1);
+        }
+
+        /* ─────────────────────────────────────────────────
+           DEPENDENCY GRAPH
+           ───────────────────────────────────────────────── */
+        .dep-panel {
+            background: var(--bg-2);
+            border: 1px solid var(--border-1);
+            border-radius: var(--radius);
+            padding: 20px 24px;
+        }
+
+        .dep-flow {
+            display: flex;
+            align-items: center;
+            gap: 6px;
             flex-wrap: wrap;
         }
 
-        .ctrl-label {
-            font-size: 13px;
-            font-weight: 500;
-            color: var(--text-secondary);
-            min-width: 120px;
-        }
-
-        .auto-status {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            padding: 6px 16px;
+        .dep-node {
+            padding: 8px 16px;
             border-radius: 10px;
             font-size: 12px;
+            font-weight: 700;
+            border: 1px solid var(--border-1);
+            background: var(--bg-3);
+            transition: all 0.25s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .dep-node.healthy {
+            border-color: rgba(34, 197, 94, 0.3);
+            background: var(--green-dim);
+            color: var(--green);
+        }
+
+        .dep-node.unhealthy {
+            border-color: rgba(239, 68, 68, 0.3);
+            background: var(--red-dim);
+            color: var(--red);
+            box-shadow: var(--shadow-glow-red);
+        }
+
+        .dep-arrow {
+            color: var(--text-4);
+            font-size: 16px;
+            font-weight: 300;
+        }
+
+        /* ─────────────────────────────────────────────────
+           PREDICTION CARDS
+           ───────────────────────────────────────────────── */
+        .pred-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 16px;
+        }
+
+        .pred-card {
+            background: var(--bg-2);
+            border: 1px solid var(--border-1);
+            border-radius: var(--radius);
+            overflow: hidden;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .pred-card:hover {
+            border-color: var(--border-2);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-card);
+        }
+
+        .pred-accent {
+            height: 3px;
+            transition: background 0.5s;
+        }
+
+        .pred-card.stable .pred-accent {
+            background: linear-gradient(90deg, var(--green), var(--cyan));
+        }
+
+        .pred-card.warning .pred-accent {
+            background: linear-gradient(90deg, var(--amber), var(--pink));
+        }
+
+        .pred-card.critical .pred-accent {
+            background: linear-gradient(90deg, var(--red), var(--amber));
+            animation: accent-pulse 1.2s ease-in-out infinite;
+        }
+
+        /* glow overlay for critical */
+        .pred-card.critical::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: radial-gradient(ellipse at center, rgba(239, 68, 68, 0.04), transparent 70%);
+            animation: glow-throb 2s ease-in-out infinite;
+        }
+
+        @keyframes glow-throb {
+
+            0%,
+            100% {
+                opacity: 0.6
+            }
+
+            50% {
+                opacity: 1
+            }
+        }
+
+        .pred-body-wrap {
+            padding: 22px;
+        }
+
+        .pred-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .pred-svc-name {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .risk-chip {
+            padding: 4px 12px;
+            border-radius: 10px;
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+
+        .risk-chip.stable {
+            background: var(--green-dim);
+            color: var(--green);
+        }
+
+        .risk-chip.warning {
+            background: var(--amber-dim);
+            color: var(--amber);
+        }
+
+        .risk-chip.critical {
+            background: var(--red-dim);
+            color: var(--red);
+            animation: chip-flash 1.2s ease infinite;
+        }
+
+        @keyframes chip-flash {
+
+            0%,
+            100% {
+                opacity: 1
+            }
+
+            50% {
+                opacity: 0.65
+            }
+        }
+
+        .pred-content {
+            display: flex;
+            gap: 22px;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        /* ── Ring gauge ── */
+        .ring-container {
+            position: relative;
+            width: 110px;
+            height: 110px;
+            flex-shrink: 0;
+        }
+
+        .ring-track {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.04);
+            stroke-width: 7;
+        }
+
+        .ring-value {
+            fill: none;
+            stroke-width: 7;
+            stroke-linecap: round;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+            transition: stroke-dashoffset 1.4s cubic-bezier(0.4, 0, 0.15, 1), stroke 0.6s ease;
+            filter: drop-shadow(0 0 8px currentColor);
+        }
+
+        .ring-glow {
+            fill: none;
+            stroke-width: 12;
+            stroke-linecap: round;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+            opacity: 0.15;
+            transition: stroke-dashoffset 1.4s cubic-bezier(0.4, 0, 0.15, 1);
+        }
+
+        .ring-info {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+
+        .ring-pct {
+            font-family: var(--mono);
+            font-size: 26px;
+            font-weight: 800;
+            line-height: 1;
+            transition: color 0.5s;
+        }
+
+        .ring-sub {
+            font-size: 9px;
             font-weight: 600;
+            color: var(--text-4);
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-top: 2px;
         }
 
-        .auto-status.running {
-            background: var(--glow-green);
-            color: var(--accent-green);
-            border: 1px solid rgba(16, 185, 129, 0.25);
+        /* ── Sparkline ── */
+        .spark-section {
+            flex: 1;
+            min-width: 0;
         }
 
-        .auto-status.stopped {
-            background: rgba(100, 116, 139, 0.1);
-            color: var(--text-muted);
-            border: 1px solid var(--border);
+        .spark-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
         }
 
-        /* ── Toast Notifications ── */
-        .toast-container {
+        .spark-label {
+            font-size: 10px;
+            font-weight: 600;
+            color: var(--text-4);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .spark-now {
+            font-family: var(--mono);
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .spark-box {
+            width: 100%;
+            height: 54px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.012);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .spark-box svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .spark-line {
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .spark-area-fill {
+            opacity: 0.12;
+        }
+
+        .spark-dot {
+            filter: drop-shadow(0 0 5px currentColor);
+        }
+
+        /* source tag */
+        .src-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 2px 8px;
+            border-radius: 6px;
+            font-size: 9px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .src-tag.live {
+            background: var(--blue-dim);
+            color: var(--blue);
+        }
+
+        .src-tag.lstm {
+            background: var(--purple-dim);
+            color: var(--purple);
+        }
+
+        /* metric strip */
+        .pred-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+            border-top: 1px solid var(--border-1);
+        }
+
+        .pred-met {
+            text-align: center;
+            padding: 12px 6px;
+            border-right: 1px solid var(--border-1);
+        }
+
+        .pred-met:last-child {
+            border-right: none;
+        }
+
+        .pred-met-lbl {
+            font-size: 9px;
+            font-weight: 600;
+            color: var(--text-4);
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 3px;
+        }
+
+        .pred-met-val {
+            font-family: var(--mono);
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        /* ─────────────────────────────────────────────────
+           HEALING LOG
+           ───────────────────────────────────────────────── */
+        .log-panel {
+            background: var(--bg-2);
+            border: 1px solid var(--border-1);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .log-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 22px;
+            border-bottom: 1px solid var(--border-1);
+        }
+
+        .log-header span {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-3);
+        }
+
+        .log-list {
+            max-height: 370px;
+            overflow-y: auto;
+            scrollbar-width: thin;
+            scrollbar-color: var(--border-1) transparent;
+        }
+
+        .log-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 11px 22px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+            transition: background 0.15s;
+        }
+
+        .log-row:hover {
+            background: rgba(255, 255, 255, 0.015);
+        }
+
+        .log-ico {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: grid;
+            place-items: center;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .log-ico.ok {
+            background: var(--green-dim);
+        }
+
+        .log-ico.fail {
+            background: var(--red-dim);
+        }
+
+        .log-ico.info {
+            background: var(--blue-dim);
+        }
+
+        .log-detail {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .log-action {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-1);
+        }
+
+        .log-time {
+            font-size: 10px;
+            color: var(--text-4);
+            font-family: var(--mono);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 48px 20px;
+            color: var(--text-4);
+        }
+
+        .empty-state .empty-ico {
+            font-size: 32px;
+            margin-bottom: 10px;
+            opacity: 0.6;
+        }
+
+        .empty-state p {
+            font-size: 13px;
+        }
+
+        /* ─────────────────────────────────────────────────
+           TOASTS
+           ───────────────────────────────────────────────── */
+        .toast-zone {
             position: fixed;
             bottom: 24px;
             right: 24px;
@@ -508,471 +1101,77 @@
         }
 
         .toast {
-            padding: 12px 20px;
-            border-radius: 10px;
-            font-size: 13px;
-            font-weight: 500;
-            backdrop-filter: blur(16px);
-            animation: toast-in 0.3s ease;
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 10px;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            backdrop-filter: blur(20px);
             max-width: 400px;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            animation: toast-enter 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
         }
 
         .toast.success {
-            background: rgba(16, 185, 129, 0.15);
-            color: var(--accent-green);
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            background: rgba(34, 197, 94, 0.14);
+            color: var(--green);
+            border: 1px solid rgba(34, 197, 94, 0.25);
         }
 
         .toast.error {
-            background: rgba(239, 68, 68, 0.15);
-            color: var(--accent-red);
-            border: 1px solid rgba(239, 68, 68, 0.3);
+            background: rgba(239, 68, 68, 0.14);
+            color: var(--red);
+            border: 1px solid rgba(239, 68, 68, 0.25);
         }
 
         .toast.info {
-            background: rgba(59, 130, 246, 0.15);
-            color: var(--accent-blue);
-            border: 1px solid rgba(59, 130, 246, 0.3);
+            background: rgba(59, 130, 246, 0.14);
+            color: var(--blue);
+            border: 1px solid rgba(59, 130, 246, 0.25);
         }
 
-        @keyframes toast-in {
+        @keyframes toast-enter {
             from {
                 opacity: 0;
-                transform: translateY(20px);
+                transform: translateY(16px) scale(0.96);
             }
 
             to {
                 opacity: 1;
-                transform: translateY(0);
+                transform: translateY(0) scale(1);
             }
         }
 
-        /* ── Dep Graph ── */
-        .dep-graph {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 20px;
-        }
-
-        .dep-chain {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            flex-wrap: wrap;
-            padding: 8px 0;
-        }
-
-        .dep-node {
-            padding: 7px 14px;
-            border-radius: 8px;
-            font-size: 12px;
-            font-weight: 600;
-            border: 1px solid var(--border);
-            background: var(--bg-secondary);
-            transition: all 0.2s;
-        }
-
-        .dep-node.healthy {
-            border-color: rgba(16, 185, 129, 0.35);
-            background: var(--glow-green);
-            color: var(--accent-green);
-        }
-
-        .dep-node.unhealthy {
-            border-color: rgba(239, 68, 68, 0.35);
-            background: var(--glow-red);
-            color: var(--accent-red);
-        }
-
-        .dep-arrow {
-            color: var(--text-muted);
-            font-size: 14px;
-        }
-
-        /* ── Prediction Cards ── */
-        .pred-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 14px;
-        }
-
-        .pred-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 22px;
-            position: relative;
-            overflow: hidden;
-            transition: all 0.3s;
-        }
-
-        .pred-card:hover {
-            background: var(--bg-card-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-        }
-
-        .pred-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 3px;
-            transition: background 0.5s;
-        }
-
-        .pred-card.stable::before {
-            background: linear-gradient(90deg, var(--accent-green), var(--accent-cyan));
-        }
-
-        .pred-card.warning::before {
-            background: linear-gradient(90deg, var(--accent-amber), var(--accent-pink));
-        }
-
-        .pred-card.critical::before {
-            background: linear-gradient(90deg, var(--accent-red), var(--accent-amber));
-            animation: danger-pulse 1.5s ease-in-out infinite;
-        }
-
-        @keyframes danger-pulse {
-
-            0%,
-            100% {
-                opacity: 1;
-            }
-
-            50% {
-                opacity: 0.6;
-            }
-        }
-
-        .pred-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 16px;
-        }
-
-        .pred-svc {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-size: 15px;
-            font-weight: 600;
-        }
-
-        .risk-badge {
-            padding: 4px 12px;
-            border-radius: 10px;
-            font-size: 10px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.6px;
-        }
-
-        .risk-badge.stable {
-            background: var(--glow-green);
-            color: var(--accent-green);
-        }
-
-        .risk-badge.warning {
-            background: var(--glow-amber);
-            color: var(--accent-amber);
-        }
-
-        .risk-badge.critical {
-            background: var(--glow-red);
-            color: var(--accent-red);
-            animation: badge-flash 1s ease infinite;
-        }
-
-        @keyframes badge-flash {
-
-            0%,
-            100% {
-                opacity: 1;
-            }
-
-            50% {
-                opacity: 0.7;
-            }
-        }
-
-        .pred-body {
-            display: flex;
-            gap: 20px;
-            align-items: center;
-            margin-bottom: 16px;
-        }
-
-        /* Animated Ring Gauge */
-        .ring-wrap {
-            position: relative;
-            width: 100px;
-            height: 100px;
-            flex-shrink: 0;
-        }
-
-        .ring-bg {
-            fill: none;
-            stroke: rgba(255, 255, 255, 0.04);
-            stroke-width: 8;
-        }
-
-        .ring-fill {
-            fill: none;
-            stroke-width: 8;
-            stroke-linecap: round;
-            transform: rotate(-90deg);
-            transform-origin: 50% 50%;
-            transition: stroke-dashoffset 1.2s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.5s ease;
-            filter: drop-shadow(0 0 6px currentColor);
-        }
-
-        .ring-center {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            text-align: center;
-        }
-
-        .ring-pct {
-            font-size: 22px;
-            font-weight: 800;
-            transition: color 0.5s;
-        }
-
-        .ring-lbl {
-            font-size: 9px;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        /* Sparkline Area */
-        .spark-area {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .spark-header {
-            display: flex;
-            justify-content: space-between;
-            margin-bottom: 6px;
-        }
-
-        .spark-title {
-            font-size: 10px;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .spark-val {
-            font-size: 11px;
-            font-weight: 600;
-        }
-
-        .sparkline-container {
-            width: 100%;
-            height: 50px;
-            position: relative;
-            background: rgba(255, 255, 255, 0.01);
-            border-radius: 6px;
-            border: 1px solid rgba(255, 255, 255, 0.03);
-            overflow: hidden;
-        }
-
-        .sparkline-svg {
-            width: 100%;
-            height: 100%;
-        }
-
-        .spark-line {
-            fill: none;
-            stroke-width: 2;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-            transition: d 0.5s ease;
-        }
-
-        .spark-fill {
-            opacity: 0.1;
-            transition: d 0.5s ease;
-        }
-
-        .spark-dot {
-            r: 3;
-            transition: cx 0.5s ease, cy 0.5s ease, fill 0.5s;
-            filter: drop-shadow(0 0 4px currentColor);
-        }
-
-        /* Metric strip under sparkline */
-        .pred-metrics {
-            display: flex;
-            gap: 12px;
-            padding-top: 12px;
-            border-top: 1px solid var(--border);
-        }
-
-        .pred-metric {
-            flex: 1;
-            text-align: center;
-        }
-
-        .pred-metric-lbl {
-            font-size: 9px;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.4px;
-            margin-bottom: 2px;
-        }
-
-        .pred-metric-val {
-            font-size: 13px;
-            font-weight: 600;
-        }
-
-        .source-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 4px;
-            padding: 2px 8px;
-            border-radius: 6px;
-            font-size: 9px;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.3px;
-        }
-
-        .source-tag.live {
-            background: var(--glow-blue);
-            color: var(--accent-blue);
-        }
-
-        .source-tag.lstm {
-            background: var(--glow-purple);
-            color: var(--accent-purple);
-        }
-
-        /* ── Log ── */
-        .log-box {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            overflow: hidden;
-        }
-
-        .log-hdr {
-            padding: 14px 20px;
-            border-bottom: 1px solid var(--border);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .log-list {
-            max-height: 340px;
-            overflow-y: auto;
-            scrollbar-width: thin;
-            scrollbar-color: var(--border) transparent;
-        }
-
-        .log-row {
-            padding: 10px 20px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.02);
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            transition: background 0.15s;
-        }
-
-        .log-row:hover {
-            background: rgba(255, 255, 255, 0.02);
-        }
-
-        .log-ico {
-            width: 30px;
-            height: 30px;
-            border-radius: 7px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 13px;
-            flex-shrink: 0;
-        }
-
-        .log-ico.ok {
-            background: var(--glow-green);
-            color: var(--accent-green);
-        }
-
-        .log-ico.fail {
-            background: var(--glow-red);
-            color: var(--accent-red);
-        }
-
-        .log-ico.info {
-            background: var(--glow-blue);
-            color: var(--accent-blue);
-        }
-
-        .log-detail {
-            flex: 1;
-        }
-
-        .log-action {
-            font-size: 12px;
-            font-weight: 500;
-        }
-
-        .log-time {
-            font-size: 10px;
-            color: var(--text-muted);
-        }
-
-        .empty {
-            text-align: center;
-            padding: 40px 20px;
-            color: var(--text-muted);
-        }
-
-        .empty .ico {
-            font-size: 28px;
-            margin-bottom: 10px;
-        }
-
-        @media (max-width:768px) {
-            .header {
-                padding: 14px 16px;
-            }
-
+        /* ─────────────────────────────────────────────────
+           RESPONSIVE
+           ───────────────────────────────────────────────── */
+        @media (max-width:900px) {
             .main {
                 padding: 16px;
             }
 
-            .cards {
+            .header {
+                padding: 12px 16px;
+            }
+
+            .ctrl-panel {
                 grid-template-columns: 1fr;
             }
 
+            .svc-grid,
             .pred-grid {
                 grid-template-columns: 1fr;
             }
 
-            .pred-body {
-                flex-direction: column;
-            }
-
-            .ctrl-row {
+            .pred-content {
                 flex-direction: column;
                 align-items: stretch;
+            }
+
+            .ring-container {
+                margin: 0 auto;
             }
         }
     </style>
@@ -980,322 +1179,313 @@
 
 <body>
 
+    <!-- ═══════ HEADER ═══════ -->
     <header class="header">
         <div class="header-left">
             <div class="logo">🛡️</div>
             <div>
                 <h1>Self-Healing Command Center</h1>
-                <span class="header-sub">Dynamic Monitoring & Control Dashboard</span>
+                <div class="header-sub">AI-Powered Infrastructure Monitoring</div>
             </div>
         </div>
         <div class="header-right">
-            <div id="sysBadge" class="sys-badge ok">
-                <span class="dot g" id="sysDot"></span>
-                <span id="sysText">All Systems Online</span>
+            <div id="sysPill" class="sys-pill ok">
+                <span class="pulse g" id="sysPulse"></span>
+                <span id="sysLabel">All Systems Operational</span>
             </div>
-            <span class="timer" id="timer">⟳ 5s</span>
+            <span class="timer-chip" id="timer">⟳ 5s</span>
         </div>
     </header>
 
     <main class="main">
 
-        <!-- ── CONTROL PANEL ── -->
-        <div class="section-hdr">
+        <!-- ═══════ CONTROL PANEL ═══════ -->
+        <div class="section-header">
             <h2>🎮 Control Panel</h2>
-            <div class="line"></div>
+            <div class="divider"></div>
         </div>
         <div class="ctrl-panel">
-            <div class="ctrl-row" style="margin-bottom: 16px;">
-                <span class="ctrl-label">🔧 Manual Healing</span>
-                <button class="btn primary lg" onclick="triggerHeal()">⚡ Run Healing Cycle</button>
-                <span style="color:var(--text-muted);font-size:12px">One-shot root cause analysis + cascade
-                    restart</span>
+            <div class="ctrl-block">
+                <span class="ctrl-title">🔧 Manual Healing</span>
+                <button class="btn primary lg" onclick="triggerHeal()"><span class="ico">⚡</span> Run Healing
+                    Cycle</button>
             </div>
-            <div class="ctrl-row">
-                <span class="ctrl-label">🤖 Auto-Healer</span>
-                <div id="autoStatus" class="auto-status stopped"><span class="dot r"></span> Stopped</div>
+            <div class="ctrl-block">
+                <span class="ctrl-title">🤖 Auto-Healer</span>
+                <div id="autoPill" class="auto-pill off"><span class="pulse r"></span> Stopped</div>
                 <button class="btn success" id="btnStart" onclick="startAutoHealer()">▶ Start</button>
                 <button class="btn danger" id="btnStop" onclick="stopAutoHealer()" disabled>■ Stop</button>
-                <select id="intervalSelect"
-                    style="padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg-input);color:var(--text-primary);font-size:12px;font-family:inherit;">
-                    <option value="5">Every 5s</option>
-                    <option value="10">Every 10s</option>
-                    <option value="15" selected>Every 15s</option>
-                    <option value="30">Every 30s</option>
-                    <option value="60">Every 60s</option>
+                <select class="select" id="intervalSel">
+                    <option value="5">5s</option>
+                    <option value="10">10s</option>
+                    <option value="15" selected>15s</option>
+                    <option value="30">30s</option>
+                    <option value="60">60s</option>
                 </select>
             </div>
         </div>
 
-        <!-- ── SERVICE CARDS ── -->
-        <div class="section-hdr">
+        <!-- ═══════ SERVICES ═══════ -->
+        <div class="section-header">
             <h2>⚡ Live Services</h2>
-            <div class="line"></div>
+            <div class="divider"></div>
+            <span class="count-badge" id="svcCount">0</span>
         </div>
-        <div class="cards" id="svcCards"></div>
+        <div class="svc-grid" id="svcGrid"></div>
 
-        <!-- ── DEPENDENCY GRAPH ── -->
-        <div class="section-hdr">
-            <h2>🔗 Dependency Order</h2>
-            <div class="line"></div>
+        <!-- ═══════ DEPENDENCY GRAPH ═══════ -->
+        <div class="section-header">
+            <h2>🔗 Dependency Chain</h2>
+            <div class="divider"></div>
         </div>
-        <div class="dep-graph">
-            <div class="dep-chain" id="depChain"></div>
+        <div class="dep-panel">
+            <div class="dep-flow" id="depFlow"></div>
         </div>
 
-        <!-- ── PREDICTIONS ── -->
-        <div class="section-hdr">
-            <h2>🧠 LSTM Failure Predictions — Live Analysis</h2>
-            <div class="line"></div>
+        <!-- ═══════ PREDICTIONS ═══════ -->
+        <div class="section-header">
+            <h2>🧠 Failure Predictions — Live</h2>
+            <div class="divider"></div>
+            <span class="count-badge" id="predBadge">LSTM</span>
         </div>
         <div class="pred-grid" id="predGrid"></div>
 
-        <!-- ── HEALING LOG ── -->
-        <div class="section-hdr">
+        <!-- ═══════ HEALING LOG ═══════ -->
+        <div class="section-header">
             <h2>📋 Healing Action Log</h2>
-            <div class="line"></div>
+            <div class="divider"></div>
+            <span class="count-badge" id="logCountBadge">0</span>
         </div>
-        <div class="log-box">
-            <div class="log-hdr">
-                <span style="font-size:12px;color:var(--text-secondary)">Recent Actions</span>
-                <span style="font-size:11px;color:var(--text-muted)" id="logCount">0 entries</span>
+        <div class="log-panel">
+            <div class="log-header">
+                <span>Recent Actions</span>
+                <span id="logCount" style="font-family:var(--mono);font-size:11px;color:var(--text-4)">0 entries</span>
             </div>
             <div class="log-list" id="logList">
-                <div class="empty">
-                    <div class="ico">📭</div>No healing actions yet
+                <div class="empty-state">
+                    <div class="empty-ico">📭</div>
+                    <p>No healing actions yet</p>
                 </div>
             </div>
         </div>
 
     </main>
 
-    <div class="toast-container" id="toasts"></div>
+    <div class="toast-zone" id="toasts"></div>
 
+    <!-- ═══════ JAVASCRIPT ═══════ -->
     <script>
-        const ICONS = { gateway: '🌐', auth: '🔐', payment: '💳', database: '🗄️' };
-        const ICON_CLS = { gateway: 'gateway', auth: 'auth', payment: 'payment', database: 'database' };
-        const RISK_COLORS = { stable: '#10b981', warning: '#f59e0b', critical: '#ef4444' };
-
+        const SVC_ICONS = { gateway: '🌐', auth: '🔐', payment: '💳', database: '🗄️' };
+        const SVC_CLS = { gateway: 'gateway', auth: 'auth', payment: 'payment', database: 'database' };
+        const RISK_CLR = { stable: '#22c55e', warning: '#f59e0b', critical: '#ef4444' };
         let svcStatus = {};
-        let countdown = 5;
 
-        // ── Toast ──
+        /* ── Toast ── */
         function toast(msg, type = 'info') {
-            const c = document.getElementById('toasts');
-            const t = document.createElement('div');
+            const c = document.getElementById('toasts'), t = document.createElement('div');
             t.className = `toast ${type}`;
-            const ico = type === 'success' ? '✅' : type === 'error' ? '❌' : 'ℹ️';
+            const ico = { success: '✅', error: '❌', info: 'ℹ️' }[type] || 'ℹ️';
             t.innerHTML = `${ico} ${msg}`;
             c.appendChild(t);
-            setTimeout(() => { t.style.opacity = '0'; t.style.transform = 'translateY(20px)'; setTimeout(() => t.remove(), 300); }, 4000);
+            setTimeout(() => { t.style.opacity = '0'; t.style.transform = 'translateY(12px)'; setTimeout(() => t.remove(), 350) }, 4200);
         }
 
-        // ── API ──
-        async function api(url, opts) {
-            try { const r = await fetch(url, opts); return await r.json(); } catch { return null; }
-        }
+        /* ── API helper ── */
+        async function api(url, opts) { try { const r = await fetch(url, opts); return await r.json(); } catch { return null; } }
 
-        // ── Controls ──
-        async function injectFault(service, mode) {
-            toast(`Injecting ${mode} into ${service}...`, 'info');
-            const res = await api('/api/inject', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ service, mode }) });
-            if (res && res.success) toast(`${service}: ${mode} mode activated`, mode === 'normal' ? 'success' : 'error');
-            else toast(`Failed: ${res ? res.error : 'no response'}`, 'error');
+        /* ── Controls ── */
+        async function injectFault(s, m) {
+            toast(`Injecting ${m} → ${s}...`, 'info');
+            const r = await api('/api/inject', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ service: s, mode: m }) });
+            r && r.success ? toast(`${s}: ${m} activated`, m === 'normal' ? 'success' : 'error') : toast('Failed', 'error');
             setTimeout(refresh, 2000);
         }
-        async function restartSvc(service) {
-            toast(`Restarting ${service}...`, 'info');
-            const res = await api('/api/restart', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ service }) });
-            if (res && res.success) toast(`${service} restarted`, 'success');
-            else toast(`Restart failed`, 'error');
+        async function restartSvc(s) {
+            toast(`Restarting ${s}...`, 'info');
+            const r = await api('/api/restart', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ service: s }) });
+            r && r.success ? toast(`${s} restarted`, 'success') : toast('Restart failed', 'error');
             setTimeout(refresh, 3000);
         }
         async function triggerHeal() {
             toast('Running healing cycle...', 'info');
-            const res = await api('/api/heal', { method: 'POST', headers: { 'Content-Type': 'application/json' } });
-            if (res && res.success) toast('Healing complete!', 'success');
-            else toast(`Healing failed`, 'error');
+            const r = await api('/api/heal', { method: 'POST', headers: { 'Content-Type': 'application/json' } });
+            r && r.success ? toast('Healing complete!', 'success') : toast('Healing failed', 'error');
             setTimeout(refresh, 2000);
         }
         async function startAutoHealer() {
-            const interval = parseInt(document.getElementById('intervalSelect').value);
-            const res = await api('/api/auto-healer/start', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ interval }) });
-            if (res && res.success) { toast(`Auto-healer started (${interval}s)`, 'success'); updateAutoUI(true); }
-            else toast(res ? res.message : 'Failed', 'error');
+            const iv = parseInt(document.getElementById('intervalSel').value);
+            const r = await api('/api/auto-healer/start', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ interval: iv }) });
+            r && r.success ? (toast(`Auto-healer started (${iv}s)`, 'success'), setAutoUI(true)) : toast(r ? r.message : 'Failed', 'error');
         }
         async function stopAutoHealer() {
-            const res = await api('/api/auto-healer/stop', { method: 'POST' });
-            if (res && res.success) { toast('Auto-healer stopped', 'info'); updateAutoUI(false); }
+            const r = await api('/api/auto-healer/stop', { method: 'POST' });
+            r && r.success ? (toast('Auto-healer stopped', 'info'), setAutoUI(false)) : null;
         }
-        function updateAutoUI(running) {
-            const s = document.getElementById('autoStatus');
-            document.getElementById('btnStart').disabled = running;
-            document.getElementById('btnStop').disabled = !running;
-            if (running) { s.className = 'auto-status running'; s.innerHTML = '<span class="dot g"></span> Running'; }
-            else { s.className = 'auto-status stopped'; s.innerHTML = '<span class="dot r"></span> Stopped'; }
+        function setAutoUI(on) {
+            const p = document.getElementById('autoPill');
+            document.getElementById('btnStart').disabled = on;
+            document.getElementById('btnStop').disabled = !on;
+            p.className = on ? 'auto-pill on' : 'auto-pill off';
+            p.innerHTML = on ? '<span class="pulse g"></span> Running' : '<span class="pulse r"></span> Stopped';
         }
 
-        // ── Render Service Cards ──
-        function renderCards(status) {
-            const el = document.getElementById('svcCards');
-            if (!status) { el.innerHTML = '<div class="empty"><div class="ico">⚠️</div>Cannot fetch</div>'; return; }
+        /* ── Render Services ── */
+        function renderServices(status) {
+            const el = document.getElementById('svcGrid');
+            if (!status) { el.innerHTML = '<div class="empty-state"><div class="empty-ico">⚠️</div><p>Cannot reach API</p></div>'; return; }
             svcStatus = status;
+            const keys = Object.keys(status);
+            document.getElementById('svcCount').textContent = keys.length;
             let h = '';
             for (const [n, info] of Object.entries(status)) {
                 const cls = info.healthy ? 'healthy' : (info.status_code === null ? 'unknown' : 'unhealthy');
-                const ico = ICONS[n] || '📦', icoCls = ICON_CLS[n] || 'default';
-                const lat = info.latency !== null ? `${info.latency}s` : 'N/A';
+                const ico = SVC_ICONS[n] || '📦', icoCls = SVC_CLS[n] || 'default';
+                const lat = info.latency !== null ? `${info.latency}s` : '—';
                 const latCls = info.latency === null ? 'mute' : info.latency < 0.5 ? 'good' : info.latency < 2 ? 'warn' : 'bad';
                 const scCls = info.status_code === 200 ? 'good' : 'bad';
                 h += `<div class="svc-card ${cls}">
-            <div class="card-top">
-                <div class="card-name"><div class="card-ico ${icoCls}">${ico}</div>${n}</div>
-                <span class="h-badge ${cls}">${cls === 'healthy' ? '● Healthy' : cls === 'unhealthy' ? '● Down' : '○ Unknown'}</span>
-            </div>
-            <div class="card-metrics">
-                <div class="metric"><div class="metric-lbl">Latency</div><div class="metric-val ${latCls}">${lat}</div></div>
-                <div class="metric"><div class="metric-lbl">Status</div><div class="metric-val ${scCls}">${info.status_code || 'N/A'}</div></div>
-                <div class="metric"><div class="metric-lbl">Container</div><div class="metric-val mute" style="font-size:11px">${info.running ? '● Running' : '○ Stopped'}</div></div>
-                <div class="metric"><div class="metric-lbl">ID</div><div class="metric-val mute" style="font-size:10px">${(info.container_id || 'N/A').substring(0, 12)}</div></div>
-            </div>
-            <div class="card-actions">
-                <button class="btn danger" onclick="injectFault('${n}','latency')">💉 Latency</button>
-                <button class="btn danger" onclick="injectFault('${n}','crash')">💥 Crash</button>
-                <button class="btn success" onclick="injectFault('${n}','normal')">✅ Normal</button>
-                <button class="btn primary" onclick="restartSvc('${n}')">🔄 Restart</button>
+            <div class="svc-accent"></div>
+            <div class="svc-body">
+                <div class="svc-top">
+                    <div class="svc-name"><div class="svc-ico ${icoCls}">${ico}</div><span class="svc-label">${n}</span></div>
+                    <span class="status-chip ${cls}">${cls === 'healthy' ? '● Healthy' : cls === 'unhealthy' ? '● Down' : '○ Unknown'}</span>
+                </div>
+                <div class="svc-metrics">
+                    <div class="met"><div class="met-label">Latency</div><div class="met-value ${latCls}">${lat}</div></div>
+                    <div class="met"><div class="met-label">HTTP Status</div><div class="met-value ${scCls}">${info.status_code || '—'}</div></div>
+                    <div class="met"><div class="met-label">Container</div><div class="met-value mute" style="font-size:12px">${info.running ? '● Running' : '○ Stopped'}</div></div>
+                    <div class="met"><div class="met-label">ID</div><div class="met-value mute" style="font-size:10px">${(info.container_id || '—').substring(0, 12)}</div></div>
+                </div>
+                <div class="svc-actions">
+                    <button class="btn warning" onclick="injectFault('${n}','latency')">💉 Latency</button>
+                    <button class="btn danger" onclick="injectFault('${n}','crash')">💥 Crash</button>
+                    <button class="btn success" onclick="injectFault('${n}','normal')">✅ Normal</button>
+                    <button class="btn primary" onclick="restartSvc('${n}')">🔄 Restart</button>
+                </div>
             </div>
         </div>`;
             }
             el.innerHTML = h;
-            updateBadge(status);
+            updateSysBadge(status);
         }
-        function updateBadge(s) {
-            const b = document.getElementById('sysBadge'), d = document.getElementById('sysDot'), t = document.getElementById('sysText');
-            const allOk = Object.values(s).every(x => x.healthy);
-            if (allOk) { b.className = 'sys-badge ok'; d.className = 'dot g'; t.textContent = 'All Systems Online'; }
-            else { b.className = 'sys-badge bad'; d.className = 'dot r'; t.textContent = 'Degraded'; }
+        function updateSysBadge(s) {
+            const pill = document.getElementById('sysPill'), p = document.getElementById('sysPulse'), l = document.getElementById('sysLabel');
+            const ok = Object.values(s).every(x => x.healthy);
+            pill.className = ok ? 'sys-pill ok' : 'sys-pill bad';
+            p.className = ok ? 'pulse g' : 'pulse r';
+            l.textContent = ok ? 'All Systems Operational' : 'Degraded Performance';
         }
 
-        // ── Render Deps ──
-        function renderDeps(config) {
-            if (!config || !config.dependency_order) return;
-            const el = document.getElementById('depChain');
+        /* ── Render Deps ── */
+        function renderDeps(cfg) {
+            if (!cfg || !cfg.dependency_order) return;
+            const el = document.getElementById('depFlow');
             let h = '';
-            config.dependency_order.forEach((s, i) => {
+            cfg.dependency_order.forEach((s, i) => {
                 const ok = svcStatus[s] ? svcStatus[s].healthy : false;
-                h += `<span class="dep-node ${ok ? 'healthy' : 'unhealthy'}">${ICONS[s] || '📦'} ${s}</span>`;
-                if (i < config.dependency_order.length - 1) h += '<span class="dep-arrow">→</span>';
+                h += `<span class="dep-node ${ok ? 'healthy' : 'unhealthy'}">${SVC_ICONS[s] || '📦'} ${s}</span>`;
+                if (i < cfg.dependency_order.length - 1) h += '<span class="dep-arrow">→</span>';
             });
             el.innerHTML = h;
         }
 
-        // ── Build Sparkline SVG ──
-        function buildSparkline(history, color, width = 200, height = 46) {
-            if (!history || history.length < 2) {
-                return `<svg class="sparkline-svg" viewBox="0 0 ${width} ${height}"><text x="50%" y="50%" text-anchor="middle" fill="#484f58" font-size="9" font-family="Inter">Collecting data...</text></svg>`;
-            }
-            const pts = history.map(h => h.probability);
-            const maxVal = Math.max(...pts, 0.1);
-            const pad = 4;
-            const usableW = width - pad * 2;
-            const usableH = height - pad * 2;
-            const step = usableW / (pts.length - 1);
-
-            let pathD = '';
-            let fillD = `M ${pad} ${height - pad} `;
+        /* ── Sparkline SVG ── */
+        function sparkSVG(history, color, w = 200, h = 50) {
+            if (!history || history.length < 2)
+                return `<svg viewBox="0 0 ${w} ${h}"><text x="50%" y="55%" text-anchor="middle" fill="#475569" font-size="9" font-family="Inter" font-weight="600">Collecting data…</text></svg>`;
+            const pts = history.map(x => x.probability), mx = Math.max(...pts, 0.05), p = 5;
+            const uw = w - p * 2, uh = h - p * 2, step = uw / (pts.length - 1);
+            let path = '', fill = `M ${p} ${h - p} `;
             const coords = [];
-
             pts.forEach((v, i) => {
-                const x = pad + i * step;
-                const y = pad + usableH - (v / maxVal) * usableH;
+                const x = p + i * step, y = p + uh - (v / mx) * uh;
                 coords.push({ x, y });
-                if (i === 0) { pathD += `M ${x} ${y}`; fillD += `L ${x} ${y}`; }
-                else { pathD += ` L ${x} ${y}`; fillD += ` L ${x} ${y}`; }
+                if (i === 0) { path += `M ${x} ${y}`; fill += `L ${x} ${y}`; }
+                else { path += ` L ${x} ${y}`; fill += ` L ${x} ${y}`; }
             });
-            fillD += ` L ${pad + (pts.length - 1) * step} ${height - pad} Z`;
-
+            fill += ` L ${p + (pts.length - 1) * step} ${h - p} Z`;
             const last = coords[coords.length - 1];
-
-            return `<svg class="sparkline-svg" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none">
-        <defs>
-            <linearGradient id="sparkGrad_${color.replace('#', '')}" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="${color}" stop-opacity="0.3"/>
-                <stop offset="100%" stop-color="${color}" stop-opacity="0.02"/>
-            </linearGradient>
-        </defs>
-        <path class="spark-fill" d="${fillD}" fill="url(#sparkGrad_${color.replace('#', '')})" />
-        <path class="spark-line" d="${pathD}" stroke="${color}" />
-        <circle class="spark-dot" cx="${last.x}" cy="${last.y}" fill="${color}" />
+            const id = 'sg' + color.replace(/[^a-z0-9]/gi, '');
+            return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
+        <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="${color}" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="${color}" stop-opacity="0.02"/>
+        </linearGradient></defs>
+        <path class="spark-area-fill" d="${fill}" fill="url(#${id})"/>
+        <path class="spark-line" d="${path}" stroke="${color}"/>
+        <circle class="spark-dot" cx="${last.x}" cy="${last.y}" r="3" fill="${color}" style="color:${color}"/>
     </svg>`;
         }
 
-        // ── Render Predictions ──
+        /* ── Render Predictions ── */
         function renderPredictions(pred) {
             const el = document.getElementById('predGrid');
-            if (!pred) { el.innerHTML = '<div class="empty"><div class="ico">🧠</div>No predictions available</div>'; return; }
-
+            if (!pred) { el.innerHTML = '<div class="empty-state"><div class="empty-ico">🧠</div><p>No predictions</p></div>'; return; }
             let h = '';
             for (const [name, info] of Object.entries(pred)) {
                 const pct = Math.round(info.probability * 100);
                 const risk = info.risk || 'stable';
-                const color = RISK_COLORS[risk] || RISK_COLORS.stable;
-                const ico = ICONS[name] || '📦';
-                const circ = 2 * Math.PI * 42;
+                const clr = RISK_CLR[risk] || RISK_CLR.stable;
+                const ico = SVC_ICONS[name] || '📦';
+                const circ = 2 * Math.PI * 44;
                 const offset = circ - (pct / 100) * circ;
-                const latTxt = info.latency !== null ? `${info.latency}s` : 'N/A';
+                const latTxt = info.latency !== null ? `${info.latency}s` : '—';
                 const srcCls = info.source === 'lstm+live' ? 'lstm' : 'live';
                 const srcTxt = info.source === 'lstm+live' ? '🧠 LSTM+Live' : '📡 Live';
-                const riskLabel = risk === 'critical' ? '⚠️ CRITICAL' : risk === 'warning' ? '⚡ WARNING' : '✅ STABLE';
-                const sparkSvg = buildSparkline(info.history, color);
+                const riskLbl = risk === 'critical' ? '⚠️ CRITICAL' : risk === 'warning' ? '⚡ WARNING' : '✅ STABLE';
+                const svg = sparkSVG(info.history, clr);
 
                 h += `<div class="pred-card ${risk}">
-            <div class="pred-top">
-                <div class="pred-svc">
-                    <div class="card-ico ${ICON_CLS[name] || 'default'}">${ico}</div>
-                    ${name}
-                    <span class="source-tag ${srcCls}">${srcTxt}</span>
+            <div class="pred-accent"></div>
+            <div class="pred-body-wrap">
+                <div class="pred-top">
+                    <div class="pred-svc-name">
+                        <div class="svc-ico ${SVC_CLS[name] || 'default'}" style="width:32px;height:32px;font-size:15px">${ico}</div>
+                        ${name}
+                        <span class="src-tag ${srcCls}">${srcTxt}</span>
+                    </div>
+                    <span class="risk-chip ${risk}">${riskLbl}</span>
                 </div>
-                <span class="risk-badge ${risk}">${riskLabel}</span>
+                <div class="pred-content">
+                    <div class="ring-container">
+                        <svg width="110" height="110" viewBox="0 0 110 110">
+                            <circle class="ring-track" cx="55" cy="55" r="44"/>
+                            <circle class="ring-glow" cx="55" cy="55" r="44"
+                                stroke="${clr}" stroke-dasharray="${circ}" stroke-dashoffset="${offset}"/>
+                            <circle class="ring-value" cx="55" cy="55" r="44"
+                                stroke="${clr}" stroke-dasharray="${circ}" stroke-dashoffset="${offset}"
+                                style="color:${clr}"/>
+                        </svg>
+                        <div class="ring-info">
+                            <div class="ring-pct" style="color:${clr}">${pct}<span style="font-size:14px;opacity:0.7">%</span></div>
+                            <div class="ring-sub">Risk</div>
+                        </div>
+                    </div>
+                    <div class="spark-section">
+                        <div class="spark-head">
+                            <span class="spark-label">📈 Probability Trend</span>
+                            <span class="spark-now" style="color:${clr}">${pct}%</span>
+                        </div>
+                        <div class="spark-box">${svg}</div>
+                    </div>
+                </div>
             </div>
-            <div class="pred-body">
-                <div class="ring-wrap">
-                    <svg width="100" height="100" viewBox="0 0 100 100">
-                        <circle class="ring-bg" cx="50" cy="50" r="42"/>
-                        <circle class="ring-fill" cx="50" cy="50" r="42"
-                            stroke="${color}" stroke-dasharray="${circ}" stroke-dashoffset="${offset}"
-                            style="color:${color}"/>
-                    </svg>
-                    <div class="ring-center">
-                        <div class="ring-pct" style="color:${color}">${pct}%</div>
-                        <div class="ring-lbl">Risk</div>
-                    </div>
+            <div class="pred-strip">
+                <div class="pred-met">
+                    <div class="pred-met-lbl">Latency</div>
+                    <div class="pred-met-val" style="color:${info.latency && info.latency > 1 ? 'var(--amber)' : 'var(--green)'}">${latTxt}</div>
                 </div>
-                <div class="spark-area">
-                    <div class="spark-header">
-                        <span class="spark-title">📈 Probability History</span>
-                        <span class="spark-val" style="color:${color}">${pct}%</span>
-                    </div>
-                    <div class="sparkline-container">
-                        ${sparkSvg}
-                    </div>
+                <div class="pred-met">
+                    <div class="pred-met-lbl">Health</div>
+                    <div class="pred-met-val" style="color:${info.healthy ? 'var(--green)' : 'var(--red)'}">${info.healthy ? '● Online' : '● Down'}</div>
                 </div>
-            </div>
-            <div class="pred-metrics">
-                <div class="pred-metric">
-                    <div class="pred-metric-lbl">Latency</div>
-                    <div class="pred-metric-val" style="color:${info.latency && info.latency > 1 ? '#f59e0b' : '#10b981'}">${latTxt}</div>
+                <div class="pred-met">
+                    <div class="pred-met-lbl">Fail Streak</div>
+                    <div class="pred-met-val" style="color:${info.consecutive_failures > 0 ? 'var(--red)' : 'var(--text-3)'}">${info.consecutive_failures}×</div>
                 </div>
-                <div class="pred-metric">
-                    <div class="pred-metric-lbl">Health</div>
-                    <div class="pred-metric-val" style="color:${info.healthy ? '#10b981' : '#ef4444'}">${info.healthy ? '● Online' : '● Down'}</div>
-                </div>
-                <div class="pred-metric">
-                    <div class="pred-metric-lbl">Failures</div>
-                    <div class="pred-metric-val" style="color:${info.consecutive_failures > 0 ? '#ef4444' : '#8b949e'}">${info.consecutive_failures}x</div>
-                </div>
-                <div class="pred-metric">
-                    <div class="pred-metric-lbl">Model</div>
-                    <div class="pred-metric-val" style="color:${info.has_model ? '#8b5cf6' : '#484f58'}">${info.has_model ? '✓ Trained' : '○ None'}</div>
+                <div class="pred-met">
+                    <div class="pred-met-lbl">Model</div>
+                    <div class="pred-met-val" style="color:${info.has_model ? 'var(--purple)' : 'var(--text-4)'}">${info.has_model ? '✓ LSTM' : '○ None'}</div>
                 </div>
             </div>
         </div>`;
@@ -1303,15 +1493,15 @@
             el.innerHTML = h;
         }
 
-        // ── Render Log ──
+        /* ── Render Log ── */
         function renderLog(entries) {
-            const el = document.getElementById('logList');
-            const cnt = document.getElementById('logCount');
-            if (!entries || entries.length === 0) {
-                el.innerHTML = '<div class="empty"><div class="ico">📭</div>No healing actions yet</div>';
-                cnt.textContent = '0 entries'; return;
+            const el = document.getElementById('logList'), cnt = document.getElementById('logCount'), badge = document.getElementById('logCountBadge');
+            if (!entries || !entries.length) {
+                el.innerHTML = '<div class="empty-state"><div class="empty-ico">📭</div><p>No healing actions yet</p></div>';
+                cnt.textContent = '0 entries'; badge.textContent = '0'; return;
             }
             cnt.textContent = `${entries.length} entries`;
+            badge.textContent = entries.length;
             let h = '';
             entries.forEach(e => {
                 const ok = e.result === 'success' || e.result === 'healthy' || e.result === 'stabilized';
@@ -1329,29 +1519,27 @@
             el.innerHTML = h;
         }
 
-        // ── Refresh ──
+        /* ── Refresh Loop ── */
         async function refresh() {
-            const [status, config, pred, log, autoSt] = await Promise.all([
+            const [status, cfg, pred, log, auto] = await Promise.all([
                 api('/api/status'), api('/api/config'), api('/api/predictions'),
                 api('/api/healing-log'), api('/api/auto-healer/status')
             ]);
-            renderCards(status);
-            renderDeps(config);
+            renderServices(status);
+            renderDeps(cfg);
             renderPredictions(pred);
             renderLog(log);
-            if (autoSt) updateAutoUI(autoSt.running);
+            if (auto) setAutoUI(auto.running);
         }
-
         function startTimer() {
-            countdown = 5;
+            let cd = 5;
             const el = document.getElementById('timer');
             const iv = setInterval(() => {
-                countdown--;
-                el.textContent = `⟳ ${countdown}s`;
-                if (countdown <= 0) { clearInterval(iv); refresh().then(startTimer); }
+                cd--;
+                el.textContent = `⟳ ${cd}s`;
+                if (cd <= 0) { clearInterval(iv); refresh().then(startTimer); }
             }, 1000);
         }
-
         refresh().then(startTimer);
     </script>
 </body>
