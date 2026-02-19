@@ -1,0 +1,1304 @@
+2026-02-18 12:56:06,109 | service=payment | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-18 12:56:06,110 | service=payment | [33mPress CTRL+C to quit[0m
+2026-02-18 12:56:16,106 | service=payment | trace=6a098241-dceb-4ba8-b2db-8ebc1e23fc8a | latency=1.013 | db_status=200
+2026-02-18 12:56:16,108 | service=payment | 172.18.0.5 - - [18/Feb/2026 12:56:16] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:13,338 | service=payment | trace=9ad6024c-2373-4854-b485-569d56fbca3b | latency=0.011 | db_status=200
+2026-02-18 13:17:13,340 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:13] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:14,052 | service=payment | trace=a33195df-8fff-47b8-b976-9bf54c92fd55 | latency=0.005 | db_status=200
+2026-02-18 13:17:14,052 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:14] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:15,246 | service=payment | trace=ca7d4bcd-9457-40a8-9a93-2de7c3b00f7a | latency=0.005 | db_status=200
+2026-02-18 13:17:15,246 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:15] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:16,041 | service=payment | trace=6cca303b-8322-4c7f-bd9e-722518547bc4 | latency=0.008 | db_status=200
+2026-02-18 13:17:16,042 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:16] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:16,335 | service=payment | trace=2b6d1123-60d6-4c63-b92c-ee2b7f686011 | latency=0.006 | db_status=200
+2026-02-18 13:17:16,336 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:16] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:18,116 | service=payment | trace=cf569283-dc0b-48ce-82e7-e65e0aa49922 | latency=1.008 | db_status=200
+2026-02-18 13:17:18,118 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:18] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:19,405 | service=payment | trace=84c27013-7a2c-403a-b70c-2029de62f1cf | latency=1.008 | db_status=200
+2026-02-18 13:17:19,407 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:19] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:19,605 | service=payment | trace=cc8933c2-5181-4fa8-ab83-1e5751f6ed8b | latency=0.007 | db_status=200
+2026-02-18 13:17:19,606 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:19] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:20,138 | service=payment | trace=fb1bac18-4629-4e09-b025-aa769f76a9e2 | latency=0.005 | db_status=200
+2026-02-18 13:17:20,138 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:20] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:20,654 | service=payment | trace=243435f0-230c-4e92-a111-2dac8e00c303 | latency=0.006 | db_status=200
+2026-02-18 13:17:20,655 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:20] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:21,117 | service=payment | trace=3800b519-573b-4f33-9e01-70181a0a0df4 | latency=0.008 | db_status=200
+2026-02-18 13:17:21,118 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:21] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:22,521 | service=payment | trace=7c8507ec-346b-4d3b-9cd4-5d7c077ddf4a | latency=1.007 | db_status=200
+2026-02-18 13:17:22,522 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:22] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:22,704 | service=payment | trace=62918734-494c-4eb7-864f-d27140cea4c6 | latency=0.007 | db_status=200
+2026-02-18 13:17:22,705 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:22] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:23,221 | service=payment | trace=d91b7c24-aa12-486d-915e-efe3209271eb | latency=0.006 | db_status=200
+2026-02-18 13:17:23,222 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:23] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:23,568 | service=payment | trace=3b48ed88-7b02-41e1-be79-c4b604f92d37 | latency=0.006 | db_status=200
+2026-02-18 13:17:23,569 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:23] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:24,828 | service=payment | trace=20f7b311-73a5-4a3f-addd-12dc0d52828e | latency=0.007 | db_status=200
+2026-02-18 13:17:24,829 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:24] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:25,042 | service=payment | trace=6c73e48d-7c12-4cfe-a516-476b7a0c2181 | latency=0.004 | db_status=200
+2026-02-18 13:17:25,043 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:25] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:25,201 | service=payment | trace=ea6e3a05-a76c-4e57-ab48-2ca9c586565d | latency=0.006 | db_status=200
+2026-02-18 13:17:25,202 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:25] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:26,336 | service=payment | trace=5c8de3ee-a383-413f-bbbb-e20b28264b34 | latency=0.004 | db_status=200
+2026-02-18 13:17:26,337 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:26] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:26,586 | service=payment | trace=81c96a2b-d5d6-4767-8ea4-70e7c8c66024 | latency=0.005 | db_status=200
+2026-02-18 13:17:26,587 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:26] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:27,434 | service=payment | trace=47f4dfca-aafa-4027-b8e5-eca3a6c43ff3 | latency=1.008 | db_status=200
+2026-02-18 13:17:27,435 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:27] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:27,718 | service=payment | trace=61041e78-48c8-4f02-b997-e0e5ede2e407 | latency=0.006 | db_status=200
+2026-02-18 13:17:27,720 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:27] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:27,805 | service=payment | trace=50f595d8-6154-4340-b9ec-0e2c94946295 | latency=1.006 | db_status=200
+2026-02-18 13:17:27,805 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:27] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:27,929 | service=payment | trace=6381f60a-d157-41f4-9d95-d393fd8e3c89 | latency=0.004 | db_status=200
+2026-02-18 13:17:27,930 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:27] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:29,021 | service=payment | trace=a4618a5f-e9c8-4606-98cf-c63a08d7b95e | latency=0.007 | db_status=200
+2026-02-18 13:17:29,022 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:29] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:29,164 | service=payment | trace=5925657d-60fc-490b-9bec-545da67bf7c5 | latency=1.008 | db_status=200
+2026-02-18 13:17:29,165 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:29] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:30,025 | service=payment | trace=a7aacb04-6be6-4b91-85e2-a6eac071618b | latency=0.005 | db_status=200
+2026-02-18 13:17:30,026 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:30] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:30,214 | service=payment | trace=7ef055c9-954c-42a9-8c00-9fb4e26d1e87 | latency=0.007 | db_status=200
+2026-02-18 13:17:30,215 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:30] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:30,215 | service=payment | trace=24dcd50f-26db-42db-97db-4349b635bf4f | latency=0.006 | db_status=200
+2026-02-18 13:17:30,217 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:30] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:31,212 | service=payment | trace=2bae654c-a231-4e82-8cf1-e6b36123d412 | latency=0.005 | db_status=200
+2026-02-18 13:17:31,213 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:31] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:31,402 | service=payment | trace=6a6dfb1c-1737-421b-b5bc-1c722cbe49c6 | latency=0.004 | db_status=200
+2026-02-18 13:17:31,403 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:31] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:31,422 | service=payment | trace=6bac8d38-1d8f-4800-b4d7-7aa7b1d9435a | latency=1.005 | db_status=200
+2026-02-18 13:17:31,423 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:31] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:31,593 | service=payment | trace=f237bafa-6a06-4cac-9dba-2c3df6355595 | latency=0.005 | db_status=200
+2026-02-18 13:17:31,593 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:31] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:31,782 | service=payment | trace=ab2b99ae-4148-45bc-9b0e-80d224006f16 | latency=0.005 | db_status=200
+2026-02-18 13:17:31,783 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:31] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:33,422 | service=payment | trace=e63ae550-f0d3-4ffc-aa8b-4432c4a0b60c | latency=0.006 | db_status=200
+2026-02-18 13:17:33,422 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:33] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:33,737 | service=payment | trace=721d3f4b-1ece-4194-bb74-5ff37cc1972e | latency=1.008 | db_status=200
+2026-02-18 13:17:33,739 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:33] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:33,887 | service=payment | trace=a358850b-e9af-4439-b646-d433cd228a30 | latency=0.005 | db_status=200
+2026-02-18 13:17:33,890 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:33] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:33,983 | service=payment | trace=56ba8512-c60a-40d2-8e98-4a16e12d5bab | latency=1.01 | db_status=200
+2026-02-18 13:17:33,984 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:33] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:34,076 | service=payment | trace=1fe86f26-bef3-4818-9f55-dbf3796fab65 | latency=0.005 | db_status=200
+2026-02-18 13:17:34,077 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:34] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:34,274 | service=payment | trace=7c3ec4fe-6f82-49a3-b20b-584f69678e00 | latency=0.004 | db_status=200
+2026-02-18 13:17:34,275 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:34] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:35,246 | service=payment | trace=5fbf4cf8-219a-43cb-ad48-aaad6417a508 | latency=0.004 | db_status=200
+2026-02-18 13:17:35,247 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:35] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:35,423 | service=payment | trace=38e4a82e-3a00-42c0-abc4-23cf77289f0d | latency=0.004 | db_status=200
+2026-02-18 13:17:35,424 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:35] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:36,464 | service=payment | trace=df58cbb5-6289-46fb-9db5-817923dae983 | latency=1.01 | db_status=200
+2026-02-18 13:17:36,465 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:36] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:36,627 | service=payment | trace=77ad19ee-d4e3-4e98-a590-3f7e004dccda | latency=0.007 | db_status=200
+2026-02-18 13:17:36,628 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:36] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:37,222 | service=payment | trace=a05f5eee-d4b9-4928-af11-e55e0e0db6eb | latency=0.005 | db_status=200
+2026-02-18 13:17:37,223 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:37] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:37,427 | service=payment | trace=b84bd48b-1632-4adf-bd18-08558476c069 | latency=1.005 | db_status=200
+2026-02-18 13:17:37,427 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:37] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:38,214 | service=payment | trace=2d0768b4-59f7-4b6a-8d59-7e855c069293 | latency=0.004 | db_status=200
+2026-02-18 13:17:38,215 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:38] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:38,398 | service=payment | trace=d4dc876d-1110-467d-909a-2228c14fe30b | latency=0.007 | db_status=200
+2026-02-18 13:17:38,399 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:38] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:38,399 | service=payment | trace=0b4b0ab7-4c70-465c-a404-992f6eb1891c | latency=1.007 | db_status=200
+2026-02-18 13:17:38,401 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:38] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:39,599 | service=payment | trace=34d765eb-7300-4046-99ce-3a72230f2b54 | latency=1.008 | db_status=200
+2026-02-18 13:17:39,600 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:39] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:40,248 | service=payment | trace=e998a502-cd13-4308-85e3-5406912116db | latency=0.006 | db_status=200
+2026-02-18 13:17:40,250 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:40] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:40,416 | service=payment | trace=0a2a5290-5510-430f-acc0-0597d929d146 | latency=1.007 | db_status=200
+2026-02-18 13:17:40,417 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:40] "GET / HTTP/1.1" 200 -
+2026-02-18 13:17:40,445 | service=payment | trace=7b142057-e659-472a-8f36-91b3caded929 | latency=0.004 | db_status=200
+2026-02-18 13:17:40,446 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:17:40] "GET / HTTP/1.1" 200 -
+2026-02-18 13:32:01,750 | service=payment | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-18 13:32:01,751 | service=payment | [33mPress CTRL+C to quit[0m
+2026-02-18 13:32:45,006 | service=payment | trace=cad7e9e9-33ca-41fc-bd8e-7307c38090b6 | latency=3.009 | db_status=500
+2026-02-18 13:32:45,007 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:32:45] "GET / HTTP/1.1" 200 -
+2026-02-18 13:32:49,055 | service=payment | trace=7d369e09-08a9-48f2-b0da-ff71f213ce5c | latency=3.006 | db_status=500
+2026-02-18 13:32:49,056 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:32:49] "GET / HTTP/1.1" 200 -
+2026-02-18 13:32:52,116 | service=payment | trace=7e187a2e-c71d-4a04-a20c-399a6dcf0f32 | latency=3.005 | db_status=500
+2026-02-18 13:32:52,117 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:32:52] "GET / HTTP/1.1" 200 -
+2026-02-18 13:32:56,179 | service=payment | trace=782ad3ab-41f6-4d94-8893-44d6bd6251b2 | latency=4.007 | db_status=500
+2026-02-18 13:32:56,181 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:32:56] "GET / HTTP/1.1" 200 -
+2026-02-18 13:32:59,229 | service=payment | trace=b3ba080e-f200-4c6d-b424-57124317c853 | latency=3.006 | db_status=500
+2026-02-18 13:32:59,232 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:32:59] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:02,279 | service=payment | trace=8db92657-77cc-44a6-b3c5-134323a28736 | latency=3.005 | db_status=500
+2026-02-18 13:33:02,280 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:02] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:05,316 | service=payment | trace=17c2ef21-5bf4-4aa7-986d-c9bad86e88b0 | latency=3.002 | db_status=500
+2026-02-18 13:33:05,317 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:05] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:08,366 | service=payment | trace=5c3dac3a-5e39-42b4-8d55-147d84781226 | latency=3.005 | db_status=500
+2026-02-18 13:33:08,367 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:08] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:11,412 | service=payment | trace=e3b35109-471c-48d9-87b9-270bd8c3fed7 | latency=3.003 | db_status=500
+2026-02-18 13:33:11,413 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:11] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:15,455 | service=payment | trace=b0256ee8-539d-4da9-8695-de32a1dee943 | latency=4.006 | db_status=500
+2026-02-18 13:33:15,456 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:15] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:18,515 | service=payment | trace=50af33af-3a36-4f7d-bbf2-81fc74851cfa | latency=4.007 | db_status=500
+2026-02-18 13:33:18,516 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:18] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:21,567 | service=payment | trace=4126176d-fe3c-42e7-abab-48c62c022f49 | latency=3.007 | db_status=500
+2026-02-18 13:33:21,571 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:21] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:24,626 | service=payment | trace=0e607dd4-664f-45ee-af8e-81a3b16e60f7 | latency=3.005 | db_status=500
+2026-02-18 13:33:24,627 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:24] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:28,684 | service=payment | trace=82b830b0-ef52-4785-891b-a7a230e23f5c | latency=4.009 | db_status=500
+2026-02-18 13:33:28,685 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:28] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:30,738 | service=payment | trace=c4c8df54-3c9f-48ec-8652-b359de6e8fee | latency=3.005 | db_status=500
+2026-02-18 13:33:30,739 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:30] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:34,792 | service=payment | trace=3ef833c3-dd0c-4a42-93e6-40c8545e83af | latency=4.005 | db_status=500
+2026-02-18 13:33:34,794 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:34] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:36,836 | service=payment | trace=fe875043-4e64-4cd3-a68b-3f1cbe3dcb93 | latency=3.006 | db_status=500
+2026-02-18 13:33:36,838 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:36] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:39,890 | service=payment | trace=5b61b2a1-740b-4fb7-8246-e90bf22fedbd | latency=3.004 | db_status=500
+2026-02-18 13:33:39,891 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:39] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:42,946 | service=payment | trace=80ee0c8e-ee35-46c0-bcec-2f62e6182cda | latency=3.005 | db_status=500
+2026-02-18 13:33:42,947 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:42] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:48,006 | service=payment | trace=90379443-1da7-4129-bdf2-b20df5dfa872 | latency=4.007 | db_status=500
+2026-02-18 13:33:48,010 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:48] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:50,062 | service=payment | trace=d0df74e7-d1fe-4954-81e3-c5a547cfaea9 | latency=3.005 | db_status=500
+2026-02-18 13:33:50,063 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:50] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:53,106 | service=payment | trace=7bdc3149-0da0-4611-8b08-dda2018957a4 | latency=3.005 | db_status=500
+2026-02-18 13:33:53,107 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:53] "GET / HTTP/1.1" 200 -
+2026-02-18 13:33:57,166 | service=payment | trace=8aaea230-120d-432b-b264-b074b99c3a0c | latency=3.005 | db_status=500
+2026-02-18 13:33:57,167 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:33:57] "GET / HTTP/1.1" 200 -
+2026-02-18 13:34:01,248 | service=payment | trace=605385c5-e740-47af-89d2-ee7f19b5f324 | latency=4.007 | db_status=500
+2026-02-18 13:34:01,249 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:34:01] "GET / HTTP/1.1" 200 -
+2026-02-18 13:34:03,298 | service=payment | trace=e56a5102-2dc6-4041-8141-d4587b6eb3f4 | latency=3.003 | db_status=500
+2026-02-18 13:34:03,299 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:34:03] "GET / HTTP/1.1" 200 -
+2026-02-18 13:34:06,340 | service=payment | trace=e3e6ab6b-3d40-4161-8204-e3ae1d4df9c1 | latency=3.005 | db_status=500
+2026-02-18 13:34:06,341 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:34:06] "GET / HTTP/1.1" 200 -
+2026-02-18 13:34:10,396 | service=payment | trace=755e805f-0e5e-4678-a5ba-89dbb7c27677 | latency=3.006 | db_status=500
+2026-02-18 13:34:10,399 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:34:10] "GET / HTTP/1.1" 200 -
+2026-02-18 13:34:13,448 | service=payment | trace=33c9d084-cf95-40c2-ac1f-3eb9a5165185 | latency=3.005 | db_status=500
+2026-02-18 13:34:13,449 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:34:13] "GET / HTTP/1.1" 200 -
+2026-02-18 13:34:16,495 | service=payment | trace=dca73b73-6b92-4353-a8e0-39487f7bca2b | latency=3.005 | db_status=500
+2026-02-18 13:34:16,498 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:34:16] "GET / HTTP/1.1" 200 -
+2026-02-18 13:34:19,576 | service=payment | trace=3be0a132-0259-4917-97cb-47b180880297 | latency=3.005 | db_status=500
+2026-02-18 13:34:19,577 | service=payment | 172.18.0.5 - - [18/Feb/2026 13:34:19] "GET / HTTP/1.1" 200 -
+2026-02-18 15:30:05,345 | service=payment | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-18 15:30:05,346 | service=payment | [33mPress CTRL+C to quit[0m
+2026-02-18 15:54:57,956 | service=payment | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-18 15:54:57,956 | service=payment | [33mPress CTRL+C to quit[0m
+2026-02-18 15:58:46,075 | service=payment | trace=8985100f-19c5-4f24-b01c-b66a6bffd02f | latency=3.006 | db_status=500
+2026-02-18 15:58:46,081 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:58:46] "GET / HTTP/1.1" 200 -
+2026-02-18 15:58:49,130 | service=payment | trace=89285df5-76d8-4c1d-b2f8-77168ba24a14 | latency=3.005 | db_status=500
+2026-02-18 15:58:49,131 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:58:49] "GET / HTTP/1.1" 200 -
+2026-02-18 15:58:52,172 | service=payment | trace=c9e9b7cd-1083-44bd-bb8e-b0fce019ecc1 | latency=3.005 | db_status=500
+2026-02-18 15:58:52,173 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:58:52] "GET / HTTP/1.1" 200 -
+2026-02-18 15:58:55,219 | service=payment | trace=5982823d-3455-4d7f-9769-d8cd6a24e258 | latency=3.005 | db_status=500
+2026-02-18 15:58:55,220 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:58:55] "GET / HTTP/1.1" 200 -
+2026-02-18 15:58:58,280 | service=payment | trace=8376c52b-2096-4d70-83d5-f20099ee20a1 | latency=3.006 | db_status=500
+2026-02-18 15:58:58,281 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:58:58] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:02,330 | service=payment | trace=e998a6cd-acb5-4b67-b330-2ddb118a3694 | latency=4.008 | db_status=500
+2026-02-18 15:59:02,331 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:02] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:04,368 | service=payment | trace=b7b9125b-b5bb-4f96-8411-24df89effe40 | latency=3.005 | db_status=500
+2026-02-18 15:59:04,373 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:04] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:07,430 | service=payment | trace=f6b13151-4771-4037-92c3-ab3754bdbc44 | latency=3.003 | db_status=500
+2026-02-18 15:59:07,431 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:07] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:10,480 | service=payment | trace=2559e1bb-ade6-4b62-b317-9b778d2b79e7 | latency=3.005 | db_status=500
+2026-02-18 15:59:10,481 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:10] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:13,519 | service=payment | trace=3f8be2d1-e416-429a-9339-2245d4e77950 | latency=3.006 | db_status=500
+2026-02-18 15:59:13,520 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:13] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:16,587 | service=payment | trace=6ead3824-b356-458f-8550-4fa6b031bb07 | latency=3.005 | db_status=500
+2026-02-18 15:59:16,588 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:16] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:19,655 | service=payment | trace=9d406224-9bdf-43d3-8e20-da04140d2596 | latency=3.005 | db_status=500
+2026-02-18 15:59:19,657 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:19] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:22,704 | service=payment | trace=bab54cc7-46e9-4f8a-b730-5dc744f61c6e | latency=3.005 | db_status=500
+2026-02-18 15:59:22,706 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:22] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:27,775 | service=payment | trace=42ed86d7-5c9d-41a9-a08a-dcb3544ff211 | latency=4.008 | db_status=500
+2026-02-18 15:59:27,776 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:27] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:30,822 | service=payment | trace=0b7b8209-aace-49a1-85d0-4149cc84d351 | latency=4.009 | db_status=500
+2026-02-18 15:59:30,823 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:30] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:33,885 | service=payment | trace=c161cf14-074a-4e0a-b4d7-4333a3fc5fa8 | latency=3.006 | db_status=500
+2026-02-18 15:59:33,888 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:33] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:37,945 | service=payment | trace=36ecd8fb-8026-44d3-ba1a-71da1ae65d8b | latency=4.005 | db_status=500
+2026-02-18 15:59:37,946 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:37] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:39,996 | service=payment | trace=8dea5495-8391-498b-bb69-8e8fb8eb862d | latency=3.005 | db_status=500
+2026-02-18 15:59:39,997 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:39] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:43,048 | service=payment | trace=21e133a7-4a7d-44c0-bbd4-204dbbc2b7e7 | latency=3.005 | db_status=500
+2026-02-18 15:59:43,051 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:43] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:48,127 | service=payment | trace=44237036-5b1f-485a-87ff-5526d8cef974 | latency=4.007 | db_status=500
+2026-02-18 15:59:48,129 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:48] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:50,191 | service=payment | trace=952bfbbc-ccd9-43b6-8aed-5b3b1364fe9d | latency=3.006 | db_status=500
+2026-02-18 15:59:50,193 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:50] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:54,257 | service=payment | trace=72402a9d-146c-4909-87bb-3aaa3a57829a | latency=3.005 | db_status=500
+2026-02-18 15:59:54,258 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:54] "GET / HTTP/1.1" 200 -
+2026-02-18 15:59:57,310 | service=payment | trace=d415a967-f033-4854-b814-9440be979b72 | latency=3.005 | db_status=500
+2026-02-18 15:59:57,312 | service=payment | 172.18.0.5 - - [18/Feb/2026 15:59:57] "GET / HTTP/1.1" 200 -
+2026-02-18 16:00:00,368 | service=payment | trace=c91678c7-c4bb-4e82-8ddc-2b2556e479ec | latency=3.005 | db_status=500
+2026-02-18 16:00:00,372 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:00:00] "GET / HTTP/1.1" 200 -
+2026-02-18 16:00:04,428 | service=payment | trace=9546adfb-11b4-44ed-9cc2-3cb32e673d6c | latency=3.006 | db_status=500
+2026-02-18 16:00:04,429 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:00:04] "GET / HTTP/1.1" 200 -
+2026-02-18 16:00:07,489 | service=payment | trace=d1dcaba2-b07f-4816-8df5-a5e5b1d214cb | latency=3.003 | db_status=500
+2026-02-18 16:00:07,490 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:00:07] "GET / HTTP/1.1" 200 -
+2026-02-18 16:00:11,530 | service=payment | trace=bc68a6fa-94d8-4cb3-a067-d3e8a5fc0e55 | latency=4.008 | db_status=500
+2026-02-18 16:00:11,531 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:00:11] "GET / HTTP/1.1" 200 -
+2026-02-18 16:00:14,581 | service=payment | trace=7a39dfe4-8c5f-424b-b9f9-4e50fc355887 | latency=4.006 | db_status=500
+2026-02-18 16:00:14,582 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:00:14] "GET / HTTP/1.1" 200 -
+2026-02-18 16:00:16,629 | service=payment | trace=0abbd6cb-ad64-4a58-8d94-1dfbb38b3c79 | latency=3.005 | db_status=500
+2026-02-18 16:00:16,630 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:00:16] "GET / HTTP/1.1" 200 -
+2026-02-18 16:00:19,681 | service=payment | trace=02f997b0-8e21-49e9-a378-1522109aa189 | latency=3.005 | db_status=500
+2026-02-18 16:00:19,683 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:00:19] "GET / HTTP/1.1" 200 -
+2026-02-18 16:04:03,241 | service=payment | trace=3d0bf357-4317-401f-a0f9-2ed4a34ac628 | latency=3.008 | db_status=500
+2026-02-18 16:04:03,243 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:04:03] "GET / HTTP/1.1" 200 -
+2026-02-18 16:04:06,287 | service=payment | trace=651a42d7-6977-4fa0-af61-a1a3d4de2b61 | latency=3.001 | db_status=500
+2026-02-18 16:04:06,288 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:04:06] "GET / HTTP/1.1" 200 -
+2026-02-18 16:04:10,336 | service=payment | trace=60d56020-1ef8-4b5d-aa2e-47a839146cfe | latency=4.008 | db_status=500
+2026-02-18 16:04:10,338 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:04:10] "GET / HTTP/1.1" 200 -
+2026-02-18 16:04:12,388 | service=payment | trace=d7a8b256-00d9-4d5d-b387-bfaa991e4203 | latency=3.005 | db_status=500
+2026-02-18 16:04:12,390 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:04:12] "GET / HTTP/1.1" 200 -
+2026-02-18 16:04:16,439 | service=payment | trace=c0410c43-5ba9-4be8-993e-d085e62ee56b | latency=3.005 | db_status=500
+2026-02-18 16:04:16,441 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:04:16] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:54,307 | service=payment | trace=acd9e71a-87e8-470b-92fa-cbf7339bea9c | latency=0.01 | db_status=200
+2026-02-18 16:17:54,308 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:54] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:54,356 | service=payment | trace=a342c2c9-0c21-4077-abbd-016f31215029 | latency=0.004 | db_status=200
+2026-02-18 16:17:54,356 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:54] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:54,409 | service=payment | trace=086eb40c-1972-4638-871a-00a85390f531 | latency=0.005 | db_status=200
+2026-02-18 16:17:54,410 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:54] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:55,459 | service=payment | trace=589d2459-3c62-4870-91fb-c99942095149 | latency=0.007 | db_status=200
+2026-02-18 16:17:55,460 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:55] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:56,513 | service=payment | trace=76da93d8-1579-4142-afb3-3969176f2c56 | latency=1.008 | db_status=200
+2026-02-18 16:17:56,514 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:56] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:57,567 | service=payment | trace=29d4e246-c9c7-40f9-b0d8-502206462665 | latency=1.005 | db_status=200
+2026-02-18 16:17:57,567 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:57] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:57,609 | service=payment | trace=fc4b6302-6491-4964-a0fd-7141b14ccafd | latency=0.004 | db_status=200
+2026-02-18 16:17:57,610 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:57] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:57,654 | service=payment | trace=5cd235e8-2350-4fa4-9ecb-c78c32b046b2 | latency=0.004 | db_status=200
+2026-02-18 16:17:57,654 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:57] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:59,708 | service=payment | trace=5fc433dd-d7e3-4508-a263-858eb022f658 | latency=1.01 | db_status=200
+2026-02-18 16:17:59,709 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:59] "GET / HTTP/1.1" 200 -
+2026-02-18 16:17:59,760 | service=payment | trace=3c1da6cb-e013-4ba6-b1c1-c539534bee4b | latency=0.005 | db_status=200
+2026-02-18 16:17:59,760 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:17:59] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:10,854 | service=payment | trace=94d67345-de5c-4c1d-bb90-42e5373f0930 | latency=1.006 | db_status=200
+2026-02-18 16:19:10,855 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:10] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:10,896 | service=payment | trace=4fd11289-4e3d-416e-b869-accb7df5b08c | latency=0.003 | db_status=200
+2026-02-18 16:19:10,896 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:10] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:10,935 | service=payment | trace=d2ed0c8e-094c-4b13-b57b-29af05ad211b | latency=0.004 | db_status=200
+2026-02-18 16:19:10,936 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:10] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:10,975 | service=payment | trace=e733f22a-c6db-4a28-bc8d-fc0ec0e764cc | latency=0.004 | db_status=200
+2026-02-18 16:19:10,976 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:10] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:12,017 | service=payment | trace=e028edbf-f25e-429d-ad04-c0eb9a6abb1f | latency=1.007 | db_status=200
+2026-02-18 16:19:12,019 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:12] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:12,076 | service=payment | trace=97f8b322-aec9-4244-9fcc-1bbe39f3aac3 | latency=0.004 | db_status=200
+2026-02-18 16:19:12,077 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:12] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:12,116 | service=payment | trace=c97f1c55-8e61-458a-9469-2ccc36437c59 | latency=0.004 | db_status=200
+2026-02-18 16:19:12,117 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:12] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:12,160 | service=payment | trace=91a4d00a-fda3-4153-a452-46feb027ce8e | latency=0.004 | db_status=200
+2026-02-18 16:19:12,160 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:12] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:13,213 | service=payment | trace=b498fc01-c24e-4e0d-a676-06ce8d8be61f | latency=1.007 | db_status=200
+2026-02-18 16:19:13,213 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:13] "GET / HTTP/1.1" 200 -
+2026-02-18 16:19:13,255 | service=payment | trace=88e7dc11-d698-4727-a4b4-2bc3fefe3224 | latency=0.004 | db_status=200
+2026-02-18 16:19:13,256 | service=payment | 172.18.0.5 - - [18/Feb/2026 16:19:13] "GET / HTTP/1.1" 200 -
+2026-02-19 02:15:35,601 | service=payment | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-19 02:15:35,602 | service=payment | [33mPress CTRL+C to quit[0m
+2026-02-19 02:25:43,436 | service=payment | trace=1d2436db-bccc-40c0-9ab4-5f98327b17c7 | latency=0.006 | db_status=200
+2026-02-19 02:25:43,437 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:43] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:43,462 | service=payment | trace=e3ee1485-c698-4a1b-98d0-6f62d4d11af5 | latency=0.002 | db_status=200
+2026-02-19 02:25:43,462 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:43] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:43,488 | service=payment | trace=44171f81-c8fc-4137-85b5-991800ca4333 | latency=0.002 | db_status=200
+2026-02-19 02:25:43,488 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:43] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:44,522 | service=payment | trace=9294fb5a-00fc-4f92-9d7e-ea58cff1af7b | latency=1.01 | db_status=200
+2026-02-19 02:25:44,523 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:44] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:46,568 | service=payment | trace=e818ab0d-0b8e-4fb6-9cba-74f96ff9c3ce | latency=1.008 | db_status=200
+2026-02-19 02:25:46,569 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:46] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:46,603 | service=payment | trace=89a6bf57-3e69-4bfe-bab5-1e53de44db94 | latency=0.003 | db_status=200
+2026-02-19 02:25:46,604 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:46] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:47,638 | service=payment | trace=50c252c4-42c1-495f-8fe2-da3c13ba31ee | latency=0.004 | db_status=200
+2026-02-19 02:25:47,639 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:47] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:47,676 | service=payment | trace=c94ea13a-7aad-4b53-812a-5c451808676b | latency=0.003 | db_status=200
+2026-02-19 02:25:47,677 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:47] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:47,705 | service=payment | trace=e07bd8cd-1f4a-4377-bd12-ce4c342b1fcf | latency=0.003 | db_status=200
+2026-02-19 02:25:47,706 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:47] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:48,753 | service=payment | trace=c03e0750-5749-4fa0-9dfc-3eb86e1b7102 | latency=0.006 | db_status=200
+2026-02-19 02:25:48,754 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:48] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:49,790 | service=payment | trace=54065089-a1d1-41fb-89de-41c3d17ded48 | latency=0.004 | db_status=200
+2026-02-19 02:25:49,791 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:49] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:49,819 | service=payment | trace=b09656e1-9127-40b9-83f7-90e5f230d433 | latency=0.002 | db_status=200
+2026-02-19 02:25:49,819 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:49] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:49,844 | service=payment | trace=b12d199a-9370-43e2-948d-559e07b2649e | latency=0.002 | db_status=200
+2026-02-19 02:25:49,844 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:49] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:49,869 | service=payment | trace=973fee72-5646-4049-a3fc-fb3be1495ed9 | latency=0.002 | db_status=200
+2026-02-19 02:25:49,869 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:49] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:49,893 | service=payment | trace=b3356629-38bb-43a4-a77b-5e60566e46ca | latency=0.002 | db_status=200
+2026-02-19 02:25:49,894 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:49] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:50,924 | service=payment | trace=d2849596-3ac7-498e-9770-cd6ba7120f32 | latency=1.008 | db_status=200
+2026-02-19 02:25:50,925 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:50] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:50,966 | service=payment | trace=4560c539-8b00-4279-bd35-de7e7f21e7ab | latency=0.003 | db_status=200
+2026-02-19 02:25:50,966 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:50] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:50,992 | service=payment | trace=7bec2199-6484-4f2b-ab0d-0b48b4913ea3 | latency=0.002 | db_status=200
+2026-02-19 02:25:50,992 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:50] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:52,023 | service=payment | trace=2e44b261-854a-4831-8530-10864dd263b6 | latency=1.008 | db_status=200
+2026-02-19 02:25:52,023 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:52] "GET / HTTP/1.1" 200 -
+2026-02-19 02:25:52,069 | service=payment | trace=11264975-3e8f-40db-9fcd-06f589dc567f | latency=0.003 | db_status=200
+2026-02-19 02:25:52,070 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:25:52] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:05,965 | service=payment | trace=630ada6c-df85-4b92-bbff-7673c189f861 | latency=4.007 | db_status=500
+2026-02-19 02:39:05,966 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:05] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:09,040 | service=payment | trace=0c0b63e9-b08d-420d-88b7-36abaa7b8d18 | latency=3.005 | db_status=500
+2026-02-19 02:39:09,041 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:09] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:13,086 | service=payment | trace=11fe9659-a965-466a-a6ec-4b400200259a | latency=4.006 | db_status=500
+2026-02-19 02:39:13,086 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:13] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:15,115 | service=payment | trace=573166a2-6660-4536-8c9f-3666664a8387 | latency=3.005 | db_status=500
+2026-02-19 02:39:15,116 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:15] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:18,155 | service=payment | trace=fa01ce6b-0aec-441c-9100-b53e8f98f065 | latency=3.004 | db_status=500
+2026-02-19 02:39:18,157 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:18] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:21,187 | service=payment | trace=71157cb0-eba8-44d7-b949-501bf702e7c8 | latency=3.005 | db_status=500
+2026-02-19 02:39:21,189 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:21] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:25,233 | service=payment | trace=aaaa66f8-fb8a-4fd5-b963-1f5151e828bb | latency=3.005 | db_status=500
+2026-02-19 02:39:25,235 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:25] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:28,272 | service=payment | trace=d35a850b-7b3a-4b7a-886e-fa84e37ab6f9 | latency=3.005 | db_status=500
+2026-02-19 02:39:28,274 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:28] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:31,352 | service=payment | trace=d417e475-f1f2-4196-9ffb-3812f0cd0f20 | latency=3.004 | db_status=500
+2026-02-19 02:39:31,354 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:31] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:36,400 | service=payment | trace=ac7c335e-71fb-4e15-aaf4-7599e61614fa | latency=4.008 | db_status=500
+2026-02-19 02:39:36,401 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:36] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:38,425 | service=payment | trace=7b2c07c6-6212-4205-8779-38aa973256c3 | latency=3.002 | db_status=500
+2026-02-19 02:39:38,426 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:38] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:42,494 | service=payment | trace=262dacaf-4c34-40e2-887a-81ce9e208ef9 | latency=4.005 | db_status=500
+2026-02-19 02:39:42,495 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:42] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:44,526 | service=payment | trace=fc3356f6-1cd6-4fb8-b175-372a6ee7ba4e | latency=3.004 | db_status=500
+2026-02-19 02:39:44,527 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:44] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:47,553 | service=payment | trace=ce5a179b-8c7e-4f3c-bccc-0ec563a61419 | latency=3.005 | db_status=500
+2026-02-19 02:39:47,554 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:47] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:50,603 | service=payment | trace=a3a492ff-890d-4c4a-ac3e-d1a1d6e6b10b | latency=3.004 | db_status=500
+2026-02-19 02:39:50,604 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:50] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:53,646 | service=payment | trace=6b371fa5-12e9-41f7-92d0-36feb492d605 | latency=3.005 | db_status=500
+2026-02-19 02:39:53,648 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:53] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:56,689 | service=payment | trace=0039427c-e3c3-4eb2-97f1-71eae10b0ff6 | latency=3.004 | db_status=500
+2026-02-19 02:39:56,690 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:56] "GET / HTTP/1.1" 200 -
+2026-02-19 02:39:59,750 | service=payment | trace=fefac369-c389-4fbc-9002-a7f9f65b3584 | latency=3.005 | db_status=500
+2026-02-19 02:39:59,753 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:39:59] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:02,782 | service=payment | trace=7eb4d338-c3ff-40cf-b0b6-782e10159c1e | latency=3.0 | db_status=500
+2026-02-19 02:40:02,783 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:02] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:06,826 | service=payment | trace=43165dd4-6168-4453-a301-7fb62536ca2d | latency=4.008 | db_status=500
+2026-02-19 02:40:06,827 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:06] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:09,865 | service=payment | trace=68138e2a-c8f5-4d5f-a856-1a8146dd06e0 | latency=4.007 | db_status=500
+2026-02-19 02:40:09,866 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:09] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:11,901 | service=payment | trace=0b817fa8-8cd9-4aa2-bbfa-a0b495f43687 | latency=3.004 | db_status=500
+2026-02-19 02:40:11,902 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:11] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:14,945 | service=payment | trace=e5f5b5ed-bfc5-4b92-ab27-802e9f8b80bf | latency=3.005 | db_status=500
+2026-02-19 02:40:14,948 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:14] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:18,992 | service=payment | trace=09735f19-0c49-4b35-8aaa-8918a651d413 | latency=3.006 | db_status=500
+2026-02-19 02:40:18,993 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:18] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:22,027 | service=payment | trace=514ec3ec-2cbd-42f8-957a-7b371309bbef | latency=3.004 | db_status=500
+2026-02-19 02:40:22,028 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:22] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:26,077 | service=payment | trace=3ab09b61-2cd3-4935-8099-b25a97190c73 | latency=3.005 | db_status=500
+2026-02-19 02:40:26,078 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:26] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:29,115 | service=payment | trace=d056c464-2540-4f0f-8c4a-bd88d7c8e4f7 | latency=3.004 | db_status=500
+2026-02-19 02:40:29,117 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:29] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:33,161 | service=payment | trace=c953533d-3fe3-428a-811f-3125261c0043 | latency=2.999 | db_status=500
+2026-02-19 02:40:33,167 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:33] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:37,269 | service=payment | trace=a8ce3add-0438-49b8-9537-05895bfb352e | latency=4.006 | db_status=500
+2026-02-19 02:40:37,270 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:37] "GET / HTTP/1.1" 200 -
+2026-02-19 02:40:39,321 | service=payment | trace=1c543e3f-031b-436f-9e5d-8b09e8408ad5 | latency=3.004 | db_status=500
+2026-02-19 02:40:39,327 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:40:39] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:20,703 | service=payment | trace=1de87482-0e3f-4e0f-81fa-a031410641c7 | latency=3.005 | db_status=500
+2026-02-19 02:50:20,704 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:20] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:24,730 | service=payment | trace=f31ac85a-98d5-45c6-aacc-93a29a275905 | latency=4.006 | db_status=500
+2026-02-19 02:50:24,732 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:24] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:26,775 | service=payment | trace=b3a8605c-14f3-4b1c-a51f-7740c8a908f4 | latency=3.003 | db_status=500
+2026-02-19 02:50:26,777 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:26] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:29,818 | service=payment | trace=8d605367-0d52-49b1-8211-47d746337efe | latency=3.003 | db_status=500
+2026-02-19 02:50:29,819 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:29] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:32,857 | service=payment | trace=94dabbc2-beb7-4c66-aad3-d9917455ff28 | latency=3.002 | db_status=500
+2026-02-19 02:50:32,858 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:32] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:35,894 | service=payment | trace=4deefa9a-54f6-408c-b3c7-d886e9ec45cc | latency=3.005 | db_status=500
+2026-02-19 02:50:35,901 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:35] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:39,978 | service=payment | trace=5b8293a9-2aa2-4c54-a51d-88e4efe65825 | latency=3.006 | db_status=500
+2026-02-19 02:50:39,980 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:39] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:44,022 | service=payment | trace=caf19c46-4716-4fd7-99c7-b91e70fb5478 | latency=4.008 | db_status=500
+2026-02-19 02:50:44,023 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:44] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:47,068 | service=payment | trace=eef3e91c-6784-4579-a9ea-5c6a886ac42a | latency=4.007 | db_status=500
+2026-02-19 02:50:47,070 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:47] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:50,111 | service=payment | trace=c22e9f91-a734-4b26-98e1-05f13b5fd59d | latency=3.006 | db_status=500
+2026-02-19 02:50:50,116 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:50] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:54,154 | service=payment | trace=d9059623-82cc-4eaf-abcc-a5740c80cf09 | latency=4.007 | db_status=500
+2026-02-19 02:50:54,155 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:54] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:56,191 | service=payment | trace=94285c2a-b5e0-4f06-8068-6e24d1665d19 | latency=3.004 | db_status=500
+2026-02-19 02:50:56,192 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:56] "GET / HTTP/1.1" 200 -
+2026-02-19 02:50:59,232 | service=payment | trace=a3c76f6f-35df-4816-a46c-1e8a09ac78f0 | latency=3.004 | db_status=500
+2026-02-19 02:50:59,232 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:50:59] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:03,264 | service=payment | trace=0ff61a5c-4ebc-42f5-8f9c-3b30dc7dacb4 | latency=4.0 | db_status=500
+2026-02-19 02:51:03,265 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:03] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:05,303 | service=payment | trace=8a206caa-1046-4124-b6e9-ae1a607f1590 | latency=3.004 | db_status=500
+2026-02-19 02:51:05,307 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:05] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:08,343 | service=payment | trace=78a92563-e5fd-4883-874c-020301b120cd | latency=3.004 | db_status=500
+2026-02-19 02:51:08,345 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:08] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:12,389 | service=payment | trace=7a73f335-ac0b-4880-8cee-b5d61a612bbe | latency=4.006 | db_status=500
+2026-02-19 02:51:12,391 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:12] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:15,537 | service=payment | trace=e1b934b0-3c87-4e86-b896-4d0b394c4a06 | latency=4.006 | db_status=500
+2026-02-19 02:51:15,538 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:15] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:17,574 | service=payment | trace=46ce8285-7e4a-4a16-b953-0ad203baac36 | latency=3.005 | db_status=500
+2026-02-19 02:51:17,576 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:17] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:20,640 | service=payment | trace=6e697b59-3fc1-4ec3-bc59-cc99b4d64fc2 | latency=3.004 | db_status=500
+2026-02-19 02:51:20,641 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:20] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:23,693 | service=payment | trace=0c62b378-411c-4f25-a4af-c590d3807111 | latency=3.005 | db_status=500
+2026-02-19 02:51:23,700 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:23] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:26,740 | service=payment | trace=ad98be2c-7081-4516-b203-a672f2fd93ec | latency=3.005 | db_status=500
+2026-02-19 02:51:26,741 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:26] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:29,781 | service=payment | trace=2062cdd9-828b-423c-a3b2-5dd731b018d4 | latency=3.004 | db_status=500
+2026-02-19 02:51:29,783 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:29] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:33,830 | service=payment | trace=5f550e48-4b6c-42e5-9973-10f1b96b8096 | latency=4.005 | db_status=500
+2026-02-19 02:51:33,831 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:33] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:36,900 | service=payment | trace=82fb01ed-a21f-4b78-9cf8-54134d1b915d | latency=3.005 | db_status=500
+2026-02-19 02:51:36,904 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:36] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:39,966 | service=payment | trace=b194a119-da22-4c2f-a201-ca3705863a22 | latency=3.005 | db_status=500
+2026-02-19 02:51:39,970 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:39] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:43,005 | service=payment | trace=32c609a8-38f9-43f5-bfb3-f4b53c87e5eb | latency=3.005 | db_status=500
+2026-02-19 02:51:43,006 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:43] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:47,045 | service=payment | trace=30593f8b-1c61-4c7c-9f67-619766f7a666 | latency=3.005 | db_status=500
+2026-02-19 02:51:47,051 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:47] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:50,094 | service=payment | trace=f440af14-3b32-4933-9c9e-737b22258e0e | latency=3.004 | db_status=500
+2026-02-19 02:51:50,095 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:50] "GET / HTTP/1.1" 200 -
+2026-02-19 02:51:53,131 | service=payment | trace=0a60e8c1-3d21-4399-9cbb-432c0e0485f0 | latency=3.004 | db_status=500
+2026-02-19 02:51:53,132 | service=payment | 172.18.0.5 - - [19/Feb/2026 02:51:53] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:27,560 | service=payment | trace=f72a6ee8-336f-4f26-8ff8-69cc202435ad | latency=4.028 | db_status=500
+2026-02-19 04:07:27,565 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:27] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:30,588 | service=payment | trace=b5fb07c2-7309-48cd-87be-e18a0fd7b244 | latency=3.005 | db_status=500
+2026-02-19 04:07:30,589 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:30] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:33,650 | service=payment | trace=b4362ad6-498e-4005-bf93-720a3f648a4f | latency=3.005 | db_status=500
+2026-02-19 04:07:33,655 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:33] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:36,706 | service=payment | trace=2a7f694c-5a50-40b3-bc17-1143f1ae55ef | latency=3.005 | db_status=500
+2026-02-19 04:07:36,708 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:36] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:41,767 | service=payment | trace=737aa6f4-0c25-4553-aac1-8eb49bb3767c | latency=4.008 | db_status=500
+2026-02-19 04:07:41,769 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:41] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:44,824 | service=payment | trace=b8aa71a0-1b27-4b49-abbd-3a3be5c92b65 | latency=4.005 | db_status=500
+2026-02-19 04:07:44,826 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:44] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:47,875 | service=payment | trace=67e86ba5-5409-465a-8da0-cc359e818c6e | latency=4.007 | db_status=500
+2026-02-19 04:07:47,879 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:47] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:49,921 | service=payment | trace=a117e3c1-69c1-402f-9301-9a53414f0e19 | latency=3.005 | db_status=500
+2026-02-19 04:07:49,922 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:49] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:52,975 | service=payment | trace=c874caa6-4844-439d-8306-d29ec721e7d6 | latency=3.004 | db_status=500
+2026-02-19 04:07:52,977 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:52] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:56,029 | service=payment | trace=c52fd689-4007-4c28-a43c-c39a5798de1f | latency=3.005 | db_status=500
+2026-02-19 04:07:56,030 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:56] "GET / HTTP/1.1" 200 -
+2026-02-19 04:07:59,079 | service=payment | trace=66018cb4-27e3-4c7e-a3a1-0f911ca4b902 | latency=3.005 | db_status=500
+2026-02-19 04:07:59,080 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:07:59] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:02,153 | service=payment | trace=74100ce4-2600-4e94-b40a-369e7640e4de | latency=3.003 | db_status=500
+2026-02-19 04:08:02,154 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:02] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:06,215 | service=payment | trace=68d5af35-1971-4823-9d91-5eddc23a6601 | latency=4.008 | db_status=500
+2026-02-19 04:08:06,216 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:06] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:08,265 | service=payment | trace=426bb7aa-9d42-4c88-a22c-e78d42cdd083 | latency=3.004 | db_status=500
+2026-02-19 04:08:08,266 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:08] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:12,314 | service=payment | trace=c12ad4e3-a528-42c9-8aa3-6d8ca9795ba6 | latency=3.006 | db_status=500
+2026-02-19 04:08:12,314 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:12] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:15,354 | service=payment | trace=b5d0c06e-ff49-4be3-b920-c7720b3c13a5 | latency=3.003 | db_status=500
+2026-02-19 04:08:15,355 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:15] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:18,408 | service=payment | trace=bbbedba1-6715-4805-b061-1c569061470d | latency=3.005 | db_status=500
+2026-02-19 04:08:18,423 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:18] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:22,483 | service=payment | trace=f3d7f3b5-7866-40ab-96ac-a7d029b90afe | latency=4.021 | db_status=500
+2026-02-19 04:08:22,485 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:22] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:24,526 | service=payment | trace=e90b9615-fa68-4cc5-ac20-7af92930fedb | latency=3.005 | db_status=500
+2026-02-19 04:08:24,528 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:24] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:27,578 | service=payment | trace=ce2d07c6-b8a6-404b-9b00-f922303964ca | latency=3.005 | db_status=500
+2026-02-19 04:08:27,580 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:27] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:30,630 | service=payment | trace=c0e11c27-ca34-4084-8470-8e7d3afddeb0 | latency=3.005 | db_status=500
+2026-02-19 04:08:30,631 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:30] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:33,672 | service=payment | trace=3631f07a-e59c-4f04-abcf-be682c8928e1 | latency=3.006 | db_status=500
+2026-02-19 04:08:33,675 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:33] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:36,718 | service=payment | trace=24791e60-3dbf-4f8a-b64a-1b5c2e3b0ed6 | latency=3.002 | db_status=500
+2026-02-19 04:08:36,719 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:36] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:39,757 | service=payment | trace=b876d5ae-cdf2-4011-a9b0-7345d91359c0 | latency=3.005 | db_status=500
+2026-02-19 04:08:39,759 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:39] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:43,819 | service=payment | trace=c5528f08-5e6d-4a6f-9e5b-b57b1c5aaa58 | latency=3.003 | db_status=500
+2026-02-19 04:08:43,820 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:43] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:47,878 | service=payment | trace=0f32c59a-e62e-4f0f-aef8-57812fef411d | latency=3.005 | db_status=500
+2026-02-19 04:08:47,879 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:47] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:50,912 | service=payment | trace=79d296fc-a89e-42c5-8a63-c82fe49e0c6c | latency=3.003 | db_status=500
+2026-02-19 04:08:50,914 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:50] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:54,969 | service=payment | trace=fe01ff47-07af-4a7e-8a50-1a1b8b844282 | latency=3.006 | db_status=500
+2026-02-19 04:08:54,972 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:54] "GET / HTTP/1.1" 200 -
+2026-02-19 04:08:58,025 | service=payment | trace=5510fa45-7629-4894-a918-bc1920b62afd | latency=3.004 | db_status=500
+2026-02-19 04:08:58,025 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:08:58] "GET / HTTP/1.1" 200 -
+2026-02-19 04:09:01,066 | service=payment | trace=08788927-ba39-4e68-9b58-62347114181f | latency=3.005 | db_status=500
+2026-02-19 04:09:01,068 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:09:01] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:48,861 | service=payment | trace=af25a7b5-d8d6-4956-aec4-7141d1c826b4 | latency=0.007 | db_status=200
+2026-02-19 04:31:48,862 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:48] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:48,901 | service=payment | trace=85237fa9-1371-482b-ba47-a6e4b1aa64fb | latency=0.004 | db_status=200
+2026-02-19 04:31:48,902 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:48] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:48,938 | service=payment | trace=939999d1-4ffb-4f86-a1f5-8b11b6cac8c0 | latency=0.004 | db_status=200
+2026-02-19 04:31:48,939 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:48] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:49,985 | service=payment | trace=3b8fc624-b43e-42c8-827b-7afc286cc968 | latency=0.006 | db_status=200
+2026-02-19 04:31:49,986 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:49] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:50,030 | service=payment | trace=0d8012b8-d35d-45ee-ab47-69c7738cb6c4 | latency=0.004 | db_status=200
+2026-02-19 04:31:50,030 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:50] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,082 | service=payment | trace=7c3d8767-1bf4-4e0a-8eac-e5feb0b3499b | latency=0.008 | db_status=200
+2026-02-19 04:31:51,083 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,132 | service=payment | trace=8f719dc8-c7fe-45bc-80bf-cdc0d60ea121 | latency=0.004 | db_status=200
+2026-02-19 04:31:51,133 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,174 | service=payment | trace=d14f71ef-3231-4d10-be4c-beeba3bd3985 | latency=0.004 | db_status=200
+2026-02-19 04:31:51,175 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,219 | service=payment | trace=35298762-946f-4f56-81f3-18010b9bfa94 | latency=0.004 | db_status=200
+2026-02-19 04:31:51,219 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,260 | service=payment | trace=6d4beffa-f548-4d8c-8760-4f3fcf5e4c65 | latency=0.003 | db_status=200
+2026-02-19 04:31:51,260 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,303 | service=payment | trace=d2b8164f-c0cc-46cf-8a62-10179033fb48 | latency=0.004 | db_status=200
+2026-02-19 04:31:51,304 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,347 | service=payment | trace=9bad63f3-12ba-4db1-a9ee-d9bcc0889b54 | latency=0.004 | db_status=200
+2026-02-19 04:31:51,348 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,392 | service=payment | trace=78c44ff8-2b14-4ccc-841b-e1116ab90e3c | latency=0.004 | db_status=200
+2026-02-19 04:31:51,393 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,440 | service=payment | trace=ad921b60-8ba5-485d-98bc-b16a0d3dd746 | latency=0.005 | db_status=200
+2026-02-19 04:31:51,441 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:51,487 | service=payment | trace=aaabf280-8ece-43d6-9e48-c1180cbe9a45 | latency=0.005 | db_status=200
+2026-02-19 04:31:51,488 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:51] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:52,540 | service=payment | trace=744ad487-1d82-4c54-af81-1a747732a178 | latency=0.006 | db_status=200
+2026-02-19 04:31:52,541 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:52] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:52,595 | service=payment | trace=17d35eb8-77be-4496-a980-d4210653a0ee | latency=0.005 | db_status=200
+2026-02-19 04:31:52,596 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:52] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:53,646 | service=payment | trace=e75fc7ae-2c00-4931-832d-18af6cc8592c | latency=1.008 | db_status=200
+2026-02-19 04:31:53,647 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:53] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:54,699 | service=payment | trace=0ecde0f6-857c-4f46-ab09-3abd0caed21d | latency=1.007 | db_status=200
+2026-02-19 04:31:54,700 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:54] "GET / HTTP/1.1" 200 -
+2026-02-19 04:31:54,752 | service=payment | trace=c58e0573-6669-4413-9d78-2684030d4250 | latency=0.003 | db_status=200
+2026-02-19 04:31:54,753 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:31:54] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:03,557 | service=payment | trace=2fed1aa2-8035-4ec2-8565-41d2ea846c4c | latency=3.012 | db_status=500
+2026-02-19 04:46:03,561 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:03] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:06,600 | service=payment | trace=e09ef66b-ea77-4090-81ec-4517d60eb365 | latency=3.003 | db_status=500
+2026-02-19 04:46:06,601 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:06] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:11,651 | service=payment | trace=487ba6b3-3d74-42ea-8a1a-d6c848705539 | latency=4.006 | db_status=500
+2026-02-19 04:46:11,653 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:11] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:14,706 | service=payment | trace=68a72ea3-ce74-46d8-a796-97cdd2e29048 | latency=3.005 | db_status=500
+2026-02-19 04:46:14,708 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:14] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:17,752 | service=payment | trace=fa6cb201-e1ef-4ed6-8b2b-0f639bb59c06 | latency=2.992 | db_status=500
+2026-02-19 04:46:17,753 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:17] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:21,804 | service=payment | trace=9402f6de-42a2-4a9d-908b-3e21bfc45273 | latency=3.005 | db_status=500
+2026-02-19 04:46:21,808 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:21] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:24,857 | service=payment | trace=5320c042-704a-4b33-adf3-0b0c99e56412 | latency=3.005 | db_status=500
+2026-02-19 04:46:24,858 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:24] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:28,899 | service=payment | trace=61cfa013-5fd7-4fcd-969a-dfb5f207c36c | latency=4.005 | db_status=500
+2026-02-19 04:46:28,901 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:28] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:31,956 | service=payment | trace=bcdaee95-d13d-4a85-b2eb-d4295267950e | latency=4.008 | db_status=500
+2026-02-19 04:46:31,957 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:31] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:34,003 | service=payment | trace=4cc719b4-e163-4f34-bab8-c6fbb0d60072 | latency=3.005 | db_status=500
+2026-02-19 04:46:34,011 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:34] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:38,081 | service=payment | trace=db7e1123-fcba-4553-8e72-af89faeb2bfd | latency=4.008 | db_status=500
+2026-02-19 04:46:38,083 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:38] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:40,121 | service=payment | trace=94d23c6d-266a-449d-b234-405394e81e84 | latency=3.005 | db_status=500
+2026-02-19 04:46:40,126 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:40] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:43,204 | service=payment | trace=b83432bf-9011-432e-8e85-a9f6cd6015dd | latency=3.005 | db_status=500
+2026-02-19 04:46:43,208 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:43] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:46,248 | service=payment | trace=8b3d3d2b-30f2-4428-9907-98a9dfaa71d5 | latency=3.0 | db_status=500
+2026-02-19 04:46:46,249 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:46] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:49,311 | service=payment | trace=903ce58b-554c-49d0-85c1-abd65f9f3d5a | latency=3.005 | db_status=500
+2026-02-19 04:46:49,312 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:49] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:52,367 | service=payment | trace=481abe85-6af1-4164-8623-4f37ea902d83 | latency=3.005 | db_status=500
+2026-02-19 04:46:52,368 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:52] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:55,418 | service=payment | trace=167f1431-863b-45a9-9ef9-b5eb7998ad1c | latency=3.005 | db_status=500
+2026-02-19 04:46:55,419 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:55] "GET / HTTP/1.1" 200 -
+2026-02-19 04:46:58,474 | service=payment | trace=27e96e74-b96e-44cb-b3cd-9778d2a6a4a2 | latency=3.005 | db_status=500
+2026-02-19 04:46:58,475 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:46:58] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:01,531 | service=payment | trace=7fc5ed37-ee43-49a6-99b8-85bec97b2334 | latency=3.006 | db_status=500
+2026-02-19 04:47:01,534 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:01] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:04,575 | service=payment | trace=0d1e7af0-0b44-49fa-bfda-cb37aa152284 | latency=3.005 | db_status=500
+2026-02-19 04:47:04,576 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:04] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:08,632 | service=payment | trace=8d366ce4-e10d-4be5-8bed-497d0102a1e6 | latency=3.006 | db_status=500
+2026-02-19 04:47:08,633 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:08] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:13,688 | service=payment | trace=a88277d0-a47d-48db-b48e-d2c989204d0c | latency=4.007 | db_status=500
+2026-02-19 04:47:13,691 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:13] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:16,738 | service=payment | trace=019aaec1-b65c-4535-985c-598556f5016e | latency=3.001 | db_status=500
+2026-02-19 04:47:16,741 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:16] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:19,789 | service=payment | trace=b2608bf2-d9f6-4df5-a36b-7927cb20545f | latency=3.005 | db_status=500
+2026-02-19 04:47:19,790 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:19] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:23,847 | service=payment | trace=6dfe8bb9-9c76-48de-8410-b3da36360954 | latency=4.01 | db_status=500
+2026-02-19 04:47:23,849 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:23] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:26,923 | service=payment | trace=b0714f9f-8c31-4ba5-8eba-22414704eb0f | latency=4.007 | db_status=500
+2026-02-19 04:47:26,924 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:26] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:28,962 | service=payment | trace=eee7423d-cb35-4485-ad88-5512cbf976bb | latency=3.005 | db_status=500
+2026-02-19 04:47:28,963 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:28] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:33,025 | service=payment | trace=d17c5b44-02d4-4450-ba24-608c0cb335db | latency=3.005 | db_status=500
+2026-02-19 04:47:33,029 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:33] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:36,078 | service=payment | trace=e4e6382c-f7a9-4136-b14a-8a88324a8542 | latency=3.004 | db_status=500
+2026-02-19 04:47:36,080 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:36] "GET / HTTP/1.1" 200 -
+2026-02-19 04:47:39,155 | service=payment | trace=6e4490d2-88c3-42ec-8c7c-8a324c0576d8 | latency=3.006 | db_status=500
+2026-02-19 04:47:39,159 | service=payment | 172.18.0.5 - - [19/Feb/2026 04:47:39] "GET / HTTP/1.1" 200 -
+2026-02-19 06:56:52,963 | service=payment | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-19 06:56:52,963 | service=payment | [33mPress CTRL+C to quit[0m
+2026-02-19 06:59:37,348 | service=payment | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-19 06:59:37,349 | service=payment | [33mPress CTRL+C to quit[0m
+2026-02-19 09:09:21,057 | service=payment | trace=a4258f59-38bf-4ae4-8df0-1957907d5b18 | latency=3.032 | db_status=500
+2026-02-19 09:09:21,063 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:21] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:24,054 | service=payment | trace=ff4854ec-3de6-43bc-ba44-052a28cb48cf | latency=3.005 | db_status=500
+2026-02-19 09:09:24,055 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:24] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:27,094 | service=payment | trace=c6f7801d-3637-4f01-a8fe-664d8bdf5365 | latency=3.002 | db_status=500
+2026-02-19 09:09:27,096 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:27] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:30,136 | service=payment | trace=5e3aa224-1fa7-4fde-ab10-a34e7180ff19 | latency=3.005 | db_status=500
+2026-02-19 09:09:30,139 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:30] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:33,197 | service=payment | trace=36c03fca-37ab-44ea-891f-7033d40b09a5 | latency=3.007 | db_status=500
+2026-02-19 09:09:33,200 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:33] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:36,265 | service=payment | trace=d844d191-bd80-478d-92db-3244e3d2fd13 | latency=3.007 | db_status=500
+2026-02-19 09:09:36,267 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:36] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:39,319 | service=payment | trace=75ad5cab-ada7-41c8-bb19-445a3c88ed12 | latency=3.006 | db_status=500
+2026-02-19 09:09:39,321 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:39] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:42,378 | service=payment | trace=3ba49acf-888c-4635-a2ec-b4509816e2de | latency=3.005 | db_status=500
+2026-02-19 09:09:42,383 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:42] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:46,434 | service=payment | trace=22f410ca-9161-4a75-93df-9ff5c690270a | latency=4.008 | db_status=500
+2026-02-19 09:09:46,435 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:46] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:48,472 | service=payment | trace=78081aa2-68cb-4a5f-9a9c-954b0cc52e73 | latency=3.006 | db_status=500
+2026-02-19 09:09:48,474 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:48] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:51,557 | service=payment | trace=8aa1f66f-ebd3-4e5b-8036-cee1521d7a34 | latency=3.005 | db_status=500
+2026-02-19 09:09:51,558 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:51] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:54,619 | service=payment | trace=82384cb7-7da8-4e13-93b8-1a8c8e2d60d6 | latency=3.005 | db_status=500
+2026-02-19 09:09:54,621 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:54] "GET / HTTP/1.1" 200 -
+2026-02-19 09:09:57,661 | service=payment | trace=991fc680-8243-4eaa-9351-264ff8b71054 | latency=3.002 | db_status=500
+2026-02-19 09:09:57,662 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:09:57] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:00,700 | service=payment | trace=e6cad76f-86be-4b68-982d-7b26c01a7728 | latency=3.005 | db_status=500
+2026-02-19 09:10:00,701 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:00] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:03,760 | service=payment | trace=082fa184-8769-4fd1-8adb-0fe07920175e | latency=3.005 | db_status=500
+2026-02-19 09:10:03,762 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:03] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:07,820 | service=payment | trace=18016ca2-6a69-41ae-9454-17dee539798f | latency=4.011 | db_status=500
+2026-02-19 09:10:07,823 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:07] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:10,879 | service=payment | trace=4074d6dd-e9f9-4562-806a-b93f42e71b6f | latency=3.006 | db_status=500
+2026-02-19 09:10:10,880 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:10] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:13,922 | service=payment | trace=2e4aadc2-8e3d-4c39-82a1-a9d8d20a5087 | latency=3.005 | db_status=500
+2026-02-19 09:10:13,924 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:13] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:17,994 | service=payment | trace=22e48269-4443-45ab-832a-7e1bcd3cfb0f | latency=3.006 | db_status=500
+2026-02-19 09:10:17,996 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:17] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:21,056 | service=payment | trace=8ed61382-50d3-4547-8261-414a9e0ebc28 | latency=3.004 | db_status=500
+2026-02-19 09:10:21,059 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:21] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:24,114 | service=payment | trace=6a9bb7c6-8236-4b96-9acd-207dc3e63988 | latency=3.005 | db_status=500
+2026-02-19 09:10:24,116 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:24] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:28,175 | service=payment | trace=fe8e23c6-c2be-4ffb-b8bc-c7078ac9d78e | latency=4.007 | db_status=500
+2026-02-19 09:10:28,176 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:30,224 | service=payment | trace=c9cdc7fa-1a35-4c7d-ada3-765580b2daa1 | latency=3.005 | db_status=500
+2026-02-19 09:10:30,226 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:30] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:34,298 | service=payment | trace=d4c98029-bf9d-49d6-ae9e-152650a3c887 | latency=3.004 | db_status=500
+2026-02-19 09:10:34,299 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:34] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:37,343 | service=payment | trace=bd47ac71-1101-48c4-a168-044e29d37f5c | latency=3.005 | db_status=500
+2026-02-19 09:10:37,346 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:37] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:41,406 | service=payment | trace=b11f7073-a6c8-4b69-bb89-f4a9663bc673 | latency=4.009 | db_status=500
+2026-02-19 09:10:41,407 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:41] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:43,461 | service=payment | trace=25cb7d5b-8630-4cc2-b2b4-711e48e381f8 | latency=3.005 | db_status=500
+2026-02-19 09:10:43,463 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:43] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:46,529 | service=payment | trace=d65e291d-6a55-4642-a60f-1e3fdd4be64a | latency=3.005 | db_status=500
+2026-02-19 09:10:46,530 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:46] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:50,580 | service=payment | trace=997df67c-9dce-4af3-92f5-69c736fc3fda | latency=4.006 | db_status=500
+2026-02-19 09:10:50,582 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:50] "GET / HTTP/1.1" 200 -
+2026-02-19 09:10:53,623 | service=payment | trace=27d5c44b-7b4e-4e27-916c-817170c2470a | latency=4.009 | db_status=500
+2026-02-19 09:10:53,625 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:10:53] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:26,411 | service=payment | trace=26b40043-cfb6-468b-a0a6-1d94efb0dcd0 | latency=0.01 | db_status=200
+2026-02-19 09:34:26,413 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:26] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:26,468 | service=payment | trace=591d7357-31d7-479f-b19b-949f309effb8 | latency=0.005 | db_status=200
+2026-02-19 09:34:26,468 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:26] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:27,516 | service=payment | trace=7c5b1671-b01b-4440-9b25-88c6e27c02a1 | latency=0.006 | db_status=200
+2026-02-19 09:34:27,517 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:27] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:27,564 | service=payment | trace=46e19d7b-a054-4943-918b-741407a319cb | latency=0.004 | db_status=200
+2026-02-19 09:34:27,565 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:27] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,611 | service=payment | trace=14e36768-2149-445f-b5c4-334bae8bd1fa | latency=0.006 | db_status=200
+2026-02-19 09:34:28,612 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,668 | service=payment | trace=c00b1428-22c3-48b2-b349-b441a8f9132b | latency=0.006 | db_status=200
+2026-02-19 09:34:28,668 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,718 | service=payment | trace=0f050e4a-74d7-4260-986e-07633e086ad4 | latency=0.006 | db_status=200
+2026-02-19 09:34:28,719 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,759 | service=payment | trace=ecd8e9bf-fbd2-4d6c-8e00-ff6550b355e0 | latency=0.004 | db_status=200
+2026-02-19 09:34:28,760 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,797 | service=payment | trace=4dd80f11-9c70-4772-9cd9-82e4d83d3870 | latency=0.004 | db_status=200
+2026-02-19 09:34:28,797 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,837 | service=payment | trace=c8b558d6-c819-4ccd-8577-e244b7dfe8da | latency=0.003 | db_status=200
+2026-02-19 09:34:28,837 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,872 | service=payment | trace=efb408a6-43ed-4796-b52f-dd1d7640f371 | latency=0.003 | db_status=200
+2026-02-19 09:34:28,873 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,908 | service=payment | trace=e7464448-83ed-43b8-89fa-1063ba9afe87 | latency=0.003 | db_status=200
+2026-02-19 09:34:28,909 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,944 | service=payment | trace=43b90617-9839-4b43-a469-4b2782cce2dc | latency=0.003 | db_status=200
+2026-02-19 09:34:28,945 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:28,981 | service=payment | trace=2bec29d6-baf4-4372-8a63-11156607296c | latency=0.003 | db_status=200
+2026-02-19 09:34:28,981 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:28] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:29,017 | service=payment | trace=4fdc5122-71c8-466c-b56e-55b18014c88f | latency=0.004 | db_status=200
+2026-02-19 09:34:29,018 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:29] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:30,061 | service=payment | trace=ec1f582c-75b4-4e36-81b4-c15682db5cc3 | latency=0.006 | db_status=200
+2026-02-19 09:34:30,062 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:30] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:31,114 | service=payment | trace=0f51f9a4-f2b3-4b68-99d8-94dfba0d70cc | latency=0.005 | db_status=200
+2026-02-19 09:34:31,116 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:31] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:31,162 | service=payment | trace=57a6614e-c319-4865-b778-202d0e14a6eb | latency=0.004 | db_status=200
+2026-02-19 09:34:31,163 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:31] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:31,205 | service=payment | trace=58c32d8a-3c49-4c23-8506-1793f8f08f02 | latency=0.003 | db_status=200
+2026-02-19 09:34:31,205 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:31] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:31,247 | service=payment | trace=9b4ae5f5-3c0f-49b3-89cc-1098f75b1b5f | latency=0.004 | db_status=200
+2026-02-19 09:34:31,248 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:31] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:31,292 | service=payment | trace=2b31e167-9af2-46e5-bde0-5f22bf6bc9d0 | latency=0.005 | db_status=200
+2026-02-19 09:34:31,293 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:31] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:31,336 | service=payment | trace=00413c2f-e2c1-42d4-9723-b7a10218618e | latency=0.004 | db_status=200
+2026-02-19 09:34:31,337 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:31] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:31,381 | service=payment | trace=2783e3e6-a48e-45ac-888c-f0e2c65cfc3f | latency=0.004 | db_status=200
+2026-02-19 09:34:31,381 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:31] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:31,422 | service=payment | trace=3c5c7d38-1ca4-47ed-80be-4104cefbaf03 | latency=0.005 | db_status=200
+2026-02-19 09:34:31,423 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:31] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:33,478 | service=payment | trace=457d50e8-b023-499a-9bf6-108accc59e07 | latency=1.011 | db_status=200
+2026-02-19 09:34:33,480 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:33] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:35,536 | service=payment | trace=f65a4d56-2caf-4f5a-99e8-cd3655802029 | latency=1.009 | db_status=200
+2026-02-19 09:34:35,538 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:35] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:36,590 | service=payment | trace=88061c1a-9b68-4c3b-bfe6-081c9a2fea88 | latency=1.009 | db_status=200
+2026-02-19 09:34:36,591 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:36] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:36,654 | service=payment | trace=2213ee2e-7e09-44ad-8773-63f942bc6db7 | latency=0.004 | db_status=200
+2026-02-19 09:34:36,654 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:36] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:36,696 | service=payment | trace=326262a0-6633-45ad-8619-8297705aa65d | latency=0.004 | db_status=200
+2026-02-19 09:34:36,696 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:36] "GET / HTTP/1.1" 200 -
+2026-02-19 09:34:36,738 | service=payment | trace=709a3b83-4466-4c6b-bc7c-21ede3bd7b7b | latency=0.005 | db_status=200
+2026-02-19 09:34:36,740 | service=payment | 172.18.0.5 - - [19/Feb/2026 09:34:36] "GET / HTTP/1.1" 200 -
+2026-02-19 11:20:24,318 | service=payment | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+2026-02-19 11:20:24,319 | service=payment | [33mPress CTRL+C to quit[0m
+2026-02-19 12:11:29,297 | service=werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.0.4:5000
+2026-02-19 12:11:29,298 | service=werkzeug | [33mPress CTRL+C to quit[0m
+2026-02-19 12:11:34,125 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:11:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:11:44,200 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:11:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:11:54,293 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:11:54] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:12:04,374 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:12:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:12:14,458 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:12:14] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:12:24,562 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:12:24] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:12:34,651 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:12:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:12:44,749 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:12:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:12:54,828 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:12:54] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:04,938 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:13:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:13,176 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:13:13] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:15,052 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:13:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:25,155 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:13:25] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:28,556 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:13:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:33,764 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:13:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:35,227 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:13:35] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:39,466 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:13:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:44,871 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:13:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:45,309 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:13:45] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:51,164 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:13:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:55,410 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:13:55] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:13:56,867 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:13:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:03,181 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:05,491 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:14:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:08,864 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:15,148 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:15,576 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:14:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:20,866 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:25,653 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:14:25] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:27,220 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:32,890 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:35,745 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:14:35] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:39,145 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:44,889 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:45,836 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:14:45] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:51,146 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:55,919 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:14:55] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:14:56,870 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:14:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:02,644 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:02] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:05,999 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:15:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:07,808 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:07] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:14,238 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:14] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:16,083 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:15:16] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:19,877 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:19] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:25,508 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:25] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:26,166 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:15:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:30,911 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:30] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:36,235 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:15:36] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:37,201 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:37] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:42,876 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:42] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:46,317 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:15:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:49,167 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:49] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:54,367 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:15:54] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:15:56,408 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:15:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:00,157 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:00] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:05,902 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:06,485 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:16:06] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:12,182 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:12] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:16,602 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:16:16] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:17,880 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:17] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:24,178 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:24] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:26,712 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:16:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:29,867 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:29] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:36,152 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:36] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:36,820 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:16:36] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:42,177 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:42] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:46,901 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:16:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:47,430 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:47] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:53,083 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:53] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:56,976 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:16:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:16:58,300 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:16:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:03,938 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:07,054 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:17:07] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:09,137 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:15,166 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:17,141 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:17:17] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:20,887 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:27,236 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:17:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:27,298 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:32,860 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:37,308 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:17:37] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:39,142 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:44,859 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:47,412 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:17:47] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:51,145 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:56,887 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:17:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:17:57,506 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:17:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:03,160 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:07,590 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:18:07] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:08,861 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:15,156 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:17,661 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:18:17] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:20,868 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:27,183 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:27,750 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:18:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:32,992 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:37,822 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:18:37] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:39,204 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:44,854 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:47,907 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:18:47] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:51,163 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:56,890 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:18:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:18:57,985 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:18:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:03,190 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:19:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:08,068 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:19:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:08,887 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:19:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:15,151 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:19:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:18,149 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:19:18] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:20,890 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:19:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:27,153 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:19:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:28,243 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:19:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:32,886 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:19:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:38,314 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:19:38] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:39,426 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:19:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:48,411 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:19:48] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:50,880 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:19:50] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:57,224 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:19:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:19:58,503 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:19:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:02,862 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:02] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:08,584 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:20:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:09,188 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:14,855 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:14] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:18,664 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:20:18] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:21,458 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:21] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:26,881 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:28,781 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:20:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:33,175 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:38,848 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:20:38] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:38,851 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:38] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:45,175 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:45] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:48,941 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:20:48] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:50,889 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:50] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:57,233 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:20:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:20:59,044 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:20:59] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:02,891 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:02] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:09,133 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:21:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:09,167 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:14,882 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:14] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:19,236 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:21:19] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:21,160 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:21] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:26,893 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:29,306 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:21:29] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:33,271 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:38,840 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:38] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:39,374 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:21:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:45,278 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:45] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:49,449 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:21:49] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:50,873 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:50] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:57,168 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:21:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:21:59,520 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:21:59] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:02,873 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:22:02] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:09,164 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:22:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:09,607 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:22:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:14,858 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:22:14] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:19,699 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:22:19] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:21,173 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:22:21] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:26,871 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:22:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:29,763 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:22:29] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:33,190 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:22:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:39,841 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:22:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:22:49,926 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:22:49] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:23:00,032 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:23:00] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:10,541 | service=werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.0.4:5000
+2026-02-19 12:25:10,542 | service=werkzeug | [33mPress CTRL+C to quit[0m
+2026-02-19 12:25:15,221 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:25:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:17,490 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:17] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:24,043 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:24] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:25,296 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:25:25] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:27,179 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:29,496 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:29] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:34,786 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:35,308 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:35] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:35,474 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:25:35] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:40,612 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:40] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:42,247 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:42] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:45,567 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:25:45] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:45,838 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:45] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:51,543 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:55,662 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:25:55] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:56,684 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:25:57,295 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:25:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:02,315 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:02] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:05,742 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:26:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:07,539 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:07] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:12,383 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:12] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:12,915 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:12] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:14,793 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:14] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:15,824 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:26:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:18,305 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:18] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:21,130 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:21] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:23,968 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:23] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:25,910 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:26:25] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:27,468 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:29,170 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:29] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:30,257 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:30] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:35,015 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:35] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:35,460 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:35] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:36,020 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:26:36] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:41,191 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:41] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:42,526 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:42] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:46,117 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:26:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:46,914 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:53,194 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:53] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:56,223 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:26:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:57,573 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:26:58,872 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:26:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:05,179 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:06,295 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:27:06] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:10,459 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:10] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:12,643 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:12] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:16,163 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:16] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:16,381 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:27:16] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:21,887 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:21] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:26,461 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:27:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:27,708 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:28,165 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:33,884 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:36,554 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:27:36] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:40,154 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:40] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:42,787 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:42] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:45,873 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:45] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:46,649 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:27:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:52,160 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:52] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:56,723 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:27:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:57,852 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:27:57,889 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:27:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:04,162 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:06,811 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:28:06] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:09,863 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:12,891 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:12] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:16,241 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:16] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:16,891 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:28:16] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:21,865 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:21] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:26,961 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:28:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:27,937 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:28,162 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:33,943 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:37,053 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:28:37] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:40,201 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:40] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:43,027 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:43] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:45,364 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:45] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:47,137 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:28:47] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:51,181 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:56,999 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:57,236 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:28:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:28:58,100 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:28:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:03,198 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:07,320 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:29:07] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:08,867 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:13,140 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:13] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:15,213 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:17,432 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:29:17] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:20,852 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:27,175 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:27,514 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:29:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:28,222 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:32,907 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:37,611 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:29:37] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:39,189 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:43,301 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:43] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:44,886 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:47,695 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:29:47] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:51,282 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:56,887 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:57,779 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:29:57] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:29:58,352 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:29:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:03,176 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:07,861 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:30:07] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:08,904 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:13,395 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:13] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:15,170 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:17,944 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:30:17] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:20,964 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:27,165 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:28,020 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:30:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:28,445 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:32,851 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:38,088 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:30:38] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:39,200 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:43,487 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:43] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:44,880 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:48,176 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:30:48] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:51,172 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:56,857 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:58,247 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:30:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:30:58,527 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:30:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:03,168 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:08,324 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:31:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:08,849 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:13,601 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:13] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:15,204 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:18,413 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:31:18] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:20,864 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:27,183 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:28,493 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:31:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:28,648 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:32,870 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:38,570 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:31:38] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:39,191 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:43,697 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:43] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:44,874 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:48,644 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:31:48] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:51,198 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:56,899 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:56] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:58,737 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:31:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:31:58,755 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:31:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:03,262 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:08,800 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:32:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:08,888 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:13,796 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:13] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:15,158 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:18,887 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:32:18] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:20,889 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:34,673 | service=werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.0.4:5000
+2026-02-19 12:32:34,673 | service=werkzeug | [33mPress CTRL+C to quit[0m
+2026-02-19 12:32:39,337 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:32:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:40,372 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:40] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:46,164 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:49,428 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:32:49] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:49,489 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:49] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:51,875 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:58,176 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:32:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:32:59,510 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:32:59] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:02,629 | service=payment | Failure mode changed to: latency
+2026-02-19 12:33:02,630 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:02] "GET /inject?type=latency HTTP/1.1" 200 -
+2026-02-19 12:33:03,881 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:04,559 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:09,595 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:33:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:10,157 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:10] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:15,897 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:19,631 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:19] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:19,677 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:33:19] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:22,243 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:22] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:27,900 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:29,982 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:33:29] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:33,762 | service=payment | Failure mode changed to: normal
+2026-02-19 12:33:33,763 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:33] "GET /inject?type=normal HTTP/1.1" 200 -
+2026-02-19 12:33:34,226 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:34,723 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:39,874 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:40,159 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:33:40] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:46,188 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:49,768 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:49] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:50,246 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:33:50] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:51,859 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:33:58,179 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:33:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:00,321 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:34:00] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:03,857 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:04,865 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:10,200 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:10] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:10,408 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:34:10] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:15,883 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:19,946 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:19] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:20,477 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:34:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:22,190 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:22] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:27,890 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:30,600 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:34:30] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:34,213 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:35,005 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:35] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:39,896 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:40,695 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:34:40] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:46,223 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:50,056 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:50] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:50,795 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:34:50] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:51,922 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:34:58,193 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:34:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:00,866 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:35:00] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:03,956 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:05,114 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:10,317 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:10] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:10,947 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:35:10] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:15,890 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:20,202 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:21,023 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:35:21] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:22,234 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:22] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:27,867 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:31,114 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:35:31] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:34,193 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:35,276 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:35] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:39,890 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:41,206 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:35:41] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:46,211 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:50,353 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:50] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:51,309 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:35:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:51,888 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:35:58,217 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:35:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:01,388 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:36:01] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:03,856 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:05,419 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:10,226 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:10] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:11,483 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:36:11] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:15,857 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:20,479 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:21,567 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:36:21] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:22,202 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:22] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:27,871 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:31,650 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:36:31] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:34,165 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:35,530 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:35] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:39,863 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:39] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:41,731 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:36:41] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:46,159 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:50,584 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:50] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:51,809 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:36:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:51,875 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:51] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:36:58,183 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:36:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:01,880 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:37:01] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:03,896 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:37:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:05,621 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:37:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:10,180 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:37:10] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:11,948 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:37:11] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:15,854 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:37:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:22,044 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:37:22] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:32,121 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:37:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:42,204 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:37:42] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:37:52,311 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:37:52] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:38:02,371 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:38:02] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:38:12,464 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:38:12] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:38:22,530 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:38:22] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:38:32,603 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:38:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:38:42,691 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:38:42] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:38:52,777 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:38:52] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:02,851 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:39:02] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:12,944 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:39:12] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:23,010 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:39:23] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:33,093 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:39:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:33,125 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:41,142 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:41] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:41,706 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:41] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:43,174 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:39:43] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:47,323 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:47] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:47,766 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:47] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:52,896 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:52] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:53,283 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:39:53] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:53,397 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:53] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:54,448 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:54] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:58,986 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:39:59,504 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:39:59] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:00,020 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:00] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:03,380 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:40:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:04,672 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:04,976 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:08,444 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:09,922 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:11,178 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:11] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:13,487 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:40:13] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:15,271 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:17,253 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:17] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:20,682 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:23,210 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:23] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:23,500 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:23] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:23,558 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:40:23] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:25,582 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:25] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:26,401 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:27,170 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:27] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:29,229 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:29] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:31,035 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:31] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:31,965 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:31] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:33,633 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:40:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:34,880 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:36,750 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:36] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:37,143 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:37] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:38,588 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:38] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:41,258 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:41] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:41,936 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:41] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:42,825 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:42] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:43,731 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:40:43] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:46,922 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:46] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:47,643 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:47] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:48,079 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:48] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:53,136 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:53] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:53,645 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:53] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:53,674 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:53] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:53,859 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:40:53] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:54,156 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:54] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:58,620 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:58,924 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:58] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:40:59,340 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:40:59] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:03,939 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:41:03] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:04,104 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:04,750 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:05,241 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:08,774 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:08] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:09,806 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:10,186 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:10] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:11,367 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:11] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:14,028 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:41:14] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:15,109 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:15,573 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:15] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:16,028 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:16] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:17,258 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:17] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:20,776 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:20] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:21,531 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:21] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:22,879 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:22] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:23,834 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:23] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:24,104 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:41:24] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:25,870 | service=payment | Failure mode changed to: crash
+2026-02-19 12:41:25,872 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:25] "GET /inject?type=crash HTTP/1.1" 200 -
+2026-02-19 12:41:26,284 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:26,689 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:26] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:28,429 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:28,886 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:28] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:31,673 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:31] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:32,086 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:32] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:33,792 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:33] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:34,200 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:41:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:34,889 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:34] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:37,268 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:37] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:37,489 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:37] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:38,922 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:38] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:40,143 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:40] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:40,895 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:40] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:42,826 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:42] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:43,281 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:43] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:44,279 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:41:44] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:47,237 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:47] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:48,012 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:48] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:48,959 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:48] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:52,884 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:52] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:53,760 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:53] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:54,016 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:54] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:54,157 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:54] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:54,419 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:41:54] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:59,210 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:59] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:41:59,694 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:41:59] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:00,185 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:42:00] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:04,501 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:42:04] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:05,251 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:42:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:05,760 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:42:05] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:06,288 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:42:06] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:09,068 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:42:09] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:11,260 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:42:11] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:11,727 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:42:11] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:12,228 | service=werkzeug | 172.19.0.1 - - [19/Feb/2026 12:42:12] "GET /health HTTP/1.1" 200 -
+2026-02-19 12:42:14,619 | service=werkzeug | 127.0.0.1 - - [19/Feb/2026 12:42:14] "GET /health HTTP/1.1" 200 -

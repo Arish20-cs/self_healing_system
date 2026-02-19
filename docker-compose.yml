@@ -1,0 +1,97 @@
+version: "3.9"
+
+networks:
+  healing-net:
+    driver: bridge
+
+services:
+  gateway:
+    build: ./services/gateway
+    container_name: gateway
+    ports:
+      - "8000:5000"
+    depends_on:
+      auth:
+        condition: service_healthy
+      payment:
+        condition: service_healthy
+    environment:
+      - SERVICE_NAME=gateway
+      - AUTH_URL=http://auth:5000
+      - PAYMENT_URL=http://payment:5000
+      - LOG_DIR=/logs
+    volumes:
+      - ./logs/gateway:/logs
+    networks:
+      - healing-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+  auth:
+    build: ./services/auth
+    container_name: auth
+    ports:
+      - "8001:5000"
+    environment:
+      - SERVICE_NAME=auth
+      - LOG_DIR=/logs
+    volumes:
+      - ./logs/auth:/logs
+    networks:
+      - healing-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+  payment:
+    build: ./services/payment
+    container_name: payment
+    ports:
+      - "8002:5000"
+    depends_on:
+      database:
+        condition: service_healthy
+    environment:
+      - SERVICE_NAME=payment
+      - DATABASE_URL=http://database:5000
+      - LOG_DIR=/logs
+    volumes:
+      - ./logs/payment:/logs
+    networks:
+      - healing-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+  database:
+    build: ./services/database
+    container_name: database
+    ports:
+      - "8003:5000"
+    environment:
+      - SERVICE_NAME=database
+      - LOG_DIR=/logs
+    volumes:
+      - ./logs/database:/logs
+    networks:
+      - healing-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped

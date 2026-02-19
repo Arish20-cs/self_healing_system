@@ -1,0 +1,6 @@
+flask
+pyyaml
+requests
+torch
+pandas
+scikit-learn

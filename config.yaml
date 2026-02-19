@@ -1,0 +1,66 @@
+# ============================================================
+#  Self-Healing System — Central Configuration
+#  Edit THIS file to add/remove services. No code changes needed.
+# ============================================================
+
+services:
+  gateway:
+    port: 5000
+    external_port: 8000
+    dependencies:
+      - auth
+      - payment
+    env:
+      AUTH_URL: "http://auth:5000"
+      PAYMENT_URL: "http://payment:5000"
+
+  auth:
+    port: 5000
+    external_port: 8001
+    dependencies: []
+    env: {}
+
+  payment:
+    port: 5000
+    external_port: 8002
+    dependencies:
+      - database
+    env:
+      DATABASE_URL: "http://database:5000"
+
+  database:
+    port: 5000
+    external_port: 8003
+    dependencies: []
+    env: {}
+    failure_injection: true
+
+# --- Healing & Detection Thresholds ---
+thresholds:
+  latency: 2.0            # seconds — above this = failure
+  failure_probability: 0.7 # LSTM sigmoid output threshold
+  cooldown_seconds: 10     # wait between healing actions
+  max_retries: 3           # max restart attempts per cycle
+  health_check_timeout: 3  # seconds to wait for /health
+
+# --- ML / LSTM Configuration ---
+ml:
+  window_size: 8
+  hidden_size: 8
+  epochs: 200
+  learning_rate: 0.005
+  test_split: 0.2
+
+# --- File Paths ---
+paths:
+  log_base: "../logs"
+  telemetry_output: "telemetry_dataset.csv"
+  ml_dataset: "ml_dataset.csv"
+  lstm_datasets_dir: "lstm_datasets"
+  models_dir: "models"
+  healing_log: "healing_actions.log"
+
+# --- Dashboard ---
+dashboard:
+  host: "0.0.0.0"
+  port: 9000
