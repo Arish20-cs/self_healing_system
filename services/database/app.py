@@ -63,6 +63,10 @@ def inject():
 
 @app.route("/health")
 def health():
+    global FAILURE_MODE
+    # Apply latency to health check so registry can detect it
+    if FAILURE_MODE == "latency":
+        time.sleep(4)
     return jsonify({"status": "healthy", "service": SERVICE_NAME}), 200
 
 

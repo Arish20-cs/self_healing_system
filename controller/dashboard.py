@@ -185,7 +185,8 @@ def api_predictions():
         if has_model and has_data:
             try:
                 from rca_engine import predict_service_failure
-                lstm_prob = predict_service_failure(svc)
+                is_failing, prob_value = predict_service_failure(svc)
+                lstm_prob = prob_value  # Use actual probability value, not boolean
             except Exception:
                 lstm_prob = None
 
@@ -194,7 +195,7 @@ def api_predictions():
 
         # Blend: if LSTM model exists, weight it 60/40 with live data
         if lstm_prob is not None:
-            final_prob = round(0.6 * (1.0 if lstm_prob else 0.0) + 0.4 * live_prob, 3)
+            final_prob = round(0.6 * lstm_prob + 0.4 * live_prob, 3)
             source = "lstm+live"
         else:
             final_prob = live_prob
@@ -287,6 +288,22 @@ def api_telemetry_summary():
 
 # ── Control APIs ────────────────────────────────────────────
 
+def generate_load(service_port, num_requests=30):
+    """Generate load to a service by making multiple requests."""
+    service_url = f"http://localhost:{service_port}"
+    successful = 0
+    failed = 0
+    
+    for _ in range(num_requests):
+        try:
+            requests.get(service_url, timeout=5)
+            successful += 1
+        except Exception:
+            failed += 1
+    
+    return {"successful": successful, "failed": failed}
+
+
 @app.route("/api/inject", methods=["POST"])
 def api_inject():
     """Inject a failure into a service."""
@@ -302,12 +319,19 @@ def api_inject():
 
     try:
         resp = requests.get(url, timeout=3)
-        return jsonify({
+        result = {
             "success": resp.status_code == 200,
             "service": service,
             "mode": mode,
             "response": resp.text,
-        })
+        }
+        
+        # Generate load AFTER injecting failure (only for latency/crash modes)
+        if mode in ["latency", "crash"]:
+            load_result = generate_load(port, num_requests=30)
+            result["load_generated"] = load_result
+        
+        return jsonify(result)
     except Exception as e:
         return jsonify({
             "success": False,

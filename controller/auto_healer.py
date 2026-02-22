@@ -12,8 +12,8 @@ import sys
 import argparse
 from datetime import datetime
 from service_registry import ServiceRegistry
-from healing_engine import healing_cycle, log_healing_action
-from config_loader import get_services, get_threshold
+from healing_engine import healing_cycle, log_healing_action, get_failing_services
+from config_loader import get_services, get_threshold, get_thresholds
 
 registry = ServiceRegistry()
 
@@ -34,39 +34,32 @@ def check_and_heal(cycle_num):
     print(f"  Cycle #{cycle_num} @ {now}")
     print(f"{'─'*50}")
 
-    # Step 1: Quick health check via HTTP
-    services = get_services()
-    unhealthy = []
+    # Use the same failure detection logic as healing engine
+    failing_services = get_failing_services()
 
-    print("\n  📡 Health Checks:")
-    for svc in services:
-        health = registry.check_health(svc)
-        if health["healthy"]:
-            print(f"    ✅ {svc}: healthy ({health['latency']}s)")
-        else:
-            print(f"    ❌ {svc}: UNHEALTHY ({health['response']})")
-            unhealthy.append(svc)
-
-    # Step 2: If unhealthy services found, trigger healing
-    if unhealthy:
-        print(f"\n  🚨 Unhealthy services detected: {unhealthy}")
+    # If failures found, trigger healing
+    if failing_services:
+        print(f"\n  🚨 Failing services detected: {failing_services}")
         print(f"  🔧 Triggering healing cycle...\n")
-        log_healing_action("auto_detect", str(unhealthy), "unhealthy")
+        log_healing_action("auto_detect", str(failing_services), "failing")
         healing_cycle()
     else:
-        print(f"\n  ✅ All {len(services)} services healthy. No action needed.")
+        print(f"\n  ✅ All services healthy. No action needed.")
 
-    return len(unhealthy)
+    return len(failing_services)
 
 
 def run_auto_healer(interval=15):
     """Run the continuous auto-healing loop."""
     print_banner()
+    thresholds = get_thresholds()
     print(f"  Config:")
-    print(f"    Services:       {get_services()}")
-    print(f"    Check interval: {interval}s")
-    print(f"    Cooldown:       {get_threshold('cooldown_seconds')}s")
-    print(f"    Max retries:    {get_threshold('max_retries')}")
+    print(f"    Services:            {get_services()}")
+    print(f"    Check interval:      {interval}s")
+    print(f"    Latency threshold:   {thresholds.get('latency', 2.0)}s")
+    print(f"    Probability thresh:  {thresholds.get('failure_probability', 0.7)}")
+    print(f"    Cooldown:            {get_threshold('cooldown_seconds')}s")
+    print(f"    Max retries:         {get_threshold('max_retries')}")
     print(f"\n  Press Ctrl+C to stop.\n")
 
     cycle = 0

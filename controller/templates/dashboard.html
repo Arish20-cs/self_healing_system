@@ -25,25 +25,25 @@
             --text-2: #94a3b8;
             --text-3: #64748b;
             --text-4: #475569;
-            --cyan: #06b6d4;
-            --cyan-dim: rgba(6, 182, 212, 0.12);
-            --blue: #3b82f6;
-            --blue-dim: rgba(59, 130, 246, 0.12);
-            --green: #22c55e;
-            --green-dim: rgba(34, 197, 94, 0.10);
-            --red: #ef4444;
-            --red-dim: rgba(239, 68, 68, 0.10);
+            --cyan: #dc2626;
+            --cyan-dim: rgba(220, 38, 38, 0.12);
+            --blue: #fbbf24;
+            --blue-dim: rgba(251, 191, 36, 0.12);
+            --green: #fbbf24;
+            --green-dim: rgba(251, 191, 36, 0.10);
+            --red: #dc2626;
+            --red-dim: rgba(220, 38, 38, 0.10);
             --amber: #f59e0b;
             --amber-dim: rgba(245, 158, 11, 0.10);
-            --purple: #a855f7;
-            --purple-dim: rgba(168, 85, 247, 0.10);
-            --pink: #ec4899;
-            --pink-dim: rgba(236, 72, 153, 0.08);
+            --purple: #f59e0b;
+            --purple-dim: rgba(245, 158, 11, 0.10);
+            --pink: #dc2626;
+            --pink-dim: rgba(220, 38, 38, 0.08);
             --radius: 16px;
             --shadow-card: 0 4px 32px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--border-1);
-            --shadow-glow-green: 0 0 30px rgba(34, 197, 94, 0.15);
-            --shadow-glow-red: 0 0 30px rgba(239, 68, 68, 0.15);
-            --shadow-glow-blue: 0 0 30px rgba(59, 130, 246, 0.15);
+            --shadow-glow-green: 0 0 30px rgba(251, 191, 36, 0.15);
+            --shadow-glow-red: 0 0 30px rgba(220, 38, 38, 0.15);
+            --shadow-glow-blue: 0 0 30px rgba(251, 191, 36, 0.15);
             --mono: 'JetBrains Mono', monospace;
         }
 
@@ -76,9 +76,9 @@
             z-index: 0;
             pointer-events: none;
             background:
-                radial-gradient(ellipse 80% 60% at 10% 20%, rgba(6, 182, 212, 0.045) 0%, transparent 60%),
-                radial-gradient(ellipse 60% 50% at 90% 70%, rgba(168, 85, 247, 0.035) 0%, transparent 60%),
-                radial-gradient(ellipse 70% 40% at 50% 100%, rgba(59, 130, 246, 0.03) 0%, transparent 50%);
+                radial-gradient(ellipse 80% 60% at 10% 20%, rgba(220, 38, 38, 0.045) 0%, transparent 60%),
+                radial-gradient(ellipse 60% 50% at 90% 70%, rgba(245, 158, 11, 0.035) 0%, transparent 60%),
+                radial-gradient(ellipse 70% 40% at 50% 100%, rgba(251, 191, 36, 0.03) 0%, transparent 50%);
         }
 
         /* ─────────────────────────────────────────────────
@@ -107,11 +107,11 @@
             width: 40px;
             height: 40px;
             border-radius: 12px;
-            background: linear-gradient(135deg, #06b6d4, #3b82f6, #a855f7);
+            background: linear-gradient(135deg, #dc2626, #f59e0b, #fbbf24);
             display: grid;
             place-items: center;
             font-size: 19px;
-            box-shadow: 0 0 24px rgba(59, 130, 246, 0.3);
+            box-shadow: 0 0 24px rgba(220, 38, 38, 0.3);
             animation: logo-breathe 4s ease-in-out infinite;
         }
 
@@ -119,12 +119,12 @@
 
             0%,
             100% {
-                box-shadow: 0 0 20px rgba(59, 130, 246, 0.25);
+                box-shadow: 0 0 20px rgba(220, 38, 38, 0.25);
                 transform: scale(1);
             }
 
             50% {
-                box-shadow: 0 0 36px rgba(59, 130, 246, 0.45);
+                box-shadow: 0 0 36px rgba(220, 38, 38, 0.45);
                 transform: scale(1.04);
             }
         }
@@ -133,7 +133,7 @@
             font-size: 17px;
             font-weight: 800;
             letter-spacing: -0.3px;
-            background: linear-gradient(135deg, var(--text-0) 30%, var(--cyan));
+            background: linear-gradient(135deg, #dc2626 30%, #fbbf24);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -166,13 +166,13 @@
         .sys-pill.ok {
             background: var(--green-dim);
             color: var(--green);
-            border: 1px solid rgba(34, 197, 94, 0.22);
+            border: 1px solid rgba(251, 191, 36, 0.22);
         }
 
         .sys-pill.bad {
             background: var(--red-dim);
             color: var(--red);
-            border: 1px solid rgba(239, 68, 68, 0.22);
+            border: 1px solid rgba(220, 38, 38, 0.22);
         }
 
         .pulse {
@@ -318,7 +318,7 @@
         .auto-pill.on {
             background: var(--green-dim);
             color: var(--green);
-            border: 1px solid rgba(34, 197, 94, 0.25);
+            border: 1px solid rgba(251, 191, 36, 0.25);
         }
 
         .auto-pill.off {
@@ -366,36 +366,36 @@
         }
 
         .btn.primary {
-            border-color: rgba(59, 130, 246, 0.3);
+            border-color: rgba(251, 191, 36, 0.3);
             color: var(--blue);
         }
 
         .btn.primary:hover {
             background: var(--blue-dim);
             border-color: var(--blue);
-            box-shadow: 0 4px 20px rgba(59, 130, 246, 0.15);
+            box-shadow: 0 4px 20px rgba(251, 191, 36, 0.15);
         }
 
         .btn.success {
-            border-color: rgba(34, 197, 94, 0.3);
+            border-color: rgba(251, 191, 36, 0.3);
             color: var(--green);
         }
 
         .btn.success:hover {
             background: var(--green-dim);
             border-color: var(--green);
-            box-shadow: 0 4px 20px rgba(34, 197, 94, 0.12);
+            box-shadow: 0 4px 20px rgba(251, 191, 36, 0.12);
         }
 
         .btn.danger {
-            border-color: rgba(239, 68, 68, 0.3);
+            border-color: rgba(220, 38, 38, 0.3);
             color: var(--red);
         }
 
         .btn.danger:hover {
             background: var(--red-dim);
             border-color: var(--red);
-            box-shadow: 0 4px 20px rgba(239, 68, 68, 0.12);
+            box-shadow: 0 4px 20px rgba(220, 38, 38, 0.12);
         }
 
         .btn.warning {
@@ -472,11 +472,11 @@
         }
 
         .svc-card.healthy .svc-accent {
-            background: linear-gradient(90deg, var(--green), var(--cyan));
+            background: linear-gradient(90deg, var(--green), #fbbf24);
         }
 
         .svc-card.unhealthy .svc-accent {
-            background: linear-gradient(90deg, var(--red), var(--amber));
+            background: linear-gradient(90deg, var(--red), #f59e0b);
             animation: accent-pulse 1.8s ease-in-out infinite;
         }
 
@@ -535,23 +535,23 @@
         }
 
         .svc-ico.gateway {
-            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
         }
 
         .svc-ico.auth {
-            background: linear-gradient(135deg, #a855f7, #7c3aed);
+            background: linear-gradient(135deg, #dc2626, #b91c1c);
         }
 
         .svc-ico.payment {
-            background: linear-gradient(135deg, #22c55e, #16a34a);
+            background: linear-gradient(135deg, #fbbf24, #d97706);
         }
 
         .svc-ico.database {
-            background: linear-gradient(135deg, #f59e0b, #d97706);
+            background: linear-gradient(135deg, #f59e0b, #b45309);
         }
 
         .svc-ico.default {
-            background: linear-gradient(135deg, #64748b, #475569);
+            background: linear-gradient(135deg, #dc2626, #991b1b);
         }
 
         .svc-label {
@@ -671,13 +671,13 @@
         }
 
         .dep-node.healthy {
-            border-color: rgba(34, 197, 94, 0.3);
+            border-color: rgba(251, 191, 36, 0.3);
             background: var(--green-dim);
             color: var(--green);
         }
 
         .dep-node.unhealthy {
-            border-color: rgba(239, 68, 68, 0.3);
+            border-color: rgba(220, 38, 38, 0.3);
             background: var(--red-dim);
             color: var(--red);
             box-shadow: var(--shadow-glow-red);
@@ -719,15 +719,15 @@
         }
 
         .pred-card.stable .pred-accent {
-            background: linear-gradient(90deg, var(--green), var(--cyan));
+            background: linear-gradient(90deg, #fbbf24, #eab308);
         }
 
         .pred-card.warning .pred-accent {
-            background: linear-gradient(90deg, var(--amber), var(--pink));
+            background: linear-gradient(90deg, #f59e0b, #dc2626);
         }
 
         .pred-card.critical .pred-accent {
-            background: linear-gradient(90deg, var(--red), var(--amber));
+            background: linear-gradient(90deg, #dc2626, #f59e0b);
             animation: accent-pulse 1.2s ease-in-out infinite;
         }
 
@@ -737,7 +737,7 @@
             position: absolute;
             inset: 0;
             pointer-events: none;
-            background: radial-gradient(ellipse at center, rgba(239, 68, 68, 0.04), transparent 70%);
+            background: radial-gradient(ellipse at center, rgba(220, 38, 38, 0.04), transparent 70%);
             animation: glow-throb 2s ease-in-out infinite;
         }
 
@@ -1115,21 +1115,21 @@
         }
 
         .toast.success {
-            background: rgba(34, 197, 94, 0.14);
+            background: rgba(251, 191, 36, 0.14);
             color: var(--green);
-            border: 1px solid rgba(34, 197, 94, 0.25);
+            border: 1px solid rgba(251, 191, 36, 0.25);
         }
 
         .toast.error {
-            background: rgba(239, 68, 68, 0.14);
+            background: rgba(220, 38, 38, 0.14);
             color: var(--red);
-            border: 1px solid rgba(239, 68, 68, 0.25);
+            border: 1px solid rgba(220, 38, 38, 0.25);
         }
 
         .toast.info {
-            background: rgba(59, 130, 246, 0.14);
+            background: rgba(251, 191, 36, 0.14);
             color: var(--blue);
-            border: 1px solid rgba(59, 130, 246, 0.25);
+            border: 1px solid rgba(251, 191, 36, 0.25);
         }
 
         @keyframes toast-enter {

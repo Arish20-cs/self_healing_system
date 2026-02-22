@@ -41,7 +41,7 @@ thresholds:
   failure_probability: 0.7 # LSTM sigmoid output threshold
   cooldown_seconds: 10     # wait between healing actions
   max_retries: 3           # max restart attempts per cycle
-  health_check_timeout: 3  # seconds to wait for /health
+  health_check_timeout: 5  # seconds to wait for /health (increased to accommodate 4s latency injection)
 
 # --- ML / LSTM Configuration ---
 ml:

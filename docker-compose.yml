@@ -27,7 +27,7 @@ services:
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
       interval: 10s
-      timeout: 3s
+      timeout: 5s
       retries: 3
       start_period: 5s
     restart: unless-stopped
@@ -47,7 +47,7 @@ services:
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
       interval: 10s
-      timeout: 3s
+      timeout: 5s
       retries: 3
       start_period: 5s
     restart: unless-stopped
@@ -71,7 +71,7 @@ services:
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
       interval: 10s
-      timeout: 3s
+      timeout: 5s
       retries: 3
       start_period: 5s
     restart: unless-stopped
@@ -91,7 +91,7 @@ services:
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
       interval: 10s
-      timeout: 3s
+      timeout: 5s
       retries: 3
       start_period: 5s
     restart: unless-stopped

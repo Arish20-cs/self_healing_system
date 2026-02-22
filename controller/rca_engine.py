@@ -52,17 +52,19 @@ def load_model(service_name):
 
 
 def predict_service_failure(service_name):
-    """Predict whether a service is likely to fail using its LSTM model."""
+    """Predict failure probability for a service using its LSTM model.
+    Returns: (is_failing: bool, probability: float)
+    """
     dataset_path = os.path.join(DATA_DIR, f"lstm_{service_name}.csv")
 
     if not os.path.exists(dataset_path):
         print(f"  ⚠ Dataset not found: {dataset_path}")
-        return False
+        return False, 0.0
 
     df = pd.read_csv(dataset_path)
 
     if len(df) == 0:
-        return False
+        return False, 0.0
 
     # Get latest window
     latest_window = df.iloc[-1, :-1].values.reshape(1, -1)
@@ -70,14 +72,14 @@ def predict_service_failure(service_name):
 
     model = load_model(service_name)
     if model is None:
-        return False
+        return False, 0.0
 
     with torch.no_grad():
         logits = model(X)
         prob = torch.sigmoid(logits).squeeze().item()
         print(f"  {service_name}: probability={prob:.4f} (threshold={FAILURE_THRESHOLD})")
 
-        return prob > FAILURE_THRESHOLD
+        return prob > FAILURE_THRESHOLD, prob
 
 
 def find_root_cause(failing_services):
@@ -102,7 +104,7 @@ def run_rca():
     print(f"\n--- Predictions ---")
 
     for service in services:
-        is_failing = predict_service_failure(service)
+        is_failing, prob = predict_service_failure(service)
 
         if is_failing:
             failing_services.append(service)

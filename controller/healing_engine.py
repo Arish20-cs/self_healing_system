@@ -8,11 +8,13 @@ import time
 import json
 from datetime import datetime
 from rca_engine import predict_service_failure, find_root_cause
+from service_registry import ServiceRegistry
 from config_loader import (
     get_services,
     get_dependency_order,
     get_dependencies,
     get_threshold,
+    get_thresholds,
     get_path,
 )
 
@@ -21,6 +23,8 @@ print("=== Dynamic Healing Engine ===")
 COOLDOWN = get_threshold("cooldown_seconds") or 10
 MAX_RETRIES = get_threshold("max_retries") or 3
 HEALING_LOG = get_path("healing_log") or "healing_actions.log"
+registry = ServiceRegistry()
+consecutive_failures = {}
 
 
 def log_healing_action(action, service, result, details=""):
@@ -87,19 +91,39 @@ def cascade_restart(root_service):
 
 
 def get_failing_services():
-    """Check all configured services for predicted failures."""
+    """Check all configured services for predicted failures using live health metrics."""
     services = get_services()
     failing = []
+    thresholds = get_thresholds()
+    latency_thresh = thresholds.get("latency", 2.0)
+    failure_prob_thresh = thresholds.get("failure_probability", 0.7)
 
     print("\n--- Checking Service Health ---")
 
     for service in services:
-        is_failing = predict_service_failure(service)
-        status = "❌ FAILING" if is_failing else "✅ healthy"
-        print(f"  {service}: {status}")
-
-        if is_failing:
+        health = registry.check_health(service)
+        
+        # Check 1: Live latency exceeds threshold
+        if health["latency"] is not None and health["latency"] > latency_thresh:
+            print(f"  ❌ {service}: FAILING (latency {health['latency']}s > {latency_thresh}s)")
             failing.append(service)
+            continue
+        
+        # Check 2: Health endpoint is down
+        if not health["healthy"]:
+            print(f"  ❌ {service}: FAILING (unhealthy endpoint)")
+            failing.append(service)
+            continue
+        
+        # Check 3: LSTM model prediction exceeds threshold
+        is_failing, prob = predict_service_failure(service)
+        if is_failing:
+            print(f"  ❌ {service}: FAILING (prob={prob:.4f} > {failure_prob_thresh})")
+            failing.append(service)
+            continue
+        
+        # Service is healthy
+        print(f"  ✅ {service}: healthy (latency={health['latency']}s, lstm_prob={prob:.4f})")
 
     return failing
 
