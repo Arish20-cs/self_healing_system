@@ -8105,3 +8105,233 @@
 2026-02-22 04:57:58,733 | service=auth | Failure mode changed to: crash
 2026-02-22 04:57:58,735 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:57:58] "GET /inject?type=crash HTTP/1.1" 200 -
 2026-02-22 04:57:58,749 | service=auth | trace=NO_TRACE | status=crash | SIMULATED CRASH
+2026-02-22 04:57:59,481 | service=werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.0.3:5000
+2026-02-22 04:57:59,482 | service=werkzeug | [33mPress CTRL+C to quit[0m
+2026-02-22 04:57:59,511 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:57:59] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:00,898 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:00] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:00,938 | service=auth | trace=NO_TRACE | latency=1.0 | status=200
+2026-02-22 04:58:00,939 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:00] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:00,950 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:00,950 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:00] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:01,965 | service=auth | trace=NO_TRACE | latency=0.997 | status=200
+2026-02-22 04:58:01,967 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:01] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:01,978 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:01,979 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:01] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:02,001 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:02,002 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:02] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:02,011 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:02,011 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:02] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:02,019 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:02,021 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:02] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:03,043 | service=auth | trace=NO_TRACE | latency=1.0 | status=200
+2026-02-22 04:58:03,044 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:03] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:04,064 | service=auth | trace=NO_TRACE | latency=1.0 | status=200
+2026-02-22 04:58:04,065 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:04,076 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:04,077 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:04,088 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:04,089 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:04,095 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:04,095 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:04,102 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:04,103 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:04,110 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:04,111 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:04,117 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:04,118 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:04,347 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:58:04] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:04,899 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:04,944 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:04,953 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:04] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:05,034 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:05] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:05,147 | service=auth | trace=NO_TRACE | latency=1.0 | status=200
+2026-02-22 04:58:05,148 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:05] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:05,944 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:05] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:06,156 | service=auth | trace=NO_TRACE | latency=1.0 | status=200
+2026-02-22 04:58:06,158 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:06] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:06,166 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:06,167 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:06] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:06,199 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:06,201 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:06] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:06,231 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:06,232 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:06] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:06,243 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:06,244 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:06] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:06,253 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:06,254 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:06] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:06,264 | service=auth | trace=NO_TRACE | latency=0.0 | status=200
+2026-02-22 04:58:06,265 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:06] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:08,728 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:08] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:08,801 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:08] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:08,818 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:08] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:08,902 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:08] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:10,359 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:10] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:10,479 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:10] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:10,564 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:10] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:10,583 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:10] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:11,027 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:11] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:14,449 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:58:14] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:16,112 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:16] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:16,132 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:16] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:16,169 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:16] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:16,177 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:16] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:16,256 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:16] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:17,575 | service=auth | trace=33b33d0c-c59e-4a33-8a23-8567fa22d512 | latency=0.0 | status=200
+2026-02-22 04:58:17,577 | service=werkzeug | 172.19.0.5 - - [22/Feb/2026 04:58:17] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:17,621 | service=auth | trace=a168d6f9-33df-494c-a96f-6b2aecef6b15 | latency=0.0 | status=200
+2026-02-22 04:58:17,622 | service=werkzeug | 172.19.0.5 - - [22/Feb/2026 04:58:17] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:17,654 | service=auth | trace=42b00eb9-961a-48bc-9ffc-2679e9ebf469 | latency=0.0 | status=200
+2026-02-22 04:58:17,654 | service=werkzeug | 172.19.0.5 - - [22/Feb/2026 04:58:17] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:18,678 | service=auth | trace=e7352b37-586f-47b7-bee0-d87283b3a706 | latency=0.0 | status=200
+2026-02-22 04:58:18,679 | service=werkzeug | 172.19.0.5 - - [22/Feb/2026 04:58:18] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:19,699 | service=auth | trace=044eff07-6148-4f56-92cc-62fdf5084dc9 | latency=0.0 | status=200
+2026-02-22 04:58:19,700 | service=werkzeug | 172.19.0.5 - - [22/Feb/2026 04:58:19] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:19,721 | service=auth | trace=f7940908-ab88-4ae6-8dd2-d9a30668e335 | latency=0.0 | status=200
+2026-02-22 04:58:19,721 | service=werkzeug | 172.19.0.5 - - [22/Feb/2026 04:58:19] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:19,740 | service=auth | trace=2f4c496c-ffdb-4267-81da-15b9546da1dd | latency=0.0 | status=200
+2026-02-22 04:58:19,741 | service=werkzeug | 172.19.0.5 - - [22/Feb/2026 04:58:19] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:20,762 | service=auth | trace=330e95ac-2d7b-43d8-a286-2030579f8dcf | latency=0.0 | status=200
+2026-02-22 04:58:20,762 | service=werkzeug | 172.19.0.5 - - [22/Feb/2026 04:58:20] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:20,781 | service=auth | trace=12adda7b-5980-45dd-802d-fbc300513b29 | latency=0.0 | status=200
+2026-02-22 04:58:20,782 | service=werkzeug | 172.19.0.5 - - [22/Feb/2026 04:58:20] "GET / HTTP/1.1" 200 -
+2026-02-22 04:58:21,176 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:21] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:21,568 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:21] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:21,698 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:21] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:21,765 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:21] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:21,783 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:21] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:24,221 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:24,285 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:24,300 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:24,365 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:24,538 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:58:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:26,223 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:26] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:27,049 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:27] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:27,295 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:27] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:27,362 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:27] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:27,381 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:27] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:31,286 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:31] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:32,892 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:32] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:32,921 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:32] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:32,928 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:32] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:32,994 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:32] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:34,642 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:58:34] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:36,357 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:36] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:38,177 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:38] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:38,379 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:38] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:38,413 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:38] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:38,420 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:38] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:41,412 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:41] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:41,473 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:41] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:43,651 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:43] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:43,860 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:43] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:43,902 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:43] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:43,910 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:43] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:44,139 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:44] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:44,313 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:44] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:44,361 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:44] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:44,385 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:44] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:44,719 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:58:44] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:49,364 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:49] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:49,495 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:49] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:49,512 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:49] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:49,593 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:49] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:54,812 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:58:54] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:54,874 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:54] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:55,061 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:55] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:55,112 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:55] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:55,122 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:55] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:58:58,981 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:58:58] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:00,594 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:00] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:00,656 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:00] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:00,678 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:00] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:00,695 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:00] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:04,071 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:04] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:04,887 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:59:04] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:06,185 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:06] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:06,372 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:06] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:10,250 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:10] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:10,282 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:10] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:13,137 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:13] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:14,983 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:59:14] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:22,198 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:22] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:23,856 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:23] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:24,075 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:25,079 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:59:25] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:27,933 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:27] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:27,950 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:27] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:31,290 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:31] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:35,178 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:59:35] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:40,359 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:40] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:41,545 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:41] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:41,767 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:41] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:45,296 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:59:45] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:45,620 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:45] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:45,643 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:45] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:49,438 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:49] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:55,443 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 04:59:55] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:58,518 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:58] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:59,210 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:59] "GET /health HTTP/1.1" 200 -
+2026-02-22 04:59:59,447 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 04:59:59] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:03,262 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:03] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:03,270 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:03] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:05,545 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:00:05] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:07,377 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:07] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:07,619 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:07] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:07,727 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:07] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:07,803 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:07] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:07,828 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:07] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:12,779 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:12] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:12,831 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:12] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:12,900 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:12] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:12,914 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:12] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:12,964 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:12] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:13,295 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:13] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:13,477 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:13] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:13,545 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:13] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:13,560 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:13] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:15,637 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:00:15] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:17,897 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:17] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:18,478 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:18] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:18,554 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:18] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:18,567 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:18] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:18,642 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:18] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:24,147 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:24,195 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:24,206 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:24,279 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:24] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:25,737 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:00:25] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:29,478 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:29] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:29,660 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:29] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:29,694 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:29] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:29,702 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:29] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:35,170 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:35] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:35,205 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:35] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:35,210 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:35] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:35,310 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:35] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:35,831 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:00:35] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:40,541 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:40] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:40,735 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:40] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:40,812 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:40] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:40,825 | service=werkzeug | 172.19.0.1 - - [22/Feb/2026 05:00:40] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:45,925 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:00:45] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:00:56,011 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:00:56] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:01:06,110 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:01:06] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:01:16,219 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:01:16] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:01:26,314 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:01:26] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:01:36,391 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:01:36] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:01:46,465 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:01:46] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:01:56,538 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:01:56] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:02:06,631 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:02:06] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:02:16,721 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:02:16] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:02:26,798 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:02:26] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:02:36,882 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:02:36] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:02:46,977 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:02:46] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:02:57,070 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:02:57] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:03:07,138 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:03:07] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:03:17,276 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:03:17] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:03:27,387 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:03:27] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:03:37,450 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:03:37] "GET /health HTTP/1.1" 200 -
+2026-02-22 05:03:47,534 | service=werkzeug | 127.0.0.1 - - [22/Feb/2026 05:03:47] "GET /health HTTP/1.1" 200 -
