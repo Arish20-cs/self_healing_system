@@ -20,8 +20,13 @@ services:
       - AUTH_URL=http://auth:5000
       - PAYMENT_URL=http://payment:5000
       - LOG_DIR=/logs
+      - FAILURE_LATENCY_SECONDS=4
+      - UPSTREAM_TIMEOUT_SECONDS=3
+      - FAILURE_MODES=latency,crash,normal
     volumes:
       - ./logs/gateway:/logs
+    cap_add:
+      - NET_ADMIN
     networks:
       - healing-net
     healthcheck:
@@ -40,8 +45,14 @@ services:
     environment:
       - SERVICE_NAME=auth
       - LOG_DIR=/logs
+      - FAILURE_LATENCY_SECONDS=4
+      - RANDOM_DELAY_PROBABILITY=0.2
+      - RANDOM_DELAY_SECONDS=1
+      - FAILURE_MODES=latency,crash,normal
     volumes:
       - ./logs/auth:/logs
+    cap_add:
+      - NET_ADMIN
     networks:
       - healing-net
     healthcheck:
@@ -64,8 +75,15 @@ services:
       - SERVICE_NAME=payment
       - DATABASE_URL=http://database:5000
       - LOG_DIR=/logs
+      - FAILURE_LATENCY_SECONDS=4
+      - RANDOM_DELAY_PROBABILITY=0.2
+      - RANDOM_DELAY_SECONDS=1
+      - UPSTREAM_TIMEOUT_SECONDS=3
+      - FAILURE_MODES=latency,crash,normal
     volumes:
       - ./logs/payment:/logs
+    cap_add:
+      - NET_ADMIN
     networks:
       - healing-net
     healthcheck:
@@ -84,8 +102,12 @@ services:
     environment:
       - SERVICE_NAME=database
       - LOG_DIR=/logs
+      - FAILURE_LATENCY_SECONDS=4
+      - FAILURE_MODES=latency,crash,normal
     volumes:
       - ./logs/database:/logs
+    cap_add:
+      - NET_ADMIN
     networks:
       - healing-net
     healthcheck:

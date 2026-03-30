@@ -9,6 +9,8 @@ import math
 import threading
 import time
 import random
+import subprocess
+import re
 import requests
 from flask import Flask, jsonify, render_template, request as flask_request
 from config_loader import (
@@ -36,6 +38,66 @@ auto_healer_log = []  # in-memory log for dashboard
 # Rolling history of failure probabilities per service (max 30 points)
 prediction_history = {}
 consecutive_failures = {}
+
+
+RATE_RE = re.compile(r"^\d+(\.\d+)?(kbit|mbit|gbit)$", re.IGNORECASE)
+MEM_RE = re.compile(r"^\d+(\.\d+)?[bkmgBKMG]?$")
+
+
+def _docker_update_with_fallback(service, cpu="", memory=""):
+    """Run docker update with compatibility fallbacks for memory constraints."""
+    cpu = str(cpu).strip() if cpu is not None else ""
+    memory = str(memory).strip().lower() if memory is not None else ""
+
+    attempts = []
+    cmd = ["docker", "update"]
+    if cpu:
+        cmd.extend(["--cpus", cpu])
+    if memory:
+        cmd.extend(["--memory", memory])
+    cmd.append(service)
+    attempts.append(("requested", cmd, cpu or None, memory or None))
+
+    if memory:
+        cmd = ["docker", "update"]
+        if cpu:
+            cmd.extend(["--cpus", cpu])
+        cmd.extend(["--memory", memory, "--memory-swap", memory, service])
+        attempts.append(("memory_swap_equal_memory", cmd, cpu or None, memory))
+
+    if cpu and memory:
+        attempts.append(
+            (
+                "cpu_only_fallback",
+                ["docker", "update", "--cpus", cpu, service],
+                cpu,
+                None,
+            )
+        )
+
+    tried = set()
+    last_error = ""
+    for strategy, cmd, applied_cpu, applied_memory in attempts:
+        key = tuple(cmd)
+        if key in tried:
+            continue
+        tried.add(key)
+
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=25)
+        if proc.returncode == 0:
+            return {
+                "success": True,
+                "strategy": strategy,
+                "cpu": applied_cpu,
+                "memory": applied_memory,
+                "output": (proc.stdout or "").strip(),
+            }
+
+        last_error = (proc.stderr or proc.stdout or "").strip()
+        if not last_error:
+            last_error = f"docker update failed (strategy={strategy}, exit={proc.returncode})"
+
+    return {"success": False, "error": last_error}
 
 
 def compute_live_probability(service):
@@ -98,7 +160,7 @@ def auto_healer_loop(interval):
         }
 
         services = get_services()
-        unhealthy = []
+        failing = []
 
         for svc in services:
             health = registry.check_health(svc)
@@ -106,15 +168,14 @@ def auto_healer_loop(interval):
                 "healthy": health["healthy"],
                 "latency": health["latency"],
             }
-            if not health["healthy"]:
-                unhealthy.append(svc)
 
-        if unhealthy:
-            entry["action"] = f"Healing triggered for: {unhealthy}"
+        # Use the same failure criteria as manual healing (latency + unhealthy + predictive).
+        from healing_engine import get_failing_services, healing_cycle, log_healing_action
+        failing = get_failing_services()
 
-            # Import here to avoid circular imports at module level
-            from healing_engine import healing_cycle, log_healing_action
-            log_healing_action("auto_detect", str(unhealthy), "unhealthy")
+        if failing:
+            entry["action"] = f"Healing triggered for: {failing}"
+            log_healing_action("auto_detect", str(failing), "failing")
             try:
                 healing_cycle()
                 entry["result"] = "healing_complete"
@@ -368,6 +429,133 @@ def api_restart_service():
         return jsonify({"success": success, "service": service})
     except Exception as e:
         return jsonify({"success": False, "error": str(e)}), 500
+
+
+@app.route("/api/resource-scale", methods=["POST"])
+def api_resource_scale():
+    """
+    Update a container's CPU and/or memory limits using docker update.
+    Example:
+      {"service":"gateway","cpu":"0.5","memory":"512m"}
+    """
+    data = flask_request.get_json() or {}
+    service = data.get("service")
+    cpu = str(data.get("cpu", "")).strip()
+    memory = str(data.get("memory", "")).strip()
+
+    if not service:
+        return jsonify({"success": False, "error": "Missing 'service'"}), 400
+    if service not in get_services():
+        return jsonify({"success": False, "error": f"Unknown service: {service}"}), 400
+    if not cpu and not memory:
+        return jsonify({"success": False, "error": "Provide at least one of 'cpu' or 'memory'"}), 400
+
+    if cpu:
+        try:
+            if float(cpu) <= 0:
+                return jsonify({"success": False, "error": "CPU must be > 0"}), 400
+        except ValueError:
+            return jsonify({"success": False, "error": "CPU must be numeric (e.g., 0.5, 1, 2)"}), 400
+
+    if memory and not MEM_RE.match(memory):
+        return jsonify({"success": False, "error": "Memory format invalid (examples: 512m, 1g)"}), 400
+
+    try:
+        result = _docker_update_with_fallback(service, cpu=cpu, memory=memory.lower() if memory else "")
+        from healing_engine import log_healing_action
+
+        if not result["success"]:
+            log_healing_action("scale_resources", service, "failed", result["error"])
+            return jsonify({"success": False, "service": service, "error": result["error"]}), 500
+
+        applied_cpu = result.get("cpu")
+        applied_memory = result.get("memory")
+        details = (
+            f"cpu={applied_cpu or 'unchanged'},"
+            f" memory={applied_memory or 'unchanged'},"
+            f" strategy={result.get('strategy', 'requested')}"
+        )
+        log_healing_action("scale_resources", service, "success", details)
+        return jsonify({
+            "success": True,
+            "service": service,
+            "cpu": applied_cpu,
+            "memory": applied_memory,
+            "strategy": result.get("strategy", "requested"),
+            "output": result.get("output", ""),
+        })
+    except Exception as e:
+        return jsonify({"success": False, "service": service, "error": str(e)}), 500
+
+
+@app.route("/api/network-bandwidth", methods=["POST"])
+def api_network_bandwidth():
+    """
+    Limit or reset bandwidth inside a container using tc.
+    limit mode:
+      {"service":"gateway","rate":"2mbit"}
+    reset mode:
+      {"service":"gateway","action":"reset"}
+    """
+    data = flask_request.get_json() or {}
+    service = data.get("service")
+    action = str(data.get("action", "limit")).strip().lower()
+    rate = str(data.get("rate", "")).strip().lower()
+
+    if not service:
+        return jsonify({"success": False, "error": "Missing 'service'"}), 400
+    if service not in get_services():
+        return jsonify({"success": False, "error": f"Unknown service: {service}"}), 400
+    if action not in {"limit", "reset"}:
+        return jsonify({"success": False, "error": "action must be 'limit' or 'reset'"}), 400
+
+    if action == "limit":
+        if not rate:
+            return jsonify({"success": False, "error": "Missing 'rate' (example: 1mbit)"}), 400
+        if not RATE_RE.match(rate):
+            return jsonify({"success": False, "error": "Invalid rate (use kbit/mbit/gbit, e.g. 2mbit)"}), 400
+        tc_cmd = f"tc qdisc replace dev eth0 root tbf rate {rate} burst 32kbit latency 400ms"
+    else:
+        tc_cmd = "tc qdisc del dev eth0 root"
+
+    cmd = ["docker", "exec", service, "sh", "-c", tc_cmd]
+    try:
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=25)
+        from healing_engine import log_healing_action
+        if proc.returncode == 0:
+            result = "success" if action == "limit" else "reset"
+            details = f"rate={rate}" if action == "limit" else "cleared"
+            log_healing_action("set_bandwidth", service, result, details)
+            return jsonify({
+                "success": True,
+                "service": service,
+                "action": action,
+                "rate": rate if action == "limit" else None,
+                "output": proc.stdout.strip(),
+            })
+
+        err = (proc.stderr or proc.stdout or "").strip()
+        lower = err.lower()
+        if "tc: not found" in lower or "not found" in lower:
+            log_healing_action("set_bandwidth", service, "skipped", "tc_unavailable")
+            return jsonify({
+                "success": False,
+                "service": service,
+                "action": action,
+                "error": "tc is unavailable in container; skipped bandwidth shaping.",
+                "hint": "Rebuild container image with iproute2 and restart services.",
+            }), 200
+
+        log_healing_action("set_bandwidth", service, "failed", err or f"exit={proc.returncode}")
+        return jsonify({
+            "success": False,
+            "service": service,
+            "action": action,
+            "error": err or f"tc command failed (exit={proc.returncode})",
+            "hint": "Container image may need 'iproute2' for tc support.",
+        }), 500
+    except Exception as e:
+        return jsonify({"success": False, "service": service, "action": action, "error": str(e)}), 500
 
 
 @app.route("/api/auto-healer/start", methods=["POST"])

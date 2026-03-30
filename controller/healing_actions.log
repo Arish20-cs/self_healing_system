@@ -196,3 +196,176 @@
 {"timestamp": "2026-02-22T10:28:43.262029", "action": "restart", "service": "payment", "result": "success", "details": ""}
 {"timestamp": "2026-02-22T10:28:46.942135", "action": "restart", "service": "gateway", "result": "success", "details": ""}
 {"timestamp": "2026-02-22T10:28:59.038847", "action": "heal", "service": "payment", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-03T07:55:32.656857", "action": "manual_trigger", "service": "dashboard", "result": "started", "details": ""}
+{"timestamp": "2026-03-03T07:55:36.773403", "action": "rca", "service": "payment", "result": "identified", "details": "failing: ['payment']"}
+{"timestamp": "2026-03-03T07:55:38.408088", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-03T07:55:41.941721", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-03T07:55:54.064232", "action": "heal", "service": "payment", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-04T09:51:06.803501", "action": "manual_trigger", "service": "dashboard", "result": "started", "details": ""}
+{"timestamp": "2026-03-04T09:51:06.959965", "action": "check", "service": "all", "result": "healthy", "details": ""}
+{"timestamp": "2026-03-04T09:51:52.817679", "action": "manual_trigger", "service": "dashboard", "result": "started", "details": ""}
+{"timestamp": "2026-03-04T09:51:53.209302", "action": "check", "service": "all", "result": "healthy", "details": ""}
+{"timestamp": "2026-03-04T09:53:52.013812", "action": "auto_detect", "service": "['payment']", "result": "unhealthy", "details": ""}
+{"timestamp": "2026-03-04T09:53:52.075013", "action": "rca", "service": "payment", "result": "identified", "details": "failing: ['payment']"}
+{"timestamp": "2026-03-04T09:53:53.816265", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-04T09:53:57.554752", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-04T09:54:09.649583", "action": "heal", "service": "payment", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-04T09:59:36.682116", "action": "manual_trigger", "service": "dashboard", "result": "started", "details": ""}
+{"timestamp": "2026-03-04T09:59:40.825762", "action": "rca", "service": "database", "result": "identified", "details": "failing: ['database']"}
+{"timestamp": "2026-03-04T09:59:42.559816", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-04T09:59:46.318169", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-04T09:59:50.099228", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-04T10:00:02.191866", "action": "heal", "service": "database", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-04T10:18:25.797545", "action": "auto_detect", "service": "['gateway']", "result": "unhealthy", "details": ""}
+{"timestamp": "2026-03-04T10:18:25.941463", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-04T10:18:25.955105", "action": "pre_restart", "service": "gateway", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-04T10:18:27.869499", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-04T10:18:40.002526", "action": "heal", "service": "gateway", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-04T10:18:57.881093", "action": "scale_resources", "service": "database", "result": "success", "details": "cpu=0.5, memory=unchanged"}
+{"timestamp": "2026-03-04T10:19:30.851346", "action": "auto_detect", "service": "['database']", "result": "unhealthy", "details": ""}
+{"timestamp": "2026-03-04T10:19:30.987562", "action": "rca", "service": "database", "result": "identified", "details": "failing: ['database']"}
+{"timestamp": "2026-03-04T10:19:30.995217", "action": "pre_restart", "service": "database", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-04T10:19:32.964909", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-04T10:19:36.831795", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-04T10:19:40.642034", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-04T10:19:52.936203", "action": "heal", "service": "database", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-04T10:21:37.397918", "action": "set_bandwidth", "service": "gateway", "result": "failed", "details": "sh: 1: tc: not found"}
+{"timestamp": "2026-03-04T10:23:12.684001", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T09:20:22.344107", "action": "auto_detect", "service": "['gateway']", "result": "unhealthy", "details": ""}
+{"timestamp": "2026-03-07T09:20:26.508042", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-07T09:20:30.589290", "action": "pre_restart", "service": "gateway", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-07T09:20:30.948908", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T09:20:47.032081", "action": "heal", "service": "gateway", "result": "partial", "details": "remaining: ['database']"}
+{"timestamp": "2026-03-07T09:20:51.121221", "action": "rca", "service": "database", "result": "identified", "details": "failing: ['database']"}
+{"timestamp": "2026-03-07T09:20:55.383901", "action": "set_bandwidth", "service": "database", "result": "failed", "details": "Command '['docker', 'exec', 'database', 'sh', '-c', 'tc qdisc del dev eth0 root']' returned non-zero exit status 127."}
+{"timestamp": "2026-03-07T09:20:55.472479", "action": "scale_resources", "service": "database", "result": "failed", "details": "Command '['docker', 'update', '--cpus', '1.0', '--memory', '768m', 'database']' returned non-zero exit status 1."}
+{"timestamp": "2026-03-07T09:20:57.261538", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T09:21:01.036320", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T09:21:04.646259", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T09:21:16.762357", "action": "heal", "service": "database", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-07T09:23:18.375133", "action": "manual_trigger", "service": "dashboard", "result": "started", "details": ""}
+{"timestamp": "2026-03-07T09:23:22.567638", "action": "rca", "service": "payment", "result": "identified", "details": "failing: ['payment']"}
+{"timestamp": "2026-03-07T09:23:26.751161", "action": "set_bandwidth", "service": "payment", "result": "failed", "details": "Command '['docker', 'exec', 'payment', 'sh', '-c', 'tc qdisc del dev eth0 root']' returned non-zero exit status 127."}
+{"timestamp": "2026-03-07T09:23:26.855124", "action": "scale_resources", "service": "payment", "result": "failed", "details": "Command '['docker', 'update', '--cpus', '1.0', '--memory', '768m', 'payment']' returned non-zero exit status 1."}
+{"timestamp": "2026-03-07T09:23:28.575140", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T09:23:32.268056", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T09:23:44.389428", "action": "heal", "service": "payment", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-07T11:58:28.880972", "action": "auto_detect", "service": "['gateway']", "result": "unhealthy", "details": ""}
+{"timestamp": "2026-03-07T11:58:33.138587", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-07T11:58:37.238912", "action": "pre_restart", "service": "gateway", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-07T11:58:37.840213", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T11:58:50.279548", "action": "heal", "service": "gateway", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-07T12:00:22.871720", "action": "manual_trigger", "service": "dashboard", "result": "started", "details": ""}
+{"timestamp": "2026-03-07T12:00:27.047429", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-07T12:00:31.473424", "action": "set_bandwidth", "service": "gateway", "result": "skipped", "details": "tc_unavailable"}
+{"timestamp": "2026-03-07T12:00:31.885754", "action": "scale_resources", "service": "gateway", "result": "success", "details": "cpu=1.0,memory=768m,strategy=memory_swap_equal_memory"}
+{"timestamp": "2026-03-07T12:00:46.046707", "action": "heal", "service": "gateway", "result": "pre_restart_partial", "details": "remaining: ['gateway']"}
+{"timestamp": "2026-03-07T12:00:48.206732", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T12:01:00.434338", "action": "heal", "service": "gateway", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-07T12:11:52.817207", "action": "auto_detect", "service": "['gateway']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-07T12:11:56.995963", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-07T12:12:01.312501", "action": "set_bandwidth", "service": "gateway", "result": "skipped", "details": "tc_unavailable"}
+{"timestamp": "2026-03-07T12:12:01.667994", "action": "scale_resources", "service": "gateway", "result": "success", "details": "cpu=1.0,memory=768m,strategy=requested"}
+{"timestamp": "2026-03-07T12:12:15.834098", "action": "heal", "service": "gateway", "result": "pre_restart_partial", "details": "remaining: ['gateway']"}
+{"timestamp": "2026-03-07T12:12:17.877301", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T12:12:29.935323", "action": "heal", "service": "gateway", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-07T12:13:23.417938", "action": "auto_detect", "service": "['database']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-07T12:13:27.600432", "action": "rca", "service": "database", "result": "identified", "details": "failing: ['database']"}
+{"timestamp": "2026-03-07T12:13:31.961738", "action": "set_bandwidth", "service": "database", "result": "skipped", "details": "tc_unavailable"}
+{"timestamp": "2026-03-07T12:13:32.329790", "action": "scale_resources", "service": "database", "result": "success", "details": "cpu=1.0,memory=768m,strategy=memory_swap_equal_memory"}
+{"timestamp": "2026-03-07T12:13:46.508396", "action": "heal", "service": "database", "result": "pre_restart_partial", "details": "remaining: ['database']"}
+{"timestamp": "2026-03-07T12:13:48.418265", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T12:13:52.440286", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T12:13:56.583694", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T12:14:12.778970", "action": "heal", "service": "database", "result": "partial", "details": "remaining: ['database']"}
+{"timestamp": "2026-03-07T12:14:16.996694", "action": "rca", "service": "database", "result": "identified", "details": "failing: ['database']"}
+{"timestamp": "2026-03-07T12:14:21.061833", "action": "pre_restart", "service": "database", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-07T12:14:21.596975", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T12:14:25.586902", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-07T12:14:29.509116", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-09T18:36:06.585778", "action": "auto_detect", "service": "['gateway']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-09T18:36:10.756497", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-09T18:36:15.002238", "action": "set_bandwidth", "service": "gateway", "result": "skipped", "details": "tc_unavailable"}
+{"timestamp": "2026-03-09T18:36:15.097151", "action": "scale_resources", "service": "gateway", "result": "success", "details": "cpu=1.0,memory=768m,strategy=requested"}
+{"timestamp": "2026-03-09T18:36:29.199945", "action": "heal", "service": "gateway", "result": "pre_restart_partial", "details": "remaining: ['gateway']"}
+{"timestamp": "2026-03-09T18:36:30.978856", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-09T18:36:43.080084", "action": "heal", "service": "gateway", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-25T09:34:43.255081", "action": "auto_detect", "service": "['gateway']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-25T09:34:47.368812", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-25T09:34:51.546568", "action": "set_bandwidth", "service": "gateway", "result": "skipped", "details": "tc_unavailable"}
+{"timestamp": "2026-03-25T09:34:51.636925", "action": "scale_resources", "service": "gateway", "result": "success", "details": "cpu=1.0,memory=768m,strategy=requested"}
+{"timestamp": "2026-03-25T09:35:05.722425", "action": "heal", "service": "gateway", "result": "pre_restart_partial", "details": "remaining: ['gateway']"}
+{"timestamp": "2026-03-25T09:35:07.317094", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-25T09:35:19.423781", "action": "heal", "service": "gateway", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-25T09:35:42.680928", "action": "auto_detect", "service": "['database']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-25T09:35:46.944060", "action": "rca", "service": "database", "result": "identified", "details": "failing: ['database']"}
+{"timestamp": "2026-03-25T09:35:51.010980", "action": "pre_restart", "service": "database", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-25T09:35:51.307902", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-25T09:35:54.865527", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-25T09:35:58.389674", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-25T09:36:10.506201", "action": "heal", "service": "database", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-28T22:16:49.501484", "action": "auto_detect", "service": "['gateway']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-28T22:16:53.581871", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-28T22:16:57.740687", "action": "set_bandwidth", "service": "gateway", "result": "skipped", "details": "tc_unavailable"}
+{"timestamp": "2026-03-28T22:16:57.837684", "action": "scale_resources", "service": "gateway", "result": "success", "details": "cpu=1.0,memory=768m,strategy=requested"}
+{"timestamp": "2026-03-28T22:17:11.914100", "action": "heal", "service": "gateway", "result": "pre_restart_partial", "details": "remaining: ['gateway']"}
+{"timestamp": "2026-03-28T22:17:13.562019", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-28T22:17:25.716408", "action": "heal", "service": "gateway", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-28T22:21:05.315308", "action": "auto_detect", "service": "['gateway']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-28T22:21:09.382078", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-28T22:21:13.864973", "action": "set_bandwidth", "service": "gateway", "result": "skipped", "details": "tc_unavailable"}
+{"timestamp": "2026-03-28T22:21:14.043031", "action": "scale_resources", "service": "gateway", "result": "success", "details": "cpu=1.0,memory=768m,strategy=requested"}
+{"timestamp": "2026-03-28T22:21:28.267526", "action": "heal", "service": "gateway", "result": "pre_restart_partial", "details": "remaining: ['gateway']"}
+{"timestamp": "2026-03-28T22:21:30.270583", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-28T22:21:42.746715", "action": "heal", "service": "gateway", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-28T22:22:06.354413", "action": "auto_detect", "service": "['database']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-28T22:22:10.602494", "action": "rca", "service": "database", "result": "identified", "details": "failing: ['database']"}
+{"timestamp": "2026-03-28T22:22:14.685324", "action": "pre_restart", "service": "database", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-28T22:22:15.238501", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-28T22:22:19.157169", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-28T22:22:23.113123", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-28T22:22:35.329397", "action": "heal", "service": "database", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-29T13:33:21.502605", "action": "auto_detect", "service": "['gateway', 'database']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-29T13:33:29.620501", "action": "rca", "service": "database", "result": "identified", "details": "failing: ['gateway', 'database']"}
+{"timestamp": "2026-03-29T13:33:33.942505", "action": "set_bandwidth", "service": "database", "result": "skipped", "details": "tc_unavailable"}
+{"timestamp": "2026-03-29T13:33:34.185133", "action": "scale_resources", "service": "database", "result": "success", "details": "cpu=1.0,memory=768m,strategy=requested"}
+{"timestamp": "2026-03-29T13:33:52.311426", "action": "heal", "service": "database", "result": "pre_restart_partial", "details": "remaining: ['gateway', 'database']"}
+{"timestamp": "2026-03-29T13:33:54.094760", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:33:58.075770", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:34:02.026782", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:34:14.130859", "action": "heal", "service": "database", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-29T13:34:52.445129", "action": "manual_trigger", "service": "dashboard", "result": "started", "details": ""}
+{"timestamp": "2026-03-29T13:34:56.618593", "action": "rca", "service": "auth", "result": "identified", "details": "failing: ['auth']"}
+{"timestamp": "2026-03-29T13:35:00.694688", "action": "pre_restart", "service": "auth", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-29T13:35:01.031109", "action": "restart", "service": "auth", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:35:04.733908", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:35:08.415059", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:35:12.131702", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:35:24.203130", "action": "heal", "service": "auth", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-29T13:43:04.456347", "action": "auto_detect", "service": "['gateway']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-29T13:43:08.635253", "action": "rca", "service": "gateway", "result": "identified", "details": "failing: ['gateway']"}
+{"timestamp": "2026-03-29T13:43:12.978328", "action": "set_bandwidth", "service": "gateway", "result": "skipped", "details": "tc_unavailable"}
+{"timestamp": "2026-03-29T13:43:13.199924", "action": "scale_resources", "service": "gateway", "result": "success", "details": "cpu=1.0,memory=768m,strategy=requested"}
+{"timestamp": "2026-03-29T13:43:27.381844", "action": "heal", "service": "gateway", "result": "pre_restart_partial", "details": "remaining: ['gateway']"}
+{"timestamp": "2026-03-29T13:43:29.346331", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:43:41.599000", "action": "heal", "service": "gateway", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-29T13:44:04.227213", "action": "auto_detect", "service": "['database']", "result": "failing", "details": ""}
+{"timestamp": "2026-03-29T13:44:08.443713", "action": "rca", "service": "database", "result": "identified", "details": "failing: ['database']"}
+{"timestamp": "2026-03-29T13:44:12.527032", "action": "pre_restart", "service": "database", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-29T13:44:13.159915", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:44:17.258293", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:44:21.302434", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:44:33.538832", "action": "heal", "service": "database", "result": "partial", "details": "remaining: ['payment']"}
+{"timestamp": "2026-03-29T13:44:33.602782", "action": "rca", "service": "payment", "result": "identified", "details": "failing: ['payment']"}
+{"timestamp": "2026-03-29T13:44:33.609495", "action": "pre_restart", "service": "payment", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-29T13:44:33.975806", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:44:37.623926", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:44:49.732536", "action": "heal", "service": "payment", "result": "stabilized", "details": ""}
+{"timestamp": "2026-03-29T13:45:34.383895", "action": "manual_trigger", "service": "dashboard", "result": "started", "details": ""}
+{"timestamp": "2026-03-29T13:45:38.565807", "action": "rca", "service": "auth", "result": "identified", "details": "failing: ['auth']"}
+{"timestamp": "2026-03-29T13:45:42.639625", "action": "pre_restart", "service": "auth", "result": "skipped", "details": "reason=service_down"}
+{"timestamp": "2026-03-29T13:45:42.975851", "action": "restart", "service": "auth", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:45:46.686788", "action": "restart", "service": "database", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:45:50.808354", "action": "restart", "service": "payment", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:45:54.893042", "action": "restart", "service": "gateway", "result": "success", "details": ""}
+{"timestamp": "2026-03-29T13:46:07.038102", "action": "heal", "service": "auth", "result": "stabilized", "details": ""}

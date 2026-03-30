@@ -43,6 +43,16 @@ thresholds:
   max_retries: 3           # max restart attempts per cycle
   health_check_timeout: 5  # seconds to wait for /health (increased to accommodate 4s latency injection)
 
+# --- Healing Policy (RCA first-line actions before restart) ---
+healing_policy:
+  latency_first_actions:
+    - reset_bandwidth
+    - scale_resources
+  predictive_first_actions:
+    - scale_resources
+    - reset_bandwidth
+  default_cpu: 1.0
+  default_memory: "768m"
 # --- ML / LSTM Configuration ---
 ml:
   window_size: 8
@@ -64,3 +74,4 @@ paths:
 dashboard:
   host: "0.0.0.0"
   port: 9000
+

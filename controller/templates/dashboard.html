@@ -6,44 +6,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Self-Healing System — Command Center</title>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
     <style>
         /* ─────────────────────────────────────────────────
            DESIGN TOKENS
            ───────────────────────────────────────────────── */
         :root {
-            --bg-0: #030712;
-            --bg-1: #0a0f1e;
-            --bg-2: #111827;
-            --bg-3: #1a2236;
-            --bg-4: #222d44;
-            --border-1: #1e293b;
-            --border-2: #334155;
-            --text-0: #f8fafc;
-            --text-1: #e2e8f0;
-            --text-2: #94a3b8;
-            --text-3: #64748b;
-            --text-4: #475569;
-            --cyan: #dc2626;
-            --cyan-dim: rgba(220, 38, 38, 0.12);
-            --blue: #fbbf24;
-            --blue-dim: rgba(251, 191, 36, 0.12);
-            --green: #fbbf24;
-            --green-dim: rgba(251, 191, 36, 0.10);
+            --bg-0: #f3f6fb;
+            --bg-1: #e8eef6;
+            --bg-2: #ffffff;
+            --bg-3: #edf3fa;
+            --bg-4: #dde7f3;
+            --border-1: #d7e1ee;
+            --border-2: #c2d0e0;
+            --text-0: #0f172a;
+            --text-1: #1e293b;
+            --text-2: #334155;
+            --text-3: #475569;
+            --text-4: #64748b;
+            --cyan: #0284c7;
+            --cyan-dim: rgba(2, 132, 199, 0.12);
+            --blue: #2563eb;
+            --blue-dim: rgba(37, 99, 235, 0.12);
+            --green: #16a34a;
+            --green-dim: rgba(22, 163, 74, 0.12);
             --red: #dc2626;
-            --red-dim: rgba(220, 38, 38, 0.10);
+            --red-dim: rgba(220, 38, 38, 0.12);
             --amber: #f59e0b;
-            --amber-dim: rgba(245, 158, 11, 0.10);
-            --purple: #f59e0b;
-            --purple-dim: rgba(245, 158, 11, 0.10);
-            --pink: #dc2626;
-            --pink-dim: rgba(220, 38, 38, 0.08);
+            --amber-dim: rgba(245, 158, 11, 0.12);
+            --purple: #7c3aed;
+            --purple-dim: rgba(124, 58, 237, 0.12);
+            --pink: #db2777;
+            --pink-dim: rgba(219, 39, 119, 0.10);
             --radius: 16px;
-            --shadow-card: 0 4px 32px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--border-1);
-            --shadow-glow-green: 0 0 30px rgba(251, 191, 36, 0.15);
-            --shadow-glow-red: 0 0 30px rgba(220, 38, 38, 0.15);
-            --shadow-glow-blue: 0 0 30px rgba(251, 191, 36, 0.15);
+            --shadow-card: 0 10px 28px rgba(15, 23, 42, 0.08), 0 0 0 1px var(--border-1);
+            --shadow-glow-green: 0 0 24px rgba(22, 163, 74, 0.12);
+            --shadow-glow-red: 0 0 24px rgba(220, 38, 38, 0.12);
+            --shadow-glow-blue: 0 0 24px rgba(37, 99, 235, 0.12);
             --mono: 'JetBrains Mono', monospace;
         }
 
@@ -61,7 +61,7 @@
         }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
             background: var(--bg-0);
             color: var(--text-1);
             min-height: 100vh;
@@ -76,9 +76,9 @@
             z-index: 0;
             pointer-events: none;
             background:
-                radial-gradient(ellipse 80% 60% at 10% 20%, rgba(220, 38, 38, 0.045) 0%, transparent 60%),
-                radial-gradient(ellipse 60% 50% at 90% 70%, rgba(245, 158, 11, 0.035) 0%, transparent 60%),
-                radial-gradient(ellipse 70% 40% at 50% 100%, rgba(251, 191, 36, 0.03) 0%, transparent 50%);
+                radial-gradient(ellipse 80% 60% at 10% 20%, rgba(37, 99, 235, 0.06) 0%, transparent 60%),
+                radial-gradient(ellipse 60% 50% at 90% 70%, rgba(22, 163, 74, 0.05) 0%, transparent 60%),
+                radial-gradient(ellipse 70% 40% at 50% 100%, rgba(2, 132, 199, 0.04) 0%, transparent 50%);
         }
 
         /* ─────────────────────────────────────────────────
@@ -92,7 +92,7 @@
             justify-content: space-between;
             align-items: center;
             padding: 14px 28px;
-            background: rgba(3, 7, 18, 0.82);
+            background: rgba(255, 255, 255, 0.9);
             backdrop-filter: blur(28px) saturate(1.8);
             border-bottom: 1px solid var(--border-1);
         }
@@ -111,7 +111,7 @@
             display: grid;
             place-items: center;
             font-size: 19px;
-            box-shadow: 0 0 24px rgba(220, 38, 38, 0.3);
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
             animation: logo-breathe 4s ease-in-out infinite;
         }
 
@@ -119,12 +119,12 @@
 
             0%,
             100% {
-                box-shadow: 0 0 20px rgba(220, 38, 38, 0.25);
+                box-shadow: 0 8px 18px rgba(37, 99, 235, 0.16);
                 transform: scale(1);
             }
 
             50% {
-                box-shadow: 0 0 36px rgba(220, 38, 38, 0.45);
+                box-shadow: 0 12px 28px rgba(37, 99, 235, 0.24);
                 transform: scale(1.04);
             }
         }
@@ -339,7 +339,7 @@
             border: 1px solid var(--border-1);
             background: var(--bg-2);
             color: var(--text-2);
-            font-family: 'Inter', sans-serif;
+            font-family: 'Manrope', sans-serif;
             font-size: 12px;
             font-weight: 600;
             cursor: pointer;
@@ -352,7 +352,7 @@
             background: var(--bg-3);
             color: var(--text-0);
             transform: translateY(-1px);
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
         }
 
         .btn:active {
@@ -425,7 +425,7 @@
             border: 1px solid var(--border-1);
             background: var(--bg-2);
             color: var(--text-1);
-            font-family: 'Inter', sans-serif;
+            font-family: 'Manrope', sans-serif;
             font-size: 12px;
             font-weight: 500;
             cursor: pointer;
@@ -1111,7 +1111,7 @@
             backdrop-filter: blur(20px);
             max-width: 400px;
             animation: toast-enter 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+            box-shadow: 0 12px 26px rgba(15, 23, 42, 0.14);
         }
 
         .toast.success {
@@ -1306,6 +1306,50 @@
             r && r.success ? toast(`${s} restarted`, 'success') : toast('Restart failed', 'error');
             setTimeout(refresh, 3000);
         }
+        async function scaleSvc(s) {
+            const cpu = prompt(`Set CPU limit for ${s} (example: 0.5, 1, 2).\nLeave blank to keep unchanged:`, '0.5');
+            if (cpu === null) return;
+            const mem = prompt(`Set memory limit for ${s} (example: 512m, 1g).\nLeave blank to keep unchanged:`, '');
+            if (mem === null) return;
+            if (!cpu.trim() && !mem.trim()) {
+                toast('No changes provided', 'info');
+                return;
+            }
+            toast(`Applying resource limits on ${s}...`, 'info');
+            const r = await api('/api/resource-scale', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ service: s, cpu: cpu.trim(), memory: mem.trim() })
+            });
+            r && r.success ? toast(`${s} scaled`, 'success') : toast(r && r.error ? r.error : 'Scaling failed', 'error');
+            setTimeout(refresh, 2000);
+        }
+        async function limitBandwidth(s) {
+            const rate = prompt(`Set bandwidth limit for ${s} (examples: 512kbit, 2mbit, 1gbit):`, '2mbit');
+            if (rate === null) return;
+            if (!rate.trim()) {
+                toast('Bandwidth value required', 'error');
+                return;
+            }
+            toast(`Applying bandwidth limit on ${s}...`, 'info');
+            const r = await api('/api/network-bandwidth', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ service: s, action: 'limit', rate: rate.trim() })
+            });
+            r && r.success ? toast(`${s} bandwidth set to ${rate.trim()}`, 'success') : toast(r && r.error ? r.error : 'Bandwidth update failed', 'error');
+            setTimeout(refresh, 2000);
+        }
+        async function resetBandwidth(s) {
+            toast(`Resetting bandwidth limit on ${s}...`, 'info');
+            const r = await api('/api/network-bandwidth', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ service: s, action: 'reset' })
+            });
+            r && r.success ? toast(`${s} bandwidth reset`, 'success') : toast(r && r.error ? r.error : 'Bandwidth reset failed', 'error');
+            setTimeout(refresh, 2000);
+        }
         async function triggerHeal() {
             toast('Running healing cycle...', 'info');
             const r = await api('/api/heal', { method: 'POST', headers: { 'Content-Type': 'application/json' } });
@@ -1361,6 +1405,9 @@
                     <button class="btn danger" onclick="injectFault('${n}','crash')">💥 Crash</button>
                     <button class="btn success" onclick="injectFault('${n}','normal')">✅ Normal</button>
                     <button class="btn primary" onclick="restartSvc('${n}')">🔄 Restart</button>
+                    <button class="btn primary" onclick="scaleSvc('${n}')">📈 Scale</button>
+                    <button class="btn warning" onclick="limitBandwidth('${n}')">📶 Limit BW</button>
+                    <button class="btn success" onclick="resetBandwidth('${n}')">♻ Reset BW</button>
                 </div>
             </div>
         </div>`;
@@ -1392,7 +1439,7 @@
         /* ── Sparkline SVG ── */
         function sparkSVG(history, color, w = 200, h = 50) {
             if (!history || history.length < 2)
-                return `<svg viewBox="0 0 ${w} ${h}"><text x="50%" y="55%" text-anchor="middle" fill="#475569" font-size="9" font-family="Inter" font-weight="600">Collecting data…</text></svg>`;
+                return `<svg viewBox="0 0 ${w} ${h}"><text x="50%" y="55%" text-anchor="middle" fill="#475569" font-size="9" font-family="Manrope" font-weight="600">Collecting data…</text></svg>`;
             const pts = history.map(x => x.probability), mx = Math.max(...pts, 0.05), p = 5;
             const uw = w - p * 2, uh = h - p * 2, step = uw / (pts.length - 1);
             let path = '', fill = `M ${p} ${h - p} `;

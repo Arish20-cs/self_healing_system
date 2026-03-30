@@ -16,6 +16,13 @@ app = Flask(__name__)
 SERVICE_NAME = os.getenv("SERVICE_NAME", "payment")
 DATABASE_URL = os.getenv("DATABASE_URL", "http://database:5000")
 LOG_DIR = os.getenv("LOG_DIR", "/logs")
+FAILURE_LATENCY_SECONDS = float(os.getenv("FAILURE_LATENCY_SECONDS", "4"))
+RANDOM_DELAY_PROBABILITY = float(os.getenv("RANDOM_DELAY_PROBABILITY", "0.2"))
+RANDOM_DELAY_SECONDS = float(os.getenv("RANDOM_DELAY_SECONDS", "1"))
+UPSTREAM_TIMEOUT_SECONDS = float(os.getenv("UPSTREAM_TIMEOUT_SECONDS", "3"))
+FAILURE_MODES = tuple(
+    m.strip() for m in os.getenv("FAILURE_MODES", "latency,crash,normal").split(",") if m.strip()
+)
 
 os.makedirs(LOG_DIR, exist_ok=True)
 
@@ -37,17 +44,17 @@ def home():
     headers = {"Trace-ID": trace_id}
 
     if FAILURE_MODE == "latency":
-        time.sleep(4)
+        time.sleep(FAILURE_LATENCY_SECONDS)
 
     if FAILURE_MODE == "crash":
         logger.warning(f"trace={trace_id} | status=crash | SIMULATED CRASH")
         os._exit(1)
 
     try:
-        if random.random() < 0.2:
-            time.sleep(1)
+        if random.random() < RANDOM_DELAY_PROBABILITY:
+            time.sleep(RANDOM_DELAY_SECONDS)
 
-        db_response = requests.get(DATABASE_URL, headers=headers, timeout=3).text
+        db_response = requests.get(DATABASE_URL, headers=headers, timeout=UPSTREAM_TIMEOUT_SECONDS).text
         db_status = "200"
     except Exception:
         db_response = "Database Unavailable"
@@ -65,7 +72,7 @@ def inject():
     """Inject failure modes for testing the healing system."""
     global FAILURE_MODE
     mode = request.args.get("type")
-    valid_modes = ["latency", "crash", "normal"]
+    valid_modes = list(FAILURE_MODES)
     if mode in valid_modes:
         FAILURE_MODE = None if mode == "normal" else mode
         logger.warning(f"Failure mode changed to: {mode}")
@@ -78,7 +85,7 @@ def health():
     global FAILURE_MODE
     # Apply latency to health check so registry can detect it
     if FAILURE_MODE == "latency":
-        time.sleep(4)
+        time.sleep(FAILURE_LATENCY_SECONDS)
     return jsonify({"status": "healthy", "service": SERVICE_NAME}), 200
 
 
